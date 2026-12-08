@@ -264,13 +264,6 @@
   to { visibility: hidden; }
 }
 
-.best-viewed {
-  margin-top: 1.5rem;
-  text-align: center;
-  font-family: var(--festive-font);
-  color: #0b4d1c; /* darker than --pine: this sits on the grey window, not the cream paper */
-}
-
 @media (max-width: 30rem) {
   .letter { padding: 2.5rem 0.875rem 0.75rem; border-width: 10px; }
   .corner { width: 56px; }

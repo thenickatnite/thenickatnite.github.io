@@ -1,6 +1,6 @@
 ---
 title: Holiday Letters
-description: Nick's annual holiday letters, archived for posterity.
+description: Nick and Alison's holiday letters.
 layout: base.njk
 permalink: /letters/
 bodyClass: holiday
@@ -9,7 +9,7 @@ stylesheet: /assets/css/holiday.css
 <ul class="lights" aria-hidden="true">{% for i in range(0, 16) %}<li></li>{% endfor %}</ul>
 
 <span class="sticker">{% gif "santa-merry-christmas", "", 150, 150 %}</span>
-<p class="intro">Every December I write a holiday letter. Here they all are, for posterity and for anyone who missed the mail. Pour yourself some eggnog.</p>
+<p class="intro">Our holiday letters, one per year.</p>
 
 <p class="divider">{% for i in range(0, 5) %}{% gif "twinkle-star", "", 47, 47 %}{% endfor %}</p>
 
@@ -27,8 +27,7 @@ stylesheet: /assets/css/holiday.css
 {%- endfor %}
 </ul>
 {% else %}
-<p>The first letter is still being licked and stamped.</p>
+<p>No letters yet.</p>
 {% endif %}
 
-<p class="best-viewed">Best viewed by the fire &middot; 100% fruitcake free</p>
-<p class="credits">Clip art from <a href="https://openclipart.org/">Openclipart</a> (public domain). GIFs rescued from GeoCities via <a href="https://gifcities.org/">GifCities</a>.</p>
+<p class="credits">Clip art: <a href="https://openclipart.org/">Openclipart</a>. GIFs: <a href="https://gifcities.org/">GifCities</a>.</p>
