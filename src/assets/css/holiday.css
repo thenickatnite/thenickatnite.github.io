@@ -268,7 +268,7 @@
   margin-top: 1.5rem;
   text-align: center;
   font-family: var(--festive-font);
-  color: var(--pine);
+  color: #0b4d1c; /* darker than --pine: this sits on the grey window, not the cream paper */
 }
 
 @media (max-width: 30rem) {
