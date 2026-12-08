@@ -8,11 +8,14 @@
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/css/site.css">
+  {%- if stylesheet %}
+  <link rel="stylesheet" href="{{ stylesheet }}">
+  {%- endif %}
   {%- if site.cfAnalyticsToken %}
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.cfAnalyticsToken }}"}'></script>
   {%- endif %}
 </head>
-<body>
+<body{% if bodyClass %} class="{{ bodyClass }}"{% endif %}>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">

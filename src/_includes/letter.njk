@@ -1,0 +1,29 @@
+---
+layout: base.njk
+---
+{%- set letters = collections.letters %}
+{%- set newer = letters | getNextCollectionItem(page) %}
+{%- set older = letters | getPreviousCollectionItem(page) %}
+<ul class="lights" aria-hidden="true">{% for i in range(0, 16) %}<li></li>{% endfor %}</ul>
+
+{% if placeholder %}<p class="construction">This is a sample letter. The real one is coming soon!</p>{% endif %}
+
+<article class="letter">
+  <img class="corner corner-left" src="/assets/img/holiday/mistletoe.png" alt="" width="240" height="183">
+  <img class="corner corner-right" src="/assets/img/holiday/mistletoe.png" alt="" width="240" height="183">
+  <p class="greeting">{{ greeting or "Season's Greetings!" }}</p>
+  <span class="sticker">{% gif sticker.name, "", sticker.width, sticker.height %}</span>
+  <div class="letter-body">
+    {{ content | safe }}
+  </div>
+  <p class="divider">{% for i in range(0, 5) %}{% gif "twinkle-star", "", 47, 47 %}{% endfor %}</p>
+  <p class="parade">
+    {%- for piece in art %}{% clipart piece %}{% endfor -%}
+  </p>
+</article>
+
+<nav class="letter-nav" aria-label="Other letters">
+  {% if older %}<a href="{{ older.url }}" rel="prev">&larr; {{ older.data.year }}</a>{% else %}<span></span>{% endif %}
+  <a href="/letters/">All letters</a>
+  {% if newer %}<a href="{{ newer.url }}" rel="next">{{ newer.data.year }} &rarr;</a>{% else %}<span></span>{% endif %}
+</nav>
