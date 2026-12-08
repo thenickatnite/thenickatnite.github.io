@@ -5,10 +5,16 @@ updates:
     schedule:
       interval: weekly
     # Let new releases age before adopting them (supply-chain safety).
+    # Cooldown does not apply to security updates: those open right away.
     cooldown:
       default-days: 14
     groups:
       npm-dev:
+        applies-to: version-updates
+        patterns: ["*"]
+      # Fixes for vulnerability alerts arrive as one PR instead of several.
+      npm-security:
+        applies-to: security-updates
         patterns: ["*"]
 
   - package-ecosystem: github-actions
@@ -19,4 +25,8 @@ updates:
       default-days: 14
     groups:
       actions:
+        applies-to: version-updates
+        patterns: ["*"]
+      actions-security:
+        applies-to: security-updates
         patterns: ["*"]
