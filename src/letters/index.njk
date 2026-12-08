@@ -1,0 +1,34 @@
+---
+title: Holiday Letters
+description: Nick and Alison's holiday letters.
+layout: base.njk
+permalink: /letters/
+bodyClass: holiday
+stylesheet: /assets/css/holiday.css
+---
+<ul class="lights" aria-hidden="true">{% for i in range(0, 16) %}<li></li>{% endfor %}</ul>
+
+<span class="sticker">{% gif "santa-merry-christmas", "", 150, 150 %}</span>
+<p class="intro">Our holiday letters, one per year.</p>
+<p class="intro">The letter Nick puts too much time and energy into every year</p>
+
+<p class="divider">{% for i in range(0, 5) %}{% gif "twinkle-star", "", 47, 47 %}{% endfor %}</p>
+
+{%- set letters = collections.letters | reverse %}
+{% if letters.length %}
+<ul class="letter-cards">
+{%- for letter in letters %}
+  <li{% if letter.data.placeholder %} class="placeholder"{% endif %}>
+    {% clipart letter.data.art[0] %}
+    <h2><a href="{{ letter.url }}">{{ letter.data.year }}</a>{% if loop.first %} <span class="new">New!</span>{% endif %}</h2>
+    {%- if letter.data.blurb %}
+    <p>{{ letter.data.blurb }}</p>
+    {%- endif %}
+  </li>
+{%- endfor %}
+</ul>
+{% else %}
+<p>No letters yet.</p>
+{% endif %}
+
+<p class="credits">Clip art: <a href="https://openclipart.org/">Openclipart</a>. GIFs: <a href="https://gifcities.org/">GifCities</a>.</p>

@@ -1,3 +1,5 @@
+import footnote from "markdown-it-footnote";
+
 const escapeHtml = (text) =>
   String(text).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
@@ -6,6 +8,29 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/_headers");
 
   eleventyConfig.addWatchTarget("data/");
+
+  // Footnotes in Markdown: "text[^1]" and a "[^1]: the note" line. Notes render as a numbered
+  // list at the end, linked both ways.
+  eleventyConfig.amendLibrary("md", (md) => {
+    md.use(footnote);
+    md.renderer.rules.footnote_caption = (tokens, idx) => {
+      const n = tokens[idx].meta.id + 1;
+      return tokens[idx].meta.subId > 0 ? `${n}:${tokens[idx].meta.subId}` : String(n);
+    };
+    md.renderer.rules.footnote_block_open = () =>
+      '<section class="footnotes" aria-labelledby="footnotes-title">\n<h2 id="footnotes-title">Footnotes</h2>\n<ol class="footnotes-list">\n';
+    md.renderer.rules.footnote_anchor = (tokens, idx, options, env, slf) => {
+      const id = slf.rules.footnote_anchor_name(tokens, idx, options, env, slf);
+      const n = tokens[idx].meta.id + 1;
+      const sub = tokens[idx].meta.subId > 0 ? `:${tokens[idx].meta.subId}` : "";
+      return ` <a href="#fnref${id}${sub}" class="footnote-backref" aria-label="Back to footnote ${n} in the letter">&#8617;&#xFE0E;</a>`;
+    };
+  });
+
+  // Holiday letters, oldest first (src/letters/<year>.md).
+  eleventyConfig.addCollection("letters", (api) =>
+    api.getFilteredByGlob("src/letters/*.md").sort((a, b) => a.data.year - b.data.year),
+  );
 
   // Escape every {{ value }} by default; intentional HTML must be marked `| safe`.
   eleventyConfig.setNunjucksEnvironmentOptions({ autoescape: true });
@@ -29,6 +54,16 @@ export default function (eleventyConfig) {
   eleventyConfig.addShortcode("gif", (name, alt, width, height) => {
     const base = `/assets/gifs/${encodeURIComponent(name)}`;
     return `<picture class="gif"><source srcset="${base}-still.png" media="(prefers-reduced-motion: reduce)"><img src="${base}.gif" alt="${escapeHtml(alt)}" width="${Number(width)}" height="${Number(height)}" loading="lazy"></picture>`;
+  });
+
+  // A decorative Holiday Letters clip-art piece (see src/_data/holidayArt.js). Animated pieces
+  // show their still frame to visitors who prefer reduced motion.
+  eleventyConfig.addShortcode("clipart", (piece, className = "") => {
+    const base = "/assets/img/holiday/";
+    const cls = className ? ` class="${escapeHtml(className)}"` : "";
+    const img = `<img${cls} src="${base}${encodeURIComponent(piece.file)}" alt="" width="${Number(piece.width)}" height="${Number(piece.height)}" loading="lazy">`;
+    if (!piece.still) return img;
+    return `<picture><source srcset="${base}${encodeURIComponent(piece.still)}" media="(prefers-reduced-motion: reduce)">${img}</picture>`;
   });
 }
 

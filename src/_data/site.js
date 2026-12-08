@@ -11,6 +11,7 @@ export default {
     { label: "Live Music Map", url: "/music/" },
     { label: "Grateful Dead", url: "/dead/" },
     { label: "Movie Corner", url: "/movies/" },
+    { label: "Holiday Letters", url: "/letters/" },
     { label: "Links", url: "/links/" },
     { label: "The Boring Page", url: "/boring/" },
   ],
