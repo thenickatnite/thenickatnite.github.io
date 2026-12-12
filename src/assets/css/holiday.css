@@ -108,6 +108,9 @@
 .divider img {
   width: 32px;
 }
+.feed-link {
+  text-align: center;
+}
 .credits {
   font-size: 0.75rem;
   text-align: center;
@@ -180,6 +183,7 @@
   display: inline;
 }
 .footnote-backref {
+  font-weight: bold; /* tells it apart from the note text without relying on color alone */
   text-decoration: none;
 }
 /* Whichever note you just jumped to (or back from) gets a highlighter swipe. */
@@ -317,6 +321,7 @@
   display: inline;
 }
 .footnote-backref {
+  font-weight: bold; /* tells it apart from the note text without relying on color alone */
   text-decoration: none;
 }
 /* Whichever note you just jumped to (or back from) gets a highlighter swipe. */

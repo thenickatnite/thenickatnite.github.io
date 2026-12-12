@@ -33,6 +33,12 @@ Actions are pinned to commit SHAs. Dependabot updates npm packages and actions w
 
 See [PLAN.md](PLAN.md) for the roadmap.
 
+## Link previews, sitemap and feed
+
+- **Link previews:** every page gets Open Graph and Twitter card tags from `base.njk`, using the page's `title` and `description`. The preview images live in `src/assets/img/social/` (1200×630) and are listed in `site.socialImages`. A page picks one with `socialImage: <key>` in its front matter; holiday letters use `letters`.
+- **Sitemap:** `/sitemap.xml` lists every page (not the 404), and `/robots.txt` points to it.
+- **Holiday letters feed:** `/letters/feed.xml` is an Atom feed with each letter's full text. A letter's date is its `published` front matter, or December 1 of its year if that's missing.
+
 ## Content data
 
 - **`data/venues.yaml`** and **`data/shows.yaml`** feed the Live Music Map's show list. Each venue (name, city, coordinates) is entered once and shows point at it by id. A show is only published once its date has passed (Chicago time), and the build stops on an unknown venue id, a bad date or out-of-range coordinates. `unverified: true` marks a guess to double-check. Shows tagged `dead-family` or `jam` also appear on the JRAD & Jams page (/jam/), and an optional `recording` link (an archive.org tape of that exact show) shows up on both pages.
