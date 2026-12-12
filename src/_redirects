@@ -1,3 +1,6 @@
-# Redirects for Cloudflare static assets. The Grateful Dead page became the jam band page.
+# Redirects for Cloudflare static assets. The Grateful Dead page became the jam band page,
+# and the Links page was dropped.
 /dead /jam/ 301
 /dead/ /jam/ 301
+/links / 301
+/links/ / 301

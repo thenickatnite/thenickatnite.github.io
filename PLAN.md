@@ -20,15 +20,15 @@ A small, playful personal site with a tasteful web 1.0 look. It works on phones,
 
 ## Sections
 
-Status as of 2026-12-12: ✅ done, 🔨 in progress, 📝 stub or planned.
+Status as of 2026-12-12: ✅ done, 🔨 in progress, 📝 stub or planned, ❌ dropped.
 
-1. ✅ **Home / about**: who Nick is (the fun version), a fake visitor counter, an "under construction" corner and a site map.
-2. 🔨 **Live music map**: a zoomable map of every venue, with pins clustered by city. Clicking a pin shows the venue, dates, bands and notes. A list view below the map works without JS and for screen readers. _The show list is live (84 shows, 2023–2026, PR #17). The interactive map, with venue pins that show the artists seen there, is in progress._
+1. ✅ **Home / about**: who Nick is (the fun version), a fake visitor counter, an "under construction" corner and links to every section.
+2. ✅ **Live music map**: a zoomable map of every venue, with pins clustered by city. Clicking a pin shows the venue, dates, bands and notes. A list view below the map works without JS and for screen readers. _The show list (84 shows, 2023–2026, PR #17) and the interactive map (PR #20) are live. The map uses OpenFreeMap tiles until the self-hosted PMTiles land (phase 6)._
 3. ✅ **Jam Bands** (replaced the Grateful Dead shrine, PR #18): every JRAD, Dead-family and jam band show from the music data at `/jam/`, each linked to its archive.org tape, with setlists that pop open without JS. `/dead/` redirects there. Later, these shows get highlighted on the map.
 4. 🔨 **Movie corner**: a few hand-written takes plus a "recently watched" box pulled from Letterboxd RSS at build time. _The Letterboxd box is live; the hand-written takes are still to come._
-5. 📝 **Monthly playlists** (new): Nick's song-a-day playlists, one per month since June 2023, on Apple Music. `/playlists/` shows a year grid, stats and top artists, and each month gets a track-list page at `/playlists/YYYY-MM/` that links to Apple Music. Data lives in `data/playlists.yaml`: all 43 months (969 songs) came from a Music app export (`scripts/export-playlists.applescript` + `scripts/import-playlists.js`). A month with a share link instead pulls its tracks from the public playlist page at build time, falling back to `/assets/data/playlists.json`. _Built; in review._
+5. ✅ **Monthly playlists**: Nick's song-a-day playlists, one per month since June 2023, on Apple Music. `/playlists/` shows a year grid, stats and top artists, and each month gets a track-list page at `/playlists/YYYY-MM/` that links to Apple Music. Data lives in `data/playlists.yaml`: all 43 months (969 songs) came from a Music app export (`scripts/export-playlists.applescript` + `scripts/import-playlists.js`). A month with a share link instead pulls its tracks from the public playlist page at build time, falling back to `/assets/data/playlists.json`. _Live (PR #22)._
 6. ✅ **Holiday letters**: the yearly letters (2025, 2026) with an Atom feed at `/letters/feed.xml`.
-7. 📝 **Links / buttons**: a links page with 88x31 buttons. _Nick's own button and copy-paste HTML are up; the list of cool sites is still empty._
+7. ❌ **Links / buttons**: dropped on 2026-12-12; `/links/` redirects home. Nick's 88x31 button stays at `/assets/img/nicks-place-88x31.svg` so anyone already linking it keeps working.
 8. ✅ **The boring page**: one short work blurb and the resume PDF, labeled as boring.
 
 ## Repo layout
@@ -43,9 +43,9 @@ Status as of 2026-12-12: ✅ done, 🔨 in progress, 📝 stub or planned.
 │   ├── _data/                 # loaders that read and validate data/, plus letterboxd.js and site.js
 │   ├── _includes/             # base layout and the letter layout
 │   ├── _headers               # CSP, HSTS and other security headers
-│   ├── _redirects             # e.g. /dead/ → /jam/
+│   ├── _redirects             # e.g. /dead/ → /jam/, /links/ → /
 │   ├── assets/                # css, img (incl. social cards), gifs, files (resume)
-│   ├── music/  movies/  jam/  letters/  links/  playlists/
+│   ├── music/  movies/  jam/  letters/  playlists/
 │   ├── boring.md  index.md  404.md
 │   └── sitemap.njk  robots.njk  letters-feed.njk
 ├── scripts/                   # header and link checks, GIF still frames (tile helpers later)
@@ -95,12 +95,12 @@ Venues and shows live in separate files so coordinates are entered once per venu
 3. HTML validation.
 4. Link checks: internal links block the merge, external links (lychee) only warn.
 5. Check that `_headers` contains the expected CSP and security headers.
-6. Lighthouse CI: accessibility must score 100, plus performance and page-weight budgets. The map page will get its own budget. It only audits the first five pages, so letter pages are checked by hand.
+6. Lighthouse CI: accessibility must score 100, plus performance and page-weight budgets. The map page will get its own budget. It audits the pages listed in `lighthouserc.json`, so letter pages are checked by hand.
 7. Deploy a preview to `workers.dev` and comment the URL on the PR.
 
 **On merge to `master`**: build, then deploy to production with `wrangler`.
 
-**Scheduled daily**: rebuild and redeploy so the Letterboxd box stays fresh.
+**Scheduled daily**: rebuild and redeploy so the Letterboxd box and the current month's playlist stay fresh.
 
 **Manual**: a `tiles` workflow that re-extracts and uploads the PMTiles to R2. Rarely needed.
 
@@ -111,7 +111,7 @@ Deploys go through GitHub Actions instead of Cloudflare's Git integration, so th
 1. ✅ **Teardown + skeleton** (branch `rebuild`): delete al-folio. Add Eleventy, the base layout, nav, home page and the boring page with the resume.
 2. ✅ **CI/CD + hosting**: buy the domain, set up the Cloudflare project, workflows, headers, branch protection, Dependabot and the github.io redirect.
 3. ✅ **Look and feel** (kept the original look; added favicon, 88x31 button, GIF support): palette, fonts, buttons, counter, GIF accents, mobile pass.
-4. 🔨 **Content pages**: Letterboxd box ✅, holiday letters + feed ✅, link previews, sitemap and robots.txt ✅ (PR #16). Jam Bands ✅ (PR #18). Still to do: hand-written movie takes, the monthly playlists page (in review) and the links list.
+4. 🔨 **Content pages**: Letterboxd box ✅, holiday letters + feed ✅, link previews, sitemap and robots.txt ✅ (PR #16). Jam Bands ✅ (PR #18). Monthly playlists ✅ (PR #22). Still to do: hand-written movie takes. The links page was dropped.
 5. ✅ **Music map v1**: data and validation, show list page that works without JS (PR #17, 84 shows 2023–2026), and a MapLibre map on the OpenFreeMap basemap as a temporary stand-in, with clustered venue pins that list the artists seen there.
 6. **Map v2**: self-hosted PMTiles on R2, the custom retro style, and jam-family highlighting.
 7. **Content backfill**: ongoing (shows before 2023, new shows as they happen, a new playlist each month).
@@ -125,7 +125,6 @@ Deploys go through GitHub Actions instead of Cloudflare's Git integration, so th
 - [ ] Monthly playlists: re-run the Music app export at the end of each month (or share that month's link so the site keeps it current on its own).
 - [ ] Jam Bands: any setlists or archive.org tapes still missing, and a line on why a show rules if you want one.
 - [ ] Movie corner: a few hand-written takes.
-- [ ] Links page: the sites and friends' pages to list, and any 88x31 buttons you love.
 - [x] Map coverage: North America. Extract a bounding box of about lon -170 → -50, lat 7 → 72, up to ~z10.
 - [ ] Any GIFs you love for accents.
 - [ ] Repo name: keep `thenickatnite.github.io` (needed for the redirect) or rename it.
