@@ -91,7 +91,7 @@ export default function () {
     .filter((venue) => venue.shows.length)
     .sort((a, b) => b.shows.length - a.shows.length || a.name.localeCompare(b.name));
 
-  // Almost Dead & Jams page: Dead-family and jam shows, grouped by headliner.
+  // Jam Bands page: Dead-family and jam shows, grouped by headliner.
   // Joe Russo's Almost Dead leads; the rest go most-seen first, then by name.
   const jamShows = past.filter((show) => show.tags.includes("dead-family") || show.tags.includes("jam"));
   const jamBands = [];
