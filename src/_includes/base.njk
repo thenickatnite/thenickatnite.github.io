@@ -27,6 +27,9 @@
   {%- if stylesheet %}
   <link rel="stylesheet" href="{{ stylesheet }}">
   {%- endif %}
+  {%- if script %}
+  <script type="module" src="{{ script }}"></script>
+  {%- endif %}
   {%- if site.cfAnalyticsToken %}
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.cfAnalyticsToken }}"}'></script>
   {%- endif %}
