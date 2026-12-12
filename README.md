@@ -1,6 +1,6 @@
 # nickbrown.live
 
-Nick Brown's personal site: live music, Joe Russo's Almost Dead and other jam bands, movies, and other eccentricities. Built with [Eleventy](https://www.11ty.dev/) as plain static HTML and CSS.
+Nick Brown's personal site: live music, Joe Russo's Almost Dead and other jam bands, monthly playlists, movies, and other eccentricities. Built with [Eleventy](https://www.11ty.dev/) as plain static HTML and CSS.
 
 ## Develop
 

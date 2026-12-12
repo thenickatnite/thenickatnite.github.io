@@ -2,7 +2,7 @@ export default {
   title: "Nick's Place",
   author: "Nick Brown",
   url: "https://nickbrown.live",
-  description: "Nick Brown's corner of the web: live music, Joe Russo's Almost Dead and other jam bands, movies, and other eccentricities.",
+  description: "Nick Brown's corner of the web: live music, Joe Russo's Almost Dead and other jam bands, monthly playlists, movies, and other eccentricities.",
   // Link-preview cards (Open Graph / Twitter), 1200x630. A page picks one with
   // `socialImage: <key>` in its front matter; otherwise it gets "site".
   socialImages: {
@@ -25,7 +25,6 @@ export default {
     { label: "Jam Bands", url: "/jam/" },
     { label: "Movie Corner", url: "/movies/" },
     { label: "Holiday Letters", url: "/letters/" },
-    { label: "Links", url: "/links/" },
     { label: "The Boring Page", url: "/boring/" },
   ],
 };
