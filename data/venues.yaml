@@ -1,0 +1,321 @@
+# Live Music Map: venues.
+#
+# One entry per venue. Shows (data/shows.yaml) point at a venue by its id, so a venue's
+# name and coordinates are entered once. Fields:
+#   id          (required) short lowercase slug, e.g. alpine-valley; never change it once used
+#   name        (required) e.g. Alpine Valley Music Theatre
+#   city        (required) e.g. East Troy, WI
+#   lat, lng    (required) decimal degrees, e.g. 42.7449, -88.4316
+#   former_name (optional) what it was called when you went, if it has since been renamed
+#   unverified  (optional) true means Claude guessed the name, city or coordinates; check
+#               them and delete the flag
+#   placeholder (optional) true marks an example entry; delete it once real venues are in
+#
+# The build checks this file and stops with a message if something's off.
+
+venues:
+  - id: eighty-thirty-five
+    name: 80/35 Music Festival
+    city: Des Moines, IA
+    lat: 41.5852
+    lng: -93.629
+    unverified: true
+
+  - id: alpine-valley
+    name: Alpine Valley Music Theatre
+    city: East Troy, WI
+    lat: 42.7372
+    lng: -88.4306
+    unverified: true
+
+  - id: aragon-ballroom
+    name: Aragon Ballroom
+    city: Chicago, IL
+    lat: 41.969
+    lng: -87.658
+
+  - id: beat-kitchen
+    name: Beat Kitchen
+    city: Chicago, IL
+    lat: 41.9398
+    lng: -87.681
+
+  - id: bric-a-brac-records
+    name: Bric-a-Brac Records
+    city: Chicago, IL
+    lat: 41.932
+    lng: -87.707
+    unverified: true
+
+  - id: burlington
+    name: The Burlington
+    city: Chicago, IL
+    lat: 41.9247
+    lng: -87.7123
+    unverified: true
+
+  - id: california-clipper
+    name: California Clipper
+    city: Chicago, IL
+    lat: 41.8995
+    lng: -87.697
+
+  - id: carols-pub
+    name: Carol’s Pub
+    city: Chicago, IL
+    lat: 41.9673
+    lng: -87.6677
+    unverified: true
+
+  - id: credit-union-1-amphitheatre
+    name: Credit Union 1 Amphitheatre
+    city: Tinley Park, IL
+    lat: 41.545
+    lng: -87.7944
+    unverified: true
+
+  - id: empty-bottle
+    name: Empty Bottle
+    city: Chicago, IL
+    lat: 41.9003
+    lng: -87.6869
+
+  - id: fallen-log
+    name: Fallen Log
+    city: Chicago, IL
+    lat: 41.9321
+    lng: -87.6918
+
+  - id: fox-theater-oakland
+    name: Fox Theater
+    city: Oakland, CA
+    lat: 37.8082
+    lng: -122.27
+
+  - id: gman-tavern
+    name: Gman Tavern
+    city: Chicago, IL
+    lat: 41.95
+    lng: -87.6589
+
+  - id: greek-theatre-la
+    name: Greek Theatre
+    city: Los Angeles, CA
+    lat: 34.1196
+    lng: -118.2963
+
+  - id: hideout
+    name: The Hideout
+    city: Chicago, IL
+    lat: 41.9134
+    lng: -87.6625
+
+  - id: hinterland
+    name: Hinterland
+    city: Saint Charles, IA
+    lat: 41.2937
+    lng: -93.8183
+    unverified: true
+
+  - id: house-of-blues-chicago
+    name: House of Blues
+    city: Chicago, IL
+    lat: 41.8885
+    lng: -87.629
+
+  - id: northerly-island
+    name: Huntington Bank Pavilion at Northerly Island
+    city: Chicago, IL
+    lat: 41.8624
+    lng: -87.6087
+
+  - id: iowa-state-fair
+    name: Iowa State Fair Grandstand
+    city: Des Moines, IA
+    lat: 41.5961
+    lng: -93.5536
+
+  - id: judson-moore
+    name: "Judson & Moore Distillery"
+    city: Chicago, IL
+    lat: 41.9368
+    lng: -87.6927
+    unverified: true
+
+  - id: water-works-park
+    name: Lauridsen Amphitheater at Water Works Park
+    city: Des Moines, IA
+    lat: 41.5742
+    lng: -93.6766
+
+  - id: lincoln-hall
+    name: Lincoln Hall
+    city: Chicago, IL
+    lat: 41.9258
+    lng: -87.6497
+
+  - id: lodge-room
+    name: Lodge Room
+    city: Los Angeles, CA
+    lat: 34.1112
+    lng: -118.1918
+    unverified: true
+
+  - id: mcgrath-amphitheatre
+    name: McGrath Amphitheatre
+    city: Cedar Rapids, IA
+    lat: 41.9721
+    lng: -91.6713
+    unverified: true
+
+  - id: metro
+    name: Metro
+    city: Chicago, IL
+    lat: 41.9496
+    lng: -87.6588
+
+  - id: orange-peel
+    name: The Orange Peel
+    city: Asheville, NC
+    lat: 35.5918
+    lng: -82.5527
+
+  - id: palace-theatre-st-paul
+    name: Palace Theatre
+    city: St. Paul, MN
+    lat: 44.9478
+    lng: -93.0973
+
+  - id: pitchfork-fest
+    name: Pitchfork Music Festival
+    city: Chicago, IL
+    lat: 41.8846
+    lng: -87.6655
+
+  - id: red-rocks
+    name: Red Rocks Amphitheatre
+    city: Morrison, CO
+    lat: 39.6654
+    lng: -105.2057
+
+  - id: riot-fest
+    name: Riot Fest
+    city: Chicago, IL
+    lat: 41.8605
+    lng: -87.6995
+
+  - id: riverside-theater
+    name: Riverside Theater
+    city: Milwaukee, WI
+    lat: 43.0387
+    lng: -87.9124
+
+  - id: riviera-theatre
+    name: Riviera Theatre
+    city: Chicago, IL
+    lat: 41.9685
+    lng: -87.6593
+
+  - id: salt-shed
+    name: The Salt Shed
+    city: Chicago, IL
+    lat: 41.9072
+    lng: -87.6575
+    unverified: true
+
+  - id: salt-shed-fairgrounds
+    name: The Salt Shed Fairgrounds
+    city: Chicago, IL
+    lat: 41.9065
+    lng: -87.6585
+    unverified: true
+
+  - id: schubas
+    name: Schubas Tavern
+    city: Chicago, IL
+    lat: 41.9394
+    lng: -87.6637
+
+  - id: sleeping-village
+    name: Sleeping Village
+    city: Chicago, IL
+    lat: 41.9393
+    lng: -87.7206
+
+  - id: slowdown
+    name: Slowdown
+    city: Omaha, NE
+    lat: 41.2668
+    lng: -95.9312
+    unverified: true
+
+  - id: square-roots-fest
+    name: Square Roots Fest
+    city: Chicago, IL
+    lat: 41.9658
+    lng: -87.6885
+    unverified: true
+
+  - id: stephens-auditorium
+    name: Stephens Auditorium
+    city: Ames, IA
+    lat: 42.0254
+    lng: -93.6383
+    unverified: true
+
+  - id: subterranean
+    name: Subterranean
+    city: Chicago, IL
+    lat: 41.9104
+    lng: -87.678
+
+  - id: surly-festival-field
+    name: Surly Brewing Festival Field
+    city: Minneapolis, MN
+    lat: 44.9731
+    lng: -93.2092
+    unverified: true
+
+  - id: t-mobile-center
+    name: T-Mobile Center
+    city: Kansas City, MO
+    lat: 39.0974
+    lng: -94.58
+
+  - id: thalia-hall
+    name: Thalia Hall
+    city: Chicago, IL
+    lat: 41.8576
+    lng: -87.6567
+
+  - id: united-center
+    name: United Center
+    city: Chicago, IL
+    lat: 41.8807
+    lng: -87.6742
+
+  - id: west-fest
+    name: West Fest
+    city: Chicago, IL
+    lat: 41.8962
+    lng: -87.6765
+    unverified: true
+
+  - id: wicker-park-fest
+    name: Wicker Park Fest
+    city: Chicago, IL
+    lat: 41.9087
+    lng: -87.6745
+    unverified: true
+
+  - id: woolys
+    name: Wooly’s
+    city: Des Moines, IA
+    lat: 41.5893
+    lng: -93.6126
+
+  - id: wrigley-field
+    name: Wrigley Field
+    city: Chicago, IL
+    lat: 41.9484
+    lng: -87.6553
