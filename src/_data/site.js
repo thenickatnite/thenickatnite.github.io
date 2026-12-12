@@ -21,7 +21,7 @@ export default {
   nav: [
     { label: "Home", url: "/" },
     { label: "Live Music Map", url: "/music/" },
-    { label: "JRAD & Jams", url: "/jam/" },
+    { label: "Jam Bands", url: "/jam/" },
     { label: "Movie Corner", url: "/movies/" },
     { label: "Holiday Letters", url: "/letters/" },
     { label: "Links", url: "/links/" },
