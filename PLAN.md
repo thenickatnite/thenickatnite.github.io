@@ -95,7 +95,7 @@ Venues and shows live in separate files so coordinates are entered once per venu
 3. HTML validation.
 4. Link checks: internal links block the merge, external links (lychee) only warn.
 5. Check that `_headers` contains the expected CSP and security headers.
-6. Lighthouse CI: accessibility must score 100, plus performance and page-weight budgets. The map page will get its own budget. It audits the pages listed in `lighthouserc.json`, so letter pages are checked by hand.
+6. Lighthouse CI: accessibility must score 100, plus performance and page-weight budgets. The map page has its own budget. It audits one page of each kind (home, a plain page, jam, a letter, music, a playlist month), twice each, and asserts on the better run so one slow runner can't fail the build.
 7. Deploy a preview to `workers.dev` and comment the URL on the PR.
 
 **On merge to `master`**: build, then deploy to production with `wrangler`.
