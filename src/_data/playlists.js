@@ -5,6 +5,7 @@
 // length-capped string, and links must point at music.apple.com. Templates autoescape on top.
 // If Apple Music is unreachable, a month falls back to the copy published at
 // /assets/data/playlists.json, then to any hand-typed tracks in the YAML.
+import { existsSync } from "node:fs";
 import { checkRecord, failIfProblems, loadYaml } from "../../lib/load-yaml.js";
 
 const FILE = "data/playlists.yaml";
@@ -13,6 +14,14 @@ const APPLE_PREFIX = "https://music.apple.com/";
 const TIMEOUT_MS = 10_000;
 const CONCURRENCY = 4;
 const MAX_TRACKS = 200;
+
+// Cover photos made by scripts/playlist-covers.js: <month>-<width>.{avif,webp}.
+const COVER_DIR = "src/assets/img/playlists";
+const COVER_SIZES = [160, 320, 640];
+const coverFor = (month) =>
+  COVER_SIZES.every((width) => existsSync(`${COVER_DIR}/${month}-${width}.avif`) && existsSync(`${COVER_DIR}/${month}-${width}.webp`))
+    ? `/assets/img/playlists/${month}`
+    : "";
 
 const MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 
@@ -163,6 +172,7 @@ export default async function () {
       url: entry.url ?? "",
       note: entry.note ?? "",
       placeholder: entry.placeholder === true,
+      cover: coverFor(entry.month),
       inProgress: entry.month === thisMonth,
       tracks,
       length: seconds && tracks.every((track) => track.seconds) ? formatLength(seconds) : "",

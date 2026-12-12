@@ -20,12 +20,22 @@ description: A song a day, one Apple Music playlist a month, since 2023.
 </nav>
 
 {%- for group in playlists.years %}
+{%- set firstYear = loop.first %}
 <section aria-labelledby="year-{{ group.year }}">
 <h2 id="year-{{ group.year }}">{{ group.year }}</h2>
 <ul class="month-grid">
 {%- for month in group.months %}
   <li{% if month.placeholder %} class="placeholder"{% endif %}>
-    <a class="month-name" href="/playlists/{{ month.month }}/">{{ month.name }}</a>
+    <a class="month-name" href="/playlists/{{ month.month }}/">
+      {%- if month.cover %}
+      <picture class="cover">
+        <source type="image/avif" srcset="{{ month.cover }}-160.avif 160w, {{ month.cover }}-320.avif 320w" sizes="(min-width: 40rem) 11rem, 45vw">
+        <img src="{{ month.cover }}-320.webp" srcset="{{ month.cover }}-160.webp 160w, {{ month.cover }}-320.webp 320w" sizes="(min-width: 40rem) 11rem, 45vw" alt="" width="320" height="320"{% if not (firstYear and loop.index <= 4) %} loading="lazy"{% endif %} decoding="async">
+      </picture>
+      {%- else %}
+      <span class="cover cover-missing"></span>
+      {%- endif %}
+      {{ month.name }}</a>
     <p>{{ month.tracks.length }} song{% if month.tracks.length != 1 %}s{% endif %}{% if month.length %} &middot; {{ month.length }}{% endif %}</p>
     {%- if month.inProgress %}
     <p><span class="tag">In progress</span></p>
