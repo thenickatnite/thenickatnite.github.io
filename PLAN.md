@@ -112,7 +112,7 @@ Deploys go through GitHub Actions instead of Cloudflare's Git integration, so th
 2. ✅ **CI/CD + hosting**: buy the domain, set up the Cloudflare project, workflows, headers, branch protection, Dependabot and the github.io redirect.
 3. ✅ **Look and feel** (kept the original look; added favicon, 88x31 button, GIF support): palette, fonts, buttons, counter, GIF accents, mobile pass.
 4. 🔨 **Content pages**: Letterboxd box ✅, holiday letters + feed ✅, link previews, sitemap and robots.txt ✅ (PR #16). JRAD & Jams ✅ (PR #18). Still to do: hand-written movie takes, the monthly playlists page (in progress) and the links list.
-5. 🔨 **Music map v1**: data and validation ✅, show list page that works without JS ✅ (PR #17, 84 shows 2023–2026). In progress: a MapLibre map using a temporary public demo basemap, with venue pins that list the artists seen there.
+5. ✅ **Music map v1**: data and validation, show list page that works without JS (PR #17, 84 shows 2023–2026), and a MapLibre map on the OpenFreeMap basemap as a temporary stand-in, with clustered venue pins that list the artists seen there.
 6. **Map v2**: self-hosted PMTiles on R2, the custom retro style, and jam-family highlighting.
 7. **Content backfill**: ongoing (shows before 2023, new shows as they happen, a new playlist each month).
 

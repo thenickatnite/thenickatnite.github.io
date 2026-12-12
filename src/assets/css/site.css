@@ -260,6 +260,70 @@ img { max-width: 100%; height: auto; }
   font-size: 0.9375rem;
 }
 
+/* Live music: the map. Its box keeps a fixed size whether or not the script starts, so the
+   page doesn't shift when the map appears. */
+.map-fallback {
+  margin: 0;
+  padding: 1rem;
+}
+.map-help {
+  font-size: 0.875rem;
+}
+.map-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(14rem, 1fr);
+  gap: 0.75rem;
+}
+.map-canvas {
+  height: 28rem;
+  border: 2px inset var(--bevel-dark);
+  background: #fbf6e4;
+}
+.map-panel {
+  padding: 0.625rem 0.75rem;
+  background: var(--paper);
+  border: 2px inset var(--bevel-dark);
+  max-height: 28rem;
+  overflow-y: auto;
+}
+.map-panel label {
+  display: block;
+  font-weight: bold;
+}
+.map-panel select {
+  width: 100%;
+  margin: 0.25rem 0 0.5rem;
+  font: inherit;
+}
+.venue-details h3 {
+  margin: 0.25rem 0 0;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1.25rem;
+}
+.venue-details .where {
+  margin: 0.125rem 0 0.5rem;
+  font-style: italic;
+}
+.venue-shows {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+.venue-shows li {
+  margin-bottom: 0.375rem;
+}
+.venue-shows time {
+  display: block;
+  font-weight: bold;
+}
+@media (max-width: 40rem) {
+  .map-layout {
+    grid-template-columns: 1fr;
+  }
+  .map-canvas {
+    height: 22rem;
+  }
+}
+
 /* Live music: show list and venue table */
 .show-stats {
   font-weight: bold;

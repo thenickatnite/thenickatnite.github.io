@@ -8,6 +8,14 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addPassthroughCopy("src/_headers");
   eleventyConfig.addPassthroughCopy("src/_redirects");
+  // MapLibre GL JS for the Live Music Map, self-hosted from the pinned npm package. The worker
+  // file has to sit next to the main module, which loads it by relative URL.
+  eleventyConfig.addPassthroughCopy({
+    "node_modules/maplibre-gl/dist/maplibre-gl.mjs": "assets/vendor/maplibre/maplibre-gl.mjs",
+    "node_modules/maplibre-gl/dist/maplibre-gl-worker.mjs": "assets/vendor/maplibre/maplibre-gl-worker.mjs",
+    "node_modules/maplibre-gl/dist/maplibre-gl.css": "assets/vendor/maplibre/maplibre-gl.css",
+    "node_modules/maplibre-gl/LICENSE.txt": "assets/vendor/maplibre/LICENSE.txt",
+  });
 
   eleventyConfig.addWatchTarget("data/");
 
