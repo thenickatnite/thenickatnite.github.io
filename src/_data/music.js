@@ -27,6 +27,13 @@ const SHOW = {
   notes: { type: "string" },
   tags: { type: "string-list", oneOf: Object.keys(TAGS) },
   recording: { type: "https-url" },
+  setlist: {
+    type: "list",
+    items: {
+      set: { type: "string" },
+      songs: { type: "string-list", required: true },
+    },
+  },
   unverified: { type: "boolean" },
   placeholder: { type: "boolean" },
 };
