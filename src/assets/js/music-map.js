@@ -1,6 +1,17 @@
 // Live Music Map: an interactive map of every venue on the page, built on self-hosted MapLibre.
 // The show list below the map works without this script; the map only adds to it.
-import * as maplibregl from "/assets/vendor/maplibre/maplibre-gl.mjs";
+// MapLibre is about 1.6 MB of script, so it isn't fetched with the page. It loads on the visitor's
+// first scroll, tap, key press or mouse move, which keeps the page itself light and fast.
+const MAPLIBRE = "/assets/vendor/maplibre/maplibre-gl.mjs";
+const MAPLIBRE_CSS = "/assets/vendor/maplibre/maplibre-gl.css";
+
+const loadStylesheet = (href) =>
+  new Promise((resolve, reject) => {
+    const link = Object.assign(document.createElement("link"), { rel: "stylesheet", href });
+    link.addEventListener("load", resolve, { once: true });
+    link.addEventListener("error", () => reject(new Error(`${href} failed to load`)), { once: true });
+    document.head.append(link);
+  });
 
 const section = document.getElementById("music-map");
 const picker = document.getElementById("venue-picker");
@@ -44,9 +55,14 @@ const showVenue = (venue) => {
 };
 
 const start = async () => {
-  const response = await fetch("/music/venues.geojson");
-  if (!response.ok) throw new Error(`venues.geojson: HTTP ${response.status}`);
-  const geojson = await response.json();
+  const [maplibregl, geojson] = await Promise.all([
+    import(MAPLIBRE),
+    fetch("/music/venues.geojson").then((response) => {
+      if (!response.ok) throw new Error(`venues.geojson: HTTP ${response.status}`);
+      return response.json();
+    }),
+    loadStylesheet(MAPLIBRE_CSS),
+  ]);
   const venues = new Map(geojson.features.map((f) => [f.properties.id, { ...f.properties, lngLat: f.geometry.coordinates }]));
 
   const bounds = new maplibregl.LngLatBounds();
@@ -145,7 +161,10 @@ const start = async () => {
   picker.addEventListener("change", () => select(picker.value));
 };
 
-if (section && picker && details) {
+const TRIGGERS = ["pointerdown", "pointermove", "touchstart", "keydown", "wheel", "scroll", "focusin"];
+
+const startOnce = () => {
+  for (const type of TRIGGERS) removeEventListener(type, startOnce, true);
   start().catch((error) => {
     // No WebGL, a blocked request or similar: keep the fallback note and let the list do the job.
     const box = document.getElementById("map");
@@ -153,4 +172,8 @@ if (section && picker && details) {
     picker.disabled = true;
     console.warn("Live Music Map could not start:", error);
   });
+};
+
+if (section && picker && details) {
+  for (const type of TRIGGERS) addEventListener(type, startOnce, { capture: true, passive: true });
 }
