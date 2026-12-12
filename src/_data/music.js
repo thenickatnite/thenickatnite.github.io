@@ -5,6 +5,7 @@ const SHOWS_FILE = "data/shows.yaml";
 
 const TAGS = {
   "dead-family": "Dead family",
+  jam: "Jam band",
   festival: "Festival",
 };
 
@@ -25,6 +26,7 @@ const SHOW = {
   bands: { type: "string-list", required: true },
   notes: { type: "string" },
   tags: { type: "string-list", oneOf: Object.keys(TAGS) },
+  recording: { type: "https-url" },
   unverified: { type: "boolean" },
   placeholder: { type: "boolean" },
 };
@@ -82,8 +84,26 @@ export default function () {
     .filter((venue) => venue.shows.length)
     .sort((a, b) => b.shows.length - a.shows.length || a.name.localeCompare(b.name));
 
+  // Almost Dead & Jams page: Dead-family and jam shows, grouped by headliner.
+  // Joe Russo's Almost Dead leads; the rest go most-seen first, then by name.
+  const jamShows = past.filter((show) => show.tags.includes("dead-family") || show.tags.includes("jam"));
+  const jamBands = [];
+  for (const show of jamShows) {
+    const band = show.bands[0];
+    let group = jamBands.find((g) => g.band === band);
+    if (!group) jamBands.push((group = { band, shows: [] }));
+    group.shows.push(show);
+  }
+  const leads = (g) => (/almost dead/i.test(g.band) ? 0 : 1);
+  jamBands.sort((a, b) => leads(a) - leads(b) || b.shows.length - a.shows.length || a.band.localeCompare(b.band));
+
   return {
     shows: past,
+    jam: {
+      bands: jamBands,
+      shows: jamShows.length,
+      recordings: jamShows.filter((show) => show.recording).length,
+    },
     years,
     venues: venueList,
     tagLabels: TAGS,

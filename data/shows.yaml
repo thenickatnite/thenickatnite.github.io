@@ -5,7 +5,9 @@
 #   venue       (required) a venue id from data/venues.yaml
 #   bands       (required) a list, headliner first, e.g. [Dead & Company] or [Wilco, Feist]
 #   notes       (optional) a sentence or a paragraph
-#   tags        (optional) a list from: dead-family, festival
+#   tags        (optional) a list from: dead-family, jam, festival. Shows tagged dead-family
+#               or jam appear on the Almost Dead & Jams page.
+#   recording   (optional) https link to a recording of this exact show, e.g. on archive.org
 #   unverified  (optional) true means Claude guessed part of this entry; check it and delete
 #               the flag
 #   placeholder (optional) true marks an example entry; delete it once real shows are in
@@ -41,6 +43,7 @@ shows:
     venue: salt-shed
     bands: ["Joe Russo’s Almost Dead"]
     tags: [dead-family]
+    recording: https://archive.org/details/jrad2026-10-02
 
   - date: 2026-08-02
     venue: hideout
@@ -114,11 +117,13 @@ shows:
     venue: greek-theatre-la
     bands: ["Joe Russo’s Almost Dead"]
     tags: [dead-family]
+    recording: https://archive.org/details/jrad2025-10-25
 
   - date: 2025-10-24
     venue: fox-theater-oakland
     bands: ["Joe Russo’s Almost Dead"]
     tags: [dead-family]
+    recording: https://archive.org/details/jrad2025-10-24
 
   - date: 2025-09-10
     venue: empty-bottle
@@ -152,16 +157,19 @@ shows:
     venue: palace-theatre-st-paul
     bands: ["Joe Russo’s Almost Dead"]
     tags: [dead-family]
+    recording: https://archive.org/details/jrad2024-12-07
 
   - date: 2024-12-06
     venue: salt-shed
     bands: ["Joe Russo’s Almost Dead"]
     tags: [dead-family]
+    recording: https://archive.org/details/jrad2024-12-06
 
   - date: 2024-12-05
     venue: riverside-theater
     bands: ["Joe Russo’s Almost Dead"]
     tags: [dead-family]
+    recording: https://archive.org/details/jrad2024-12-05
 
   - date: 2024-11-23
     venue: hideout
@@ -213,6 +221,8 @@ shows:
   - date: 2024-09-01
     venue: northerly-island
     bands: ["King Gizzard & the Lizard Wizard", "Geese"]
+    tags: [jam]
+    recording: https://archive.org/details/kglw2024-09-01
 
   - date: 2024-08-31
     venue: judson-moore
@@ -262,6 +272,7 @@ shows:
     venue: red-rocks
     bands: ["Joe Russo’s Almost Dead"]
     tags: [dead-family]
+    recording: https://archive.org/details/jrad2024-06-01
 
   - date: 2024-05-26
     venue: aragon-ballroom
@@ -298,6 +309,7 @@ shows:
   - date: 2023-09-08
     venue: surly-festival-field
     bands: ["Ween"]
+    tags: [jam]
 
   - date: 2023-08-14
     venue: iowa-state-fair
@@ -347,11 +359,13 @@ shows:
     venue: wrigley-field
     bands: ["Dead and Company"]
     tags: [dead-family]
+    recording: https://archive.org/details/deadco2023-06-10
 
   - date: 2023-06-09
     venue: wrigley-field
     bands: ["Dead and Company"]
     tags: [dead-family]
+    recording: https://archive.org/details/deadco2023-06-09
 
   - date: 2023-03-25
     venue: riviera-theatre
@@ -369,6 +383,7 @@ shows:
     venue: stephens-auditorium
     bands: ["Bobby Weir and the Wolf Bros"]
     tags: [dead-family]
+    recording: https://archive.org/details/bw2023-03-02.sibert.matrix.flac16
 
   - date: 2023-02-18
     venue: t-mobile-center
