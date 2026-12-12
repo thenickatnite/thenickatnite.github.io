@@ -1,0 +1,50 @@
+---
+pagination:
+  data: playlists.months
+  size: 1
+  alias: playlist
+permalink: "/playlists/{{ playlist.month }}/"
+eleventyComputed:
+  title: "{{ playlist.name }}"
+  description: "Nick's song-a-day playlist for {{ playlist.name }}."
+---
+
+<p class="breadcrumb"><a href="/playlists/">All monthly playlists</a></p>
+
+{%- if playlist.title and playlist.title != playlist.name %}
+<p class="playlist-title">&ldquo;{{ playlist.title }}&rdquo;</p>
+{%- endif %}
+
+<p class="show-stats">{{ playlist.tracks.length }} song{% if playlist.tracks.length != 1 %}s{% endif %}{% if playlist.length %} &middot; {{ playlist.length }}{% endif %}{% if playlist.inProgress %} &middot; still filling up{% endif %}</p>
+
+{%- if playlist.note %}
+<p>{{ playlist.note }}</p>
+{%- endif %}
+
+{%- if playlist.url %}
+<p><a class="listen" href="{{ playlist.url }}">Listen on Apple Music</a></p>
+{%- endif %}
+
+{% if playlist.tracks.length %}
+<ol class="track-list{% if playlist.placeholder %} placeholder{% endif %}">
+{%- for track in playlist.tracks %}
+  <li>
+    <span class="track-title">{% if track.url %}<a href="{{ track.url }}">{{ track.title }}</a>{% else %}{{ track.title }}{% endif %}</span>
+    <span class="track-artist">{{ track.artist }}{% if track.album %} &middot; <i>{{ track.album }}</i>{% endif %}</span>
+  </li>
+{%- endfor %}
+</ol>
+{% else %}
+<p>No songs yet. Give it a day.</p>
+{% endif %}
+
+<nav class="month-pager" aria-label="Other months">
+  <ul>
+    {%- if playlist.older %}
+    <li><a href="/playlists/{{ playlist.older.month }}/" rel="prev">&larr; {{ playlist.older.name }}</a></li>
+    {%- endif %}
+    {%- if playlist.newer %}
+    <li class="newer"><a href="/playlists/{{ playlist.newer.month }}/" rel="next">{{ playlist.newer.name }} &rarr;</a></li>
+    {%- endif %}
+  </ul>
+</nav>

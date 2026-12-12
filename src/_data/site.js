@@ -21,6 +21,7 @@ export default {
   nav: [
     { label: "Home", url: "/" },
     { label: "Live Music Map", url: "/music/" },
+    { label: "Monthly Playlists", url: "/playlists/" },
     { label: "Grateful Dead", url: "/dead/" },
     { label: "Movie Corner", url: "/movies/" },
     { label: "Holiday Letters", url: "/letters/" },

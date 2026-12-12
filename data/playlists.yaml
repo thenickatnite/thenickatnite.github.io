@@ -1,0 +1,37 @@
+# Monthly playlists: a song a day, one Apple Music playlist per month, since 2023.
+#
+# One entry per month. Fields:
+#   month       (required) YYYY-MM
+#   url         (optional) the playlist's Apple Music share link,
+#               e.g. https://music.apple.com/us/playlist/december-2026/pl.u-AbCdEf123
+#               The playlist must be public ("Show on My Profile and in Search" in Apple Music).
+#               When it's set, the build pulls the track list from Apple Music.
+#   title       (optional) the playlist's name, if it isn't just the month
+#   note        (optional) a sentence about the month
+#   tracks      (optional) a hand-typed track list ({ title, artist, album }), used only when
+#               there's no url or Apple Music can't be reached
+#   placeholder (optional) true marks an example entry; delete it once the month is real
+#
+# The build checks this file and stops with a message if something's off.
+
+playlists:
+  - month: 2026-12
+    note: Sample month. Replace with the real December playlist link.
+    placeholder: true
+    tracks:
+      - { title: Sample Song One, artist: Sample Artist, album: Sample Album }
+      - { title: Sample Song Two, artist: Another Sample Band }
+      - { title: Sample Song Three, artist: Sample Artist, album: Sample Album }
+
+  - month: 2026-11
+    note: Sample month. Replace with the real November playlist link.
+    placeholder: true
+    tracks:
+      - { title: Sample Song Four, artist: Third Sample Band }
+      - { title: Sample Song Five, artist: Sample Artist }
+
+  - month: 2023-01
+    note: Sample month. Where it all started (if January 2023 was the first one).
+    placeholder: true
+    tracks:
+      - { title: Sample Song Six, artist: Another Sample Band, album: Sample EP }

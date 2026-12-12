@@ -43,6 +43,7 @@ See [PLAN.md](PLAN.md) for the roadmap.
 
 - **`data/dead.yaml`** holds favorite Grateful Dead shows. The file's comments list the fields. The build checks every entry and stops with a clear message on a typo, a bad date or a missing field.
 - **`data/venues.yaml`** and **`data/shows.yaml`** feed the Live Music Map's show list. Each venue (name, city, coordinates) is entered once and shows point at it by id. A show is only published once its date has passed (Chicago time), and the build stops on an unknown venue id, a bad date or out-of-range coordinates. `unverified: true` marks a guess to double-check.
+- **`data/playlists.yaml`** lists the monthly song-a-day playlists: one entry per month with its Apple Music share link (the playlist must be public). At build time each linked playlist's public page is fetched and its track list read from the page's embedded data; CI's daily rebuild keeps the current month fresh. Apple's data is reduced to plain, length-capped strings, and links must point at `music.apple.com`. If Apple Music is down, a month reuses the copy published at `/assets/data/playlists.json`, then any hand-typed `tracks` in the YAML. Pages: `/playlists/` and `/playlists/YYYY-MM/`.
 - **Letterboxd:** the Movie Corner's "Recently Watched" list is fetched from the RSS feed at build time, and CI rebuilds daily to keep it fresh. Feed text is reduced to plain text and shape-checked, and templates autoescape. If Letterboxd is down, the build reuses the copy published at `/assets/data/letterboxd.json`.
 
 ## Adding things to pages

@@ -356,3 +356,65 @@ pre.copy {
     margin: 0 auto 1rem;
   }
 }
+
+/* Monthly playlists */
+.month-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+  gap: 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+.month-grid > li {
+  padding: 0.5rem 0.75rem;
+  background: var(--paper);
+  border: 2px inset var(--bevel-dark);
+}
+.month-grid p {
+  margin: 0.25rem 0 0;
+  font-size: 0.875rem;
+}
+.month-grid .month-name {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+.month-grid .placeholder,
+.track-list.placeholder {
+  border-style: dashed;
+}
+.playlist-title {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1.25rem;
+  font-style: italic;
+}
+.track-list {
+  padding: 0.5rem 1rem 0.5rem 2.75rem;
+  background: var(--paper);
+  border: 2px inset var(--bevel-dark);
+}
+.track-list li {
+  padding: 0.25rem 0;
+}
+.track-list li + li {
+  border-top: 1px dotted var(--bevel-dark);
+}
+.track-title {
+  display: block;
+  font-weight: bold;
+}
+.track-artist {
+  display: block;
+  font-size: 0.875rem;
+}
+.month-pager ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0;
+  list-style: none;
+}
+.month-pager .newer {
+  margin-left: auto;
+}
