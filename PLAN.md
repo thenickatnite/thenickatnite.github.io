@@ -19,7 +19,7 @@ A small, playful personal site with a tasteful web 1.0 look. It works on phones,
 
 1. **Home / about**: who Nick is (the fun version), a fake visitor counter, an "under construction" corner and a site map.
 2. **Live music map**: a zoomable map of every venue, with pins clustered by city. Clicking a pin shows the venue, dates, bands and notes. A list view below the map works without JS and for screen readers.
-3. **JRAD & Jams** (replaced the Grateful Dead shrine): every JRAD, Dead-family and jam band show from the music data, each linked to its archive.org tape.
+3. **Jam Bands** (replaced the Grateful Dead shrine): every JRAD, Dead-family and jam band show from the music data, each linked to its archive.org tape.
 4. **Movie corner**: a few hand-written takes plus a "recently watched" box pulled from Letterboxd RSS at build time.
 5. **Links / buttons**: a links page with 88x31 buttons.
 6. **The boring page**: one short work blurb and the resume PDF, labeled as boring.

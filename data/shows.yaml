@@ -6,7 +6,7 @@
 #   bands       (required) a list, headliner first, e.g. [Dead & Company] or [Wilco, Feist]
 #   notes       (optional) a sentence or a paragraph
 #   tags        (optional) a list from: dead-family, jam, festival. Shows tagged dead-family
-#               or jam appear on the Almost Dead & Jams page.
+#               or jam appear on the Jam Bands page.
 #   recording   (optional) https link to a recording of this exact show, e.g. on archive.org
 #   setlist     (optional) a list of sets, each with an optional name and its songs:
 #                 setlist:
