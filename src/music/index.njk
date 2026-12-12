@@ -62,6 +62,9 @@ script: /assets/js/music-map.js
     {%- if show.notes %}
     <p>{{ show.notes }}</p>
     {%- endif %}
+    {%- if show.recording %}
+    <p><a href="{{ show.recording }}">Listen on the Internet Archive<span class="visually-hidden">: {{ show.bands[0] }}, {{ show.date | readableDate }}</span></a></p>
+    {%- endif %}
   </li>
 {%- endfor %}
 </ol>

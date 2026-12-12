@@ -18,7 +18,7 @@ export const render = ({ music }) =>
         name: venue.name,
         city: venue.city,
         count: venue.shows.length,
-        shows: venue.shows.map((show) => ({ date: show.date, bands: show.bands, tags: show.tags })),
+        shows: venue.shows.map((show) => ({ date: show.date, bands: show.bands, tags: show.tags, recording: show.recording })),
       },
     })),
   });

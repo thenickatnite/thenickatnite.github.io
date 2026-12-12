@@ -32,6 +32,9 @@ const showVenue = (venue) => {
         el("li", {}, [
           el("time", { dateTime: show.date, textContent: readableDate(show.date) }),
           document.createTextNode(` ${show.bands.join(", ")}`),
+          ...(show.recording?.startsWith("https://")
+            ? [document.createTextNode(" "), el("a", { href: show.recording, textContent: "(tape)" })]
+            : []),
         ]),
       ),
     ),

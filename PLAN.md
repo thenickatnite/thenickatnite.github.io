@@ -1,5 +1,7 @@
 # thenickatnite — site rebuild plan
 
+_Last updated: 2026-12-12._
+
 A small, playful personal site with a tasteful web 1.0 look. It works on phones, is static and secure, and every change ships through CI.
 
 ## Decisions
@@ -10,6 +12,7 @@ A small, playful personal site with a tasteful web 1.0 look. It works on phones,
 | Stack | Eleventy 3 (Markdown + Nunjucks templates) that outputs plain HTML/CSS. Vanilla JS only where needed. |
 | Look | Tasteful homage: pixel/bitmap accents, 88x31 buttons, a fake hit counter, a few GIFs. Modern responsive CSS underneath. |
 | Hosting | Cloudflare (static assets) at `nickbrown.live`, bought through Cloudflare Registrar. `thenickatnite.github.io` redirects to it. |
+| Playlists | Track lists pulled from the public Apple Music playlist pages at build time, with a cached JSON fallback. No embedded players, so no third-party frames or scripts. |
 | Map | MapLibre GL + self-hosted PMTiles in an R2 bucket. Custom retro style. |
 | Dynamic features | None. The counter and similar touches are jokes. No backend. |
 | Analytics | Cloudflare Web Analytics (cookieless, no banner). |
@@ -17,35 +20,43 @@ A small, playful personal site with a tasteful web 1.0 look. It works on phones,
 
 ## Sections
 
-1. **Home / about**: who Nick is (the fun version), a fake visitor counter, an "under construction" corner and a site map.
-2. **Live music map**: a zoomable map of every venue, with pins clustered by city. Clicking a pin shows the venue, dates, bands and notes. A list view below the map works without JS and for screen readers.
-3. **Grateful Dead shrine**: favorite shows (date, venue, why it rules, archive.org link). Dead-family shows from the music data are highlighted on the map.
-4. **Movie corner**: a few hand-written takes plus a "recently watched" box pulled from Letterboxd RSS at build time.
-5. **Links / buttons**: a links page with 88x31 buttons.
-6. **The boring page**: one short work blurb and the resume PDF, labeled as boring.
+Status as of 2026-12-12: ✅ done, 🔨 in progress, 📝 stub or planned.
 
-## Repo layout (target)
+1. ✅ **Home / about**: who Nick is (the fun version), a fake visitor counter, an "under construction" corner and a site map.
+2. 🔨 **Live music map**: a zoomable map of every venue, with pins clustered by city. Clicking a pin shows the venue, dates, bands and notes. A list view below the map works without JS and for screen readers. _The show list is live (84 shows, 2023–2026, PR #17). The interactive map, with venue pins that show the artists seen there, is in progress._
+3. ✅ **JRAD & Jams** (replaced the Grateful Dead shrine, PR #18): every JRAD, Dead-family and jam band show from the music data at `/jam/`, each linked to its archive.org tape, with setlists that pop open without JS. `/dead/` redirects there. Later, these shows get highlighted on the map.
+4. 🔨 **Movie corner**: a few hand-written takes plus a "recently watched" box pulled from Letterboxd RSS at build time. _The Letterboxd box is live; the hand-written takes are still to come._
+5. 📝 **Monthly playlists** (new): Nick's song-a-day playlists, one per month since 2023, on Apple Music. `/playlists/` shows a year grid, stats and top artists, and each month gets a track-list page at `/playlists/YYYY-MM/` that links to Apple Music. Data lives in `data/playlists.yaml`, and track lists come from the public playlist pages at build time, falling back to `/assets/data/playlists.json` (like Letterboxd). _In progress; waiting on the playlist links._
+6. ✅ **Holiday letters**: the yearly letters (2025, 2026) with an Atom feed at `/letters/feed.xml`.
+7. 📝 **Links / buttons**: a links page with 88x31 buttons. _Nick's own button and copy-paste HTML are up; the list of cool sites is still empty._
+8. ✅ **The boring page**: one short work blurb and the resume PDF, labeled as boring.
+
+## Repo layout
 
 ```
 .
+├── data/                      # hand-edited content, checked by the build
+│   ├── venues.yaml            # id, name, city, lat, lng: one entry per venue
+│   ├── shows.yaml             # date, venue, bands[], notes, tags[], recording, setlist
+│   └── playlists.yaml         # one Apple Music link per month (in progress)
 ├── src/
-│   ├── _data/
-│   │   ├── venues.yaml        # id, name, city, lat, lng: one entry per venue
-│   │   ├── shows.yaml         # date, venue_id, bands[], notes, tags[] (e.g. dead-family)
-│   │   ├── dead_favorites.yaml
-│   │   └── letterboxd.js      # fetches RSS at build and falls back to cached copy
-│   ├── _includes/             # base layout, nav, footer, counter
-│   ├── assets/                # css, fonts (self-hosted), img, gifs, map style json
-│   ├── music/  movies/  dead/  links/  boring/
-│   └── index.md
-├── schemas/                   # JSON Schemas for the YAML data files
-├── public/_headers            # CSP, HSTS and other security headers
-├── scripts/                   # tile extract + R2 upload helpers
+│   ├── _data/                 # loaders that read and validate data/, plus letterboxd.js and site.js
+│   ├── _includes/             # base layout and the letter layout
+│   ├── _headers               # CSP, HSTS and other security headers
+│   ├── _redirects             # e.g. /dead/ → /jam/
+│   ├── assets/                # css, img (incl. social cards), gifs, files (resume)
+│   ├── music/  movies/  jam/  letters/  links/  playlists/
+│   ├── boring.md  index.md  404.md
+│   └── sitemap.njk  robots.njk  letters-feed.njk
+├── scripts/                   # header and link checks, GIF still frames (tile helpers later)
 ├── .github/workflows/
 ├── eleventy.config.js
+├── wrangler.jsonc
 ├── package.json / package-lock.json
 └── README.md
 ```
+
+The data files are checked by their loaders in `src/_data/` rather than separate JSON Schemas: the build stops with a clear message on a bad date, an unknown venue id or out-of-range coordinates.
 
 Venues and shows live in separate files so coordinates are entered once per venue and each show stays a short entry.
 
@@ -78,16 +89,14 @@ Venues and shows live in separate files so coordinates are entered once per venu
 
 ## CI/CD
 
-**On every PR** (all of these block merging):
-1. `npm ci` and the Eleventy build.
-2. Validate the data YAML files against JSON Schema (lat/lng ranges, dates, that every show's venue id exists).
+**On every PR** (all of these block merging unless noted):
+1. `npm audit` (high and above).
+2. `npm ci` and the Eleventy build, which also validates the data YAML (dates, lat/lng ranges, that every show's venue id exists).
 3. HTML validation.
-4. Link checks: internal links block the merge, external links only warn.
-5. axe accessibility checks on built pages.
-6. Lighthouse CI with page-weight budgets. The map page gets its own budget.
-7. `npm audit` (high and above).
-8. Check that `_headers` contains the expected CSP and security headers.
-9. Deploy a preview and comment the URL on the PR.
+4. Link checks: internal links block the merge, external links (lychee) only warn.
+5. Check that `_headers` contains the expected CSP and security headers.
+6. Lighthouse CI: accessibility must score 100, plus performance and page-weight budgets. The map page will get its own budget. It only audits the first five pages, so letter pages are checked by hand.
+7. Deploy a preview to `workers.dev` and comment the URL on the PR.
 
 **On merge to `master`**: build, then deploy to production with `wrangler`.
 
@@ -102,16 +111,21 @@ Deploys go through GitHub Actions instead of Cloudflare's Git integration, so th
 1. ✅ **Teardown + skeleton** (branch `rebuild`): delete al-folio. Add Eleventy, the base layout, nav, home page and the boring page with the resume.
 2. ✅ **CI/CD + hosting**: buy the domain, set up the Cloudflare project, workflows, headers, branch protection, Dependabot and the github.io redirect.
 3. ✅ **Look and feel** (kept the original look; added favicon, 88x31 button, GIF support): palette, fonts, buttons, counter, GIF accents, mobile pass.
-4. 🔨 **Movie corner + Dead shrine** (Letterboxd box and shrine template done; content pending): content pages and the Letterboxd data file.
-5. **Music map v1** (done): data schema, venue and show list page (works without JS), and a MapLibre map on the OpenFreeMap basemap as a temporary stand-in.
-6. **Map v2**: self-hosted PMTiles on R2, the custom retro style, and Dead-family highlighting.
-7. **Content backfill**: ongoing.
+4. 🔨 **Content pages**: Letterboxd box ✅, holiday letters + feed ✅, link previews, sitemap and robots.txt ✅ (PR #16). JRAD & Jams ✅ (PR #18). Still to do: hand-written movie takes, the monthly playlists page (in progress) and the links list.
+5. ✅ **Music map v1**: data and validation, show list page that works without JS (PR #17, 84 shows 2023–2026), and a MapLibre map on the OpenFreeMap basemap as a temporary stand-in, with clustered venue pins that list the artists seen there.
+6. **Map v2**: self-hosted PMTiles on R2, the custom retro style, and jam-family highlighting.
+7. **Content backfill**: ongoing (shows before 2023, new shows as they happen, a new playlist each month).
 
 ## Open items for Nick
 
-- [ ] Domain: **`nickbrown.live`**. Buy it through Cloudflare Registrar, then turn on auto-renew and DNSSEC. Tiles will live at `tiles.nickbrown.live`.
+- [x] Domain: **`nickbrown.live`**, live on Cloudflare. Tiles will live at `tiles.nickbrown.live`.
 - [x] Letterboxd username: `thenickatnite` (feed: `https://letterboxd.com/thenickatnite/rss/`).
-- [ ] Backfill the show list. The source is an Apple Notes table. Paste it as tab-separated text, and Claude converts it to `venues.yaml` + `shows.yaml`, looks up venue coordinates, and flags anything ambiguous for Nick to check.
+- [x] Backfill the show list for 2023–2026 (84 shows, 48 venues, from the Apple Notes table).
+- [ ] Double-check venues marked `unverified: true` in `venues.yaml`, and send shows from before 2023 if you want them on the map.
+- [ ] Monthly playlists: share the Apple Music link for each month since 2023, with each playlist set to public.
+- [ ] JRAD & Jams: any setlists or archive.org tapes still missing, and a line on why a show rules if you want one.
+- [ ] Movie corner: a few hand-written takes.
+- [ ] Links page: the sites and friends' pages to list, and any 88x31 buttons you love.
 - [x] Map coverage: North America. Extract a bounding box of about lon -170 → -50, lat 7 → 72, up to ~z10.
-- [ ] Gather assets: favorite Dead shows, movie takes, any GIFs or buttons you love.
+- [ ] Any GIFs you love for accents.
 - [ ] Repo name: keep `thenickatnite.github.io` (needed for the redirect) or rename it.

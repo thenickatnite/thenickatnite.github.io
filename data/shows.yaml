@@ -5,7 +5,16 @@
 #   venue       (required) a venue id from data/venues.yaml
 #   bands       (required) a list, headliner first, e.g. [Dead & Company] or [Wilco, Feist]
 #   notes       (optional) a sentence or a paragraph
-#   tags        (optional) a list from: dead-family, festival
+#   tags        (optional) a list from: dead-family, jam, festival. Shows tagged dead-family
+#               or jam appear on the Almost Dead & Jams page.
+#   recording   (optional) https link to a recording of this exact show, e.g. on archive.org
+#   setlist     (optional) a list of sets, each with an optional name and its songs:
+#                 setlist:
+#                   - set: Set 1
+#                     songs: ["Jack Straw", "Althea"]
+#                   - set: Encore
+#                     songs: ["Brokedown Palace"]
+#               Leave out `set:` when the set breaks aren't known.
 #   unverified  (optional) true means Claude guessed part of this entry; check it and delete
 #               the flag
 #   placeholder (optional) true marks an example entry; delete it once real shows are in
@@ -41,6 +50,29 @@ shows:
     venue: salt-shed
     bands: ["Joe Russo’s Almost Dead"]
     tags: [dead-family]
+    recording: https://archive.org/details/jrad2026-10-02
+    setlist:
+      - set: Set 1
+        songs:
+          - "Cassidy"
+          - "Touch of Grey"
+          - "I Need a Miracle"
+          - "They Love Each Other"
+          - "Uncle John's Band"
+          - "Ophelia"
+          - "Jack Straw"
+      - set: Set 2
+        songs:
+          - "Jam"
+          - "St. Stephen"
+          - "Badge"
+          - "Mountain Jam"
+          - "Dear Mr. Fantasy"
+          - "Hey Jude"
+          - "Estimated Prophet"
+          - "Bird Song"
+          - "Lawyers, Guns and Money"
+          - "Morning Dew"
 
   - date: 2026-08-02
     venue: hideout
@@ -97,6 +129,29 @@ shows:
     venue: riviera-theatre
     bands: ["Dark Star Orchestra"]
     tags: [dead-family]
+    setlist:
+      - songs:
+          - "Here Comes Sunshine"
+          - "Beat It on Down the Line"
+          - "Loser"
+          - "Black-Throated Wind"
+          - "They Love Each Other"
+          - "Cumberland Blues"
+          - "El Paso"
+          - "You Ain't Woman Enough (to Take My Man)"
+          - "Weather Report Suite"
+          - "Playing in the Band"
+          - "Mississippi Half-Step Uptown Toodeloo"
+          - "Big River"
+          - "Playing in the Band (reprise)"
+          - "He's Gone"
+          - "Truckin'"
+          - "Wharf Rat"
+          - "Sugar Magnolia"
+          - "Sunshine Daydream"
+          - "Going Down the Road Feeling Bad"
+          - "One More Saturday Night"
+          - "Piece of My Heart"
 
   - date: 2026-02-26
     venue: gman-tavern
@@ -114,11 +169,55 @@ shows:
     venue: greek-theatre-la
     bands: ["Joe Russo’s Almost Dead"]
     tags: [dead-family]
+    recording: https://archive.org/details/jrad2025-10-25
+    setlist:
+      - set: Set 1
+        songs:
+          - "Cumberland Blues"
+          - "Viola Lee Blues"
+          - "Candyman"
+          - "Eyes of the World"
+          - "The Music Never Stopped"
+          - "Fire on the Mountain"
+      - set: Set 2
+        songs:
+          - "Feel Like a Stranger"
+          - "Help on the Way"
+          - "Slipknot!"
+          - "I Need a Miracle"
+          - "Estimated Prophet"
+          - "Uncle John's Band"
+          - "Morning Dew"
+      - set: Encore
+        songs:
+          - "The Bends"
+          - "Lady With a Fan"
+          - "Terrapin Station"
 
   - date: 2025-10-24
     venue: fox-theater-oakland
     bands: ["Joe Russo’s Almost Dead"]
     tags: [dead-family]
+    recording: https://archive.org/details/jrad2025-10-24
+    setlist:
+      - set: Set 1
+        songs:
+          - "Queen Jane Approximately"
+          - "Rubin and Cherise"
+          - "After Midnight"
+          - "Black-Throated Wind"
+          - "Jack Straw"
+          - "Althea"
+      - set: Set 2
+        songs:
+          - "Beat It on Down the Line"
+          - "Shakedown Street"
+          - "Greatest Story Ever Told"
+          - "Space"
+          - "Mission in the Rain"
+          - "Deal"
+          - "Let It Grow"
+          - "Why Does Love Got to Be So Sad?"
 
   - date: 2025-09-10
     venue: empty-bottle
@@ -152,16 +251,79 @@ shows:
     venue: palace-theatre-st-paul
     bands: ["Joe Russo’s Almost Dead"]
     tags: [dead-family]
+    recording: https://archive.org/details/jrad2024-12-07
+    setlist:
+      - set: Set 1
+        songs:
+          - "Row Jimmy"
+          - "Big River"
+          - "Let It Grow"
+          - "Candyman"
+          - "Let Me Sing Your Blues Away"
+          - "Bertha"
+      - set: Set 2
+        songs:
+          - "West L.A. Fadeaway"
+          - "China Cat Sunflower"
+          - "Beat It on Down the Line"
+          - "Help on the Way"
+          - "Slipknot!"
+          - "The Eleven"
+          - "Throwing Stones"
+      - set: Encore
+        songs:
+          - "Stella Blue"
 
   - date: 2024-12-06
     venue: salt-shed
     bands: ["Joe Russo’s Almost Dead"]
     tags: [dead-family]
+    recording: https://archive.org/details/jrad2024-12-06
+    setlist:
+      - set: Set 1
+        songs:
+          - "Jack Straw"
+          - "Estimated Prophet"
+          - "He's Gone"
+          - "Only Daddy That'll Walk the Line"
+          - "Rubin and Cherise"
+          - "I Know You Rider"
+      - set: Set 2
+        songs:
+          - "Gonesville"
+          - "Brown-Eyed Women"
+          - "It Hurts Me Too"
+          - "Dancing in the Street"
+          - "The Music Never Stopped"
+          - "Terrapin Station"
+          - "Brokedown Palace"
 
   - date: 2024-12-05
     venue: riverside-theater
     bands: ["Joe Russo’s Almost Dead"]
     tags: [dead-family]
+    recording: https://archive.org/details/jrad2024-12-05
+    setlist:
+      - set: Set 1
+        songs:
+          - "Jam"
+          - "Stagger Lee"
+          - "Good Lovin'"
+          - "Shakedown Street"
+          - "Truckin'"
+          - "Fire on the Mountain"
+      - set: Set 2
+        songs:
+          - "Jam"
+          - "My Brother Esau"
+          - "The Wheel"
+          - "Loose Lucy"
+          - "Playing in the Band"
+          - "Eyes of the World"
+          - "Franklin's Tower"
+      - set: Encore
+        songs:
+          - "When I Paint My Masterpiece"
 
   - date: 2024-11-23
     venue: hideout
@@ -213,6 +375,38 @@ shows:
   - date: 2024-09-01
     venue: northerly-island
     bands: ["King Gizzard & the Lizard Wizard", "Geese"]
+    tags: [jam]
+    recording: https://archive.org/details/kglw2024-09-01
+    setlist:
+      - songs:
+          - "Robot Stop"
+          - "Big Fig Wasp"
+          - "Gamma Knife"
+          - "People-Vultures"
+          - "Mr. Beat"
+          - "Sad Pilot"
+          - "Rats in the Sky"
+          - "Daily Blues"
+          - "Cut Throat Boogie"
+          - "You Can Be Your Silhouette"
+          - "Iron Lung"
+          - "Crumbling Castle"
+          - "The Fourth Colour"
+          - "Hell"
+          - "Predator X"
+          - "Dragon"
+          - "Flamethrower"
+          - "All Is Known"
+          - "Straws in the Wind"
+          - "Welcome to an Altered Future"
+          - "Digital Black"
+          - "Han-Tyumi the Confused Cyborg"
+          - "Soy-Protein Munt Machine"
+          - "Vomit Coffin"
+          - "Murder of the Universe"
+          - "Swan Song"
+          - "Set"
+          - "Head On/Pill"
 
   - date: 2024-08-31
     venue: judson-moore
@@ -262,6 +456,28 @@ shows:
     venue: red-rocks
     bands: ["Joe Russo’s Almost Dead"]
     tags: [dead-family]
+    recording: https://archive.org/details/jrad2024-06-01
+    setlist:
+      - set: Set 1
+        songs:
+          - "Help on the Way"
+          - "Slipknot!"
+          - "Mama Tried"
+          - "Samson and Delilah"
+          - "West L.A. Fadeaway"
+          - "Rubin and Cherise"
+          - "Throwing Stones"
+      - set: Set 2
+        songs:
+          - "King Solomon's Marbles"
+          - "Bird Song"
+          - "Let It Grow"
+          - "Wharf Rat"
+          - "Cassidy"
+          - "Playing in the Band"
+      - set: Encore
+        songs:
+          - "Morning Dew"
 
   - date: 2024-05-26
     venue: aragon-ballroom
@@ -298,6 +514,42 @@ shows:
   - date: 2023-09-08
     venue: surly-festival-field
     bands: ["Ween"]
+    tags: [jam]
+    setlist:
+      - songs:
+          - "She Wanted to Leave"
+          - "Bananas and Blow"
+          - "Piss Up a Rope"
+          - "Learnin' to Love"
+          - "I Was Nothing"
+          - "The Stallion, Part 1"
+          - "It's Gonna Be (Alright)"
+          - "Touch My Tooter"
+          - "Gabrielle"
+          - "Little Birdy"
+          - "Mister, Would You Please Help My Pony?"
+          - "Take Me Away"
+          - "Springtheme"
+          - "Roses Are Free"
+          - "Cornbread Red"
+          - "Did You See Me?"
+          - "Pandy Fackler"
+          - "The Mollusk"
+          - "Polka Dot Tail"
+          - "Exactly Where I'm At"
+          - "Mutilated Lips"
+          - "Frank"
+          - "Baby Bitch"
+          - "How High Can You Fly"
+          - "Spinal Meningitis (Got Me Down)"
+          - "Buckingham Green"
+          - "Final Alarm"
+          - "I Don't Want It"
+          - "Transdermal Celebration"
+          - "Your Party"
+          - "Waving My Dick in the Wind"
+          - "Dr. Rock"
+          - "Homo Rainbow"
 
   - date: 2023-08-14
     venue: iowa-state-fair
@@ -347,11 +599,67 @@ shows:
     venue: wrigley-field
     bands: ["Dead and Company"]
     tags: [dead-family]
+    recording: https://archive.org/details/deadco2023-06-10
+    setlist:
+      - set: Set 1
+        songs:
+          - "Truckin'"
+          - "Smokestack Lightning"
+          - "Althea"
+          - "Mississippi Half-Step Uptown Toodeloo"
+          - "High Time"
+          - "All Along the Watchtower"
+          - "Bertha"
+          - "Good Lovin'"
+      - set: Set 2
+        songs:
+          - "Help on the Way"
+          - "Slipknot!"
+          - "Franklin's Tower"
+          - "St. Stephen"
+          - "Drums"
+          - "Space"
+          - "Uncle John's Band"
+          - "Cumberland Blues"
+          - "The Other One"
+          - "Morning Dew"
+      - set: Encore
+        songs:
+          - "Brokedown Palace"
+          - "Playing in the Band"
+          - "One More Saturday Night"
 
   - date: 2023-06-09
     venue: wrigley-field
     bands: ["Dead and Company"]
     tags: [dead-family]
+    recording: https://archive.org/details/deadco2023-06-09
+    setlist:
+      - set: Set 1
+        songs:
+          - "Playing in the Band"
+          - "Deal"
+          - "Tennessee Jed"
+          - "It Hurts Me Too"
+          - "Ramble On Rose"
+          - "Brown-Eyed Women"
+          - "Crazy Fingers"
+          - "Dancing in the Street"
+      - set: Set 2
+        songs:
+          - "Sugaree"
+          - "Estimated Prophet"
+          - "The Other One"
+          - "Terrapin Station"
+          - "Drums"
+          - "Space"
+          - "Stella Blue"
+          - "Sugar Magnolia"
+          - "Scarlet Begonias"
+          - "Sunshine Daydream"
+      - set: Encore
+        songs:
+          - "U.S. Blues"
 
   - date: 2023-03-25
     venue: riviera-theatre
@@ -369,6 +677,35 @@ shows:
     venue: stephens-auditorium
     bands: ["Bobby Weir and the Wolf Bros"]
     tags: [dead-family]
+    recording: https://archive.org/details/bw2023-03-02.sibert.matrix.flac16
+    setlist:
+      - set: Set 1
+        songs:
+          - "Mississippi Half-Step Uptown Toodeloo"
+          - "Salt Lake City"
+          - "He's Gone"
+          - "Brown-Eyed Women"
+          - "Passenger"
+          - "Maggie's Farm"
+          - "Weather Report Suite"
+          - "Let It Grow"
+      - set: Set 2
+        songs:
+          - "Playing in the Band"
+          - "Scarlet Begonias"
+          - "Viola Lee Blues"
+          - "Come Together"
+          - "Footprints"
+          - "Come Together (reprise)"
+          - "Josephine"
+          - "I Need a Miracle"
+          - "All Along the Watchtower"
+          - "Black Peter"
+          - "Casey Jones"
+      - set: Encore
+        songs:
+          - "Liberty"
+          - "Playing in the Band (reprise)"
 
   - date: 2023-02-18
     venue: t-mobile-center

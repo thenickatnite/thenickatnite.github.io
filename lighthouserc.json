@@ -2,7 +2,7 @@
   "ci": {
     "collect": {
       "staticDistDir": "./_site",
-      "url": ["/404.html", "/", "/boring/", "/dead/", "/letters/", "/music/"],
+      "url": ["/404.html", "/", "/boring/", "/jam/", "/letters/", "/music/"],
       "numberOfRuns": 1,
       "settings": {
         "preset": "desktop",

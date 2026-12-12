@@ -7,6 +7,7 @@ const escapeHtml = (text) =>
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addPassthroughCopy("src/_headers");
+  eleventyConfig.addPassthroughCopy("src/_redirects");
   // MapLibre GL JS for the Live Music Map, self-hosted from the pinned npm package. The worker
   // file has to sit next to the main module, which loads it by relative URL.
   eleventyConfig.addPassthroughCopy({
