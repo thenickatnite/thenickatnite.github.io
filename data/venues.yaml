@@ -85,7 +85,6 @@ venues:
     city: Chicago, IL
     lat: 41.9321
     lng: -87.6918
-    unverified: true
 
   - id: fox-theater-oakland
     name: Fox Theater
@@ -135,7 +134,6 @@ venues:
     city: Des Moines, IA
     lat: 41.5961
     lng: -93.5536
-    unverified: true
 
   - id: judson-moore
     name: "Judson & Moore Distillery"
@@ -149,7 +147,6 @@ venues:
     city: Des Moines, IA
     lat: 41.5742
     lng: -93.6766
-    unverified: true
 
   - id: lincoln-hall
     name: Lincoln Hall
