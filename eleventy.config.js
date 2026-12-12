@@ -7,6 +7,7 @@ const escapeHtml = (text) =>
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addPassthroughCopy("src/_headers");
+  eleventyConfig.addPassthroughCopy("src/_redirects");
 
   eleventyConfig.addWatchTarget("data/");
 

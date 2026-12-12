@@ -16,19 +16,19 @@ const MAX_TRACKS = 200;
 
 const MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 
+const TRACK = {
+  title: { type: "string", required: true },
+  artist: { type: "string", required: true },
+  album: { type: "string" },
+};
+
 const PLAYLIST = {
   month: { type: "string", required: true, pattern: /^\d{4}-(0[1-9]|1[0-2])$/ },
   url: { type: "https-url", pattern: /^https:\/\/music\.apple\.com\/[a-z]{2}\/playlist\/[^/]+\/pl\.[A-Za-z0-9.-]+(\?[^\s"'<>]*)?$/ },
   title: { type: "string" },
   note: { type: "string" },
-  tracks: { type: "list" },
+  tracks: { type: "list", items: TRACK },
   placeholder: { type: "boolean" },
-};
-
-const TRACK = {
-  title: { type: "string", required: true },
-  artist: { type: "string", required: true },
-  album: { type: "string" },
 };
 
 const text = (value, max = 200) => (typeof value === "string" ? value.replace(/\s+/g, " ").trim().slice(0, max) : "");
@@ -127,7 +127,6 @@ export default async function () {
     if (!found.length) {
       if (seen.has(entry.month)) found.push(`${where}: duplicate month "${entry.month}"`);
       seen.add(entry.month);
-      (entry.tracks ?? []).forEach((track, j) => found.push(...checkRecord(track, TRACK, `${where}.tracks[${j}]`)));
     }
     problems.push(...found);
   });
