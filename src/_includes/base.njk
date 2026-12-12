@@ -23,12 +23,12 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="alternate" type="application/atom+xml" title="{{ site.title }}: Holiday Letters" href="/letters/feed.xml">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | versioned }}">
   {%- if stylesheet %}
-  <link rel="stylesheet" href="{{ stylesheet }}">
+  <link rel="stylesheet" href="{{ stylesheet | versioned }}">
   {%- endif %}
   {%- if script %}
-  <script type="module" src="{{ script }}"></script>
+  <script type="module" src="{{ script | versioned }}"></script>
   {%- endif %}
   {%- if site.cfAnalyticsToken %}
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.cfAnalyticsToken }}"}'></script>
