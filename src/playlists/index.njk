@@ -1,0 +1,60 @@
+---
+title: Monthly Playlists
+description: A song a day, one Apple Music playlist a month, since 2023.
+---
+
+<p>Every month I keep a running playlist and try to add one song a day. I've been at it since June 2023. Here's every month so far, newest first.</p>
+
+{% if playlists.months.length %}
+<p class="show-stats">{{ playlists.stats.months }} month{% if playlists.stats.months != 1 %}s{% endif %} &middot; {{ playlists.stats.songs }} song{% if playlists.stats.songs != 1 %}s{% endif %} &middot; {{ playlists.stats.artists }} artist{% if playlists.stats.artists != 1 %}s{% endif %}</p>
+
+<nav class="year-jump" aria-label="Jump to a year">
+  <ul>
+    {%- for group in playlists.years %}
+    <li><a href="#year-{{ group.year }}">{{ group.year }}</a></li>
+    {%- endfor %}
+    {%- if playlists.topArtists.length %}
+    <li><a href="#top-artists">Top artists</a></li>
+    {%- endif %}
+  </ul>
+</nav>
+
+{%- for group in playlists.years %}
+<section aria-labelledby="year-{{ group.year }}">
+<h2 id="year-{{ group.year }}">{{ group.year }}</h2>
+<ul class="month-grid">
+{%- for month in group.months %}
+  <li{% if month.placeholder %} class="placeholder"{% endif %}>
+    <a class="month-name" href="/playlists/{{ month.month }}/">{{ month.name }}</a>
+    <p>{{ month.tracks.length }} song{% if month.tracks.length != 1 %}s{% endif %}{% if month.length %} &middot; {{ month.length }}{% endif %}</p>
+    {%- if month.inProgress %}
+    <p><span class="tag">In progress</span></p>
+    {%- endif %}
+    {%- if month.placeholder %}
+    <p><span class="tag">Sample</span></p>
+    {%- endif %}
+  </li>
+{%- endfor %}
+</ul>
+</section>
+{%- endfor %}
+
+{%- if playlists.topArtists.length %}
+<h2 id="top-artists">Top Artists</h2>
+<div class="table-scroll">
+<table class="venue-table">
+  <caption>Artists picked most often, across every month</caption>
+  <thead>
+    <tr><th scope="col">Artist</th><th scope="col">Songs</th></tr>
+  </thead>
+  <tbody>
+    {%- for row in playlists.topArtists %}
+    <tr><th scope="row">{{ row.artist }}</th><td>{{ row.songs }}</td></tr>
+    {%- endfor %}
+  </tbody>
+</table>
+</div>
+{%- endif %}
+{% else %}
+<p>The playlists are still being gathered. Check back soon!</p>
+{% endif %}

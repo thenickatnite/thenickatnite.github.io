@@ -1,0 +1,1115 @@
+# Monthly playlists: a song a day, one Apple Music playlist per month, since 2023.
+#
+# One entry per month. Fields:
+#   month       (required) YYYY-MM
+#   url         (optional) the playlist's Apple Music share link,
+#               e.g. https://music.apple.com/us/playlist/december-2026/pl.u-AbCdEf123
+#               The playlist must be public ("Show on My Profile and in Search" in Apple Music).
+#               When it's set, the build pulls the track list from Apple Music.
+#   title       (optional) the playlist's name, if it isn't just the month
+#   note        (optional) a sentence about the month
+#   tracks      (optional) the track list ({ title, artist, album, seconds }), used when there's
+#               no url or Apple Music can't be reached. scripts/import-playlists.js fills it in
+#               from a Music app export (see the README).
+#   placeholder (optional) true marks an example entry; delete it once the month is real
+#
+# The build checks this file and stops with a message if something's off.
+
+playlists:
+  - month: 2026-12
+    tracks:
+      - {title: Party Mindset, artist: Andrew W.K., album: You're Not Alone, seconds: 252}
+      - {title: Big City, artist: Merle Haggard, album: Big City, seconds: 182}
+      - {title: Emperor XIII in Shades (Live at Carnegie Hall), artist: Cameron Winter, album: Live at Carnegie Hall, seconds: 259}
+      - {title: Ruby, artist: The Apples In Stereo, album: Her Wallpaper Reverie, seconds: 189}
+      - {title: Rina, artist: Sylvie & Alex Amen, album: New Season, seconds: 279}
+      - {title: 'Sensimilla (from GTAVI: The Album)', artist: 100 gecs, album: 'Sensimilla (from GTAVI: The Album) - Single', seconds: 226}
+      - {title: Rise Above, artist: Dirty Projectors, album: Rise Above, seconds: 304}
+      - {title: Holocaust, artist: Big Star, album: Third, seconds: 228}
+      - {title: Pink Triangle, artist: Weezer, album: Pinkerton, seconds: 239}
+      - {title: Lunatic Fringe, artist: Red Rider, album: As Far As Siam, seconds: 263}
+      - {title: Praise (Live at Power Station), artist: Panda Bear, album: pb band live 25 at power station, seconds: 251}
+      - {title: Kim Smoltz, artist: Ween, album: Shinola Vol. 2, seconds: 282}
+
+  - month: 2026-11
+    tracks:
+      - {title: Alex Chilton, artist: The Replacements, album: Pleased To Meet Me, seconds: 196}
+      - {title: Can't Hardly Wait, artist: The Replacements, album: Pleased To Meet Me, seconds: 183}
+      - {title: How to Rent a Room, artist: Silver Jews, album: The Natural Bridge, seconds: 182}
+      - {title: Police & Thieves (2013 Remastered), artist: The Clash, album: The Clash (2013 Remastered), seconds: 363}
+      - {title: High As F**k, artist: Heathers, album: Awesome, seconds: 213}
+      - {title: Hoover Dam, artist: Sugar, album: Copper Blue (2012 Deluxe Remaster), seconds: 328}
+      - {title: Culture, artist: Greg Freeman, album: All Set The Bone, seconds: 325}
+      - {title: brand new chanel$, artist: Slayyyter, album: WOR$T GIRL IN AMERICA / wor$t man in america, seconds: 239}
+      - {title: Almost Ready, artist: Dinosaur Jr., album: Beyond, seconds: 188}
+      - {title: Powderfinger, artist: Neil Young & Crazy Horse, album: Rust Never Sleeps, seconds: 330}
+      - {title: Army, artist: Ben Folds Five, album: The Unauthorized Biography of Reinhold Messner, seconds: 203}
+      - {title: Penny in the Lake, artist: Ratboys, album: Singin’ to an Empty Chair, seconds: 232}
+      - {title: Werewolf Gimmick, artist: The Mountain Goats, album: Beat the Champ, seconds: 155}
+      - {title: 'Walkabout (with Noah Lennox) [feat. Noah Lennox]', artist: Atlas Sound, album: Logos, seconds: 239}
+      - {title: 'Starting From Zero [From GTAVI: Original Score]', artist: Justice & Michael McDonald, album: 'Grand Theft Auto VI: Original Score', seconds: 191}
+
+  - month: 2026-10
+    tracks:
+      - {title: 'Eyes of the World (Live at Boston Music Hall, Boston, MA, 6/11/1976)', artist: Grateful Dead, album: 'Boston Music Hall, Boston, MA 6/11/76 (Live)', seconds: 792}
+      - {title: Jeepster, artist: T. Rex, album: 'Electric Warrior (Expanded Edition) [2003 Remaster]', seconds: 252}
+      - {title: Loser's Prize, artist: Greg Freeman, album: All Set The Bone, seconds: 283}
+      - {title: The Mohican Antler-Yard Alphabet, artist: Kleenex Girl Wonder, album: Ponyoak (Out of Print), seconds: 124}
+      - {title: Ophelia, artist: The Band, album: Northern Lights – Southern Cross, seconds: 209}
+      - {title: Shift, artist: Wishy, album: Nature's Pill, seconds: 211}
+      - {title: I’d Rather Be Alone, artist: Tinashe, album: Popstar, seconds: 194}
+      - {title: 8 (circle), artist: Bon Iver, album: '22, A Million', seconds: 306}
+      - {title: Nobody Wanna Dance Anymore, artist: Tinashe, album: Popstar, seconds: 141}
+      - {title: Graham Smith Is the Strongest Man Alive, artist: Kleenex Girl Wonder, album: Ponyoak (Out of Print), seconds: 174}
+      - {title: brand new chanel$, artist: Slayyyter, album: WOR$T GIRL IN AMERICA / wor$t man in america, seconds: 239}
+      - {title: The Immaculate Conception and the Suicide Death, artist: Wide Orbit, album: Tomorrow! Or The Day After That, seconds: 394}
+      - {title: Texas Time, artist: Jess Williamson, album: A Mile South of Heaven, seconds: 180}
+      - {title: Wind On Tin, artist: Jess Williamson, album: Sorceress, seconds: 187}
+      - {title: Autosmile, artist: '@', album: Autosmile, seconds: 399}
+      - {title: Cat People (Putting Out Fire), artist: Giorgio Moroder & David Bowie, album: Cat People (Original Motion Picture Soundtrack), seconds: 404}
+      - {title: Japan, artist: Fontaines D.C., album: Dopamine Chamber, seconds: 194}
+      - {title: 'All The Time In The World (feat. Rivers Cuomo, Vegyn & Baby Marlboro)', artist: The Avalanches, album: No Bad Memories, seconds: 188}
+      - {title: The Whole of the Moon (2004 Remaster), artist: The Waterboys, album: This Is the Sea (Deluxe Version), seconds: 303}
+      - {title: Closer, artist: Nine Inch Nails, album: The Downward Spiral, seconds: 373}
+      - {title: Venice Bitch, artist: Lana Del Rey, album: Norman F*****g Rockwell!, seconds: 577}
+      - {title: I Can’t Stop, artist: Sharp Pins, album: Radio DDR, seconds: 250}
+      - {title: Take Pills (Live at Power Station), artist: Panda Bear, album: pb band live 25 at power station, seconds: 370}
+      - {title: Runnin' Outta Luck (feat. Brandon Flowers), artist: Alex Cameron, album: Forced Witness, seconds: 231}
+      - {title: Over and Over, artist: Neil Young, album: Ragged Glory, seconds: 508}
+
+  - month: 2026-09
+    tracks:
+      - {title: The Fountain, artist: DIIV, album: ZIRP!, seconds: 205}
+      - {title: 8 (circle), artist: Bon Iver, album: '22, A Million', seconds: 306}
+      - {title: Lean Back (feat. Fat Joe & Remy Ma), artist: Terror Squad, album: True Story, seconds: 247}
+      - {title: Intruder, artist: Chat Pile, album: Who Loves The Sun, seconds: 306}
+      - {title: Who's That, artist: The War on Drugs, album: Who's That - Single, seconds: 315}
+      - {title: Riverboat Blues, artist: Graham Hunt, album: American Pyramid, seconds: 209}
+      - {title: Hey Sarah Is It Gonna Rain Forever, artist: This Is Lorelei, album: The Singer in My Band, seconds: 208}
+      - {title: Gratisfaction, artist: The Strokes, album: Angles, seconds: 179}
+      - {title: Ode To The Mets, artist: The Strokes, album: The New Abnormal, seconds: 352}
+      - {title: Holding On, artist: The War on Drugs, album: A Deeper Understanding, seconds: 351}
+      - {title: Don't Bang the Drum (2004 Remaster), artist: The Waterboys, album: This Is the Sea (Deluxe Version), seconds: 407}
+      - {title: Child's Christmas in Wales (Remastered 2024), artist: John Cale, album: Paris 1919 (Deluxe Edition), seconds: 200}
+      - {title: I Wanna Destroy You, artist: The Soft Boys, album: Underwater Moonlight, seconds: 173}
+      - {title: Satellite of Love, artist: Lou Reed, album: Transformer, seconds: 223}
+      - {title: Needles In the Camel's Eye (2004 Remaster), artist: Brian Eno, album: Here Come the Warm Jets, seconds: 191}
+      - {title: Nightswimming, artist: R.E.M., album: Automatic For The People, seconds: 258}
+      - {title: Kid, artist: DIIV, album: ZIRP!, seconds: 220}
+      - {title: The Frontier Index, artist: Silver Jews, album: The Natural Bridge, seconds: 218}
+      - {title: The X-panded Universe, artist: Father John Misty, album: The X-panded Universe - Single, seconds: 370}
+      - {title: Train In Vain (Stand By Me), artist: The Clash, album: London Calling, seconds: 192}
+
+  - month: 2026-08
+    tracks:
+      - {title: Human Sadness, artist: The Voidz, album: Tyranny, seconds: 657}
+      - {title: Throw Back the Little Ones, artist: Steely Dan, album: Katy Lied, seconds: 193}
+      - {title: All The Rage, artist: Wishy, album: Nature's Pill, seconds: 230}
+      - {title: Oh No Now My, artist: This Is Lorelei, album: The Singer in My Band, seconds: 188}
+      - {title: Terrible Lie, artist: Nine Inch Nails, album: Pretty Hate Machine (Remastered), seconds: 279}
+      - {title: You Have Bought Yourself a Boat, artist: MJ Lenderman, album: Boat Songs, seconds: 171}
+      - {title: Song for Layne Staley, artist: The Mountain Goats, album: Days, seconds: 133}
+      - {title: European Oils, artist: Destroyer, album: Destroyer's Rubies, seconds: 295}
+      - {title: The Unforgiven II, artist: Metallica, album: Reload, seconds: 396}
+      - {title: Runaway, artist: Kanye West & Pusha T, album: My Beautiful Dark Twisted Fantasy, seconds: 532}
+      - {title: Cancer of the Skull, artist: Cameron Winter, album: Heavy Metal, seconds: 331}
+      - {title: Cowboy Dan, artist: Modest Mouse, album: The Lonesome Crowded West, seconds: 375}
+      - {title: Bobby, artist: Phoebe Bridgers, album: Lost Weekend, seconds: 239}
+      - {title: What Makes You Think You're the One, artist: Fleetwood Mac, album: Tusk (Remastered), seconds: 211}
+      - {title: JJ, artist: Hovvdy, album: Big World, seconds: 195}
+      - {title: Forever, artist: The Beach Boys, album: Sunflower, seconds: 161}
+      - {title: Lemon Car, artist: Neptune's Core, album: Pivot, seconds: 181}
+      - {title: Crying in the Night, artist: Buckingham Nicks, album: Buckingham Nicks, seconds: 179}
+      - {title: Tusk, artist: Fleetwood Mac, album: Tusk (Remastered), seconds: 218}
+      - {title: Paradise, artist: Brandon Flowers, album: THRASHER, seconds: 226}
+      - {title: Round Of Applause At The End Of The World, artist: Wild Pink, album: Still Coming Down, seconds: 268}
+      - {title: Run-Around, artist: Blues Traveler, album: Four, seconds: 280}
+      - {title: We Might as Well Be Strangers (ft. Wednesday), artist: Weezer, album: Weezer, seconds: 214}
+      - {title: A Long December, artist: Counting Crows, album: Recovering the Satellites, seconds: 295}
+      - {title: You Don't Know How It Feels, artist: Tom Petty, album: Wildflowers & All the Rest (Super Deluxe Edition), seconds: 288}
+      - {title: 9 to 5, artist: Dolly Parton, album: Ultimate Dolly Parton, seconds: 181}
+      - {title: Coat of Many Colors, artist: Dolly Parton, album: Coat of Many Colors, seconds: 186}
+      - {title: Salesman, artist: Greg Freeman, album: Burnover, seconds: 222}
+      - {title: Insignificant Other, artist: Queens of the Stone Age, album: Perfecth, seconds: 354}
+      - {title: I Was Nothing (Tango Studio Session), artist: Ween, album: Europe "90", seconds: 566}
+      - {title: No Friends, artist: Dinosaur Jr., album: There Near, seconds: 228}
+
+  - month: 2026-07
+    tracks:
+      - {title: Deceptacon, artist: Le Tigre, album: Le Tigre, seconds: 185}
+      - {title: '10,000 Years', artist: High On Fire, album: The Art of Self Defense, seconds: 472}
+      - {title: Roses Are Free (2024 Remastered), artist: Ween, album: Chocolate and Cheese (Deluxe Edition), seconds: 275}
+      - {title: Rock the Casbah, artist: The Clash, album: Combat Rock, seconds: 222}
+      - {title: Your Flag Decal Won't Get You Into Heaven Anymore, artist: John Prine, album: John Prine, seconds: 173}
+      - {title: Bring Your Love, artist: Madonna & Sabrina Carpenter, album: CONFESSIONS II, seconds: 222}
+      - {title: Lake Somerset, artist: Deerhunter, album: Cryptograms, seconds: 229}
+      - {title: Nothing Ever Happened, artist: Deerhunter, album: Microcastle, seconds: 351}
+      - {title: Candlebox, artist: The Mountain Goats, album: Days, seconds: 176}
+      - {title: maggots for brains, artist: Olivia Rodrigo, album: you seem pretty sad for a girl so in love, seconds: 240}
+      - {title: Big City, artist: George Jones & Merle Haggard, album: 'His Epic Hits: The First 11', seconds: 179}
+      - {title: Middletown Dreams, artist: Rush, album: Power Windows (Remastered), seconds: 315}
+      - {title: Time Loves a Hero, artist: Little Feat, album: Time Loves a Hero, seconds: 228}
+      - {title: Doin' It Right (feat. Panda Bear), artist: Daft Punk, album: Random Access Memories, seconds: 251}
+      - {title: Ladies and gentlemen we are floating in space, artist: Spiritualized, album: Ladies and gentlemen we are floating in space, seconds: 234}
+      - {title: A ? of WHEN, artist: Panda Bear & Sonic Boom, album: A ? of WHEN, seconds: 289}
+      - {title: Florida Water Blues, artist: Twisted Teens, album: Florida Water Blues, seconds: 224}
+      - {title: Going Blind, artist: Melvins, album: Houdini, seconds: 273}
+      - {title: Go West (1992 12" Mix), artist: Pet Shop Boys, album: 'Very: Further Listening 1992-1994 (Deluxe Edition) [2018 Remaster]', seconds: 550}
+      - {title: Sweet Leaf, artist: Black Sabbath, album: Master of Reality, seconds: 305}
+      - {title: You're Still My Girl, artist: The Lemon Twigs, album: Look For Your Mind!, seconds: 136}
+      - {title: Indu, artist: Greg Freeman, album: All Set The Bone, seconds: 262}
+      - {title: Holding in a Cough, artist: Liquid Mike, album: S/T, seconds: 130}
+      - {title: Max Potential, artist: Nourished by Time, album: The Passionate Ones, seconds: 233}
+      - {title: Dine N'Dash, artist: The Strokes, album: Reality Awaits, seconds: 303}
+      - {title: Machu Picchu, artist: The Strokes, album: Angles, seconds: 210}
+      - {title: The World's First Ever Monster Truck Front Flip, artist: Arctic Monkeys, album: Tranquility Base Hotel & Casino, seconds: 180}
+      - {title: I've Got No Darkside, artist: Ween, album: 12 Golden Country Greats (Deluxe Edition), seconds: 316}
+      - {title: brand new chanel$, artist: Slayyyter, album: brand new chanel$ - Single, seconds: 239}
+
+  - month: 2026-06
+    tracks:
+      - {title: Arena Americanada, artist: Boards of Canada, album: Inferno, seconds: 322}
+      - {title: Just Like Honey, artist: The Jesus and Mary Chain, album: Psychocandy, seconds: 182}
+      - {title: Hammond Song, artist: The Roches, album: The Roches, seconds: 345}
+      - {title: Bounce House, artist: Gelli Haha, album: Switcheroo, seconds: 212}
+      - {title: Mr. Chill, artist: Friendship, album: Love the Stranger, seconds: 192}
+      - {title: That’s Just the Way That I Feel, artist: Purple Mountains, album: Purple Mountains, seconds: 204}
+      - {title: Friday Night Fever, artist: George Strait, album: Strait Country, seconds: 149}
+      - {title: Poncho & Lefty, artist: Townes Van Zandt, album: The Late Great, seconds: 221}
+      - {title: Faded Love, artist: Barefoot Jerry, album: Watchin' TV (With the Radio On), seconds: 253}
+      - {title: Bodyfeeling, artist: underscores, album: U, seconds: 248}
+      - {title: Willin', artist: Little Feat, album: Sailin' Shoes, seconds: 175}
+      - {title: Spit, artist: Wishy, album: Triple Seven, seconds: 296}
+      - {title: what’s wrong with me, artist: Olivia Rodrigo & Robert Smith, album: you seem pretty sad for a girl so in love, seconds: 225}
+      - {title: I Want You (She's So Heavy), artist: The Beatles, album: Abbey Road (Remastered), seconds: 467}
+      - {title: expectations, artist: Olivia Rodrigo, album: you seem pretty sad for a girl so in love, seconds: 222}
+      - {title: I Found Out (Ultimate Mix), artist: John Lennon, album: John Lennon/Plastic Ono Band (The Ultimate Mixes), seconds: 218}
+      - {title: My Sister in Jesus Christ, artist: 'Slaughter Beach, Dog', album: 'Crying, Laughing, Waving, Smiling', seconds: 233}
+      - {title: Gardenia, artist: Kyuss, album: Welcome to Sky Valley, seconds: 414}
+      - {title: Have Spacesuit Will Travel (4:20 Flexi Edit), artist: Sleep, album: Have Spacesuit Will Travel (4:20 Flexi Edit) - Single, seconds: 260}
+      - {title: Electric Messiah, artist: High On Fire, album: Electric Messiah, seconds: 256}
+      - {title: Hive (feat. Vince Staples & Casey Veggies), artist: Earl Sweatshirt, album: Doris, seconds: 277}
+      - {title: New To Me, artist: The Lemon Twigs, album: Everything Harmony, seconds: 239}
+      - {title: Billy Came Back, artist: This Is Lorelei, album: The Singer in My Band, seconds: 189}
+      - {title: Pull Out, artist: Death From Above 1979, album: 'You''re a Woman, I''m a Machine', seconds: 110}
+      - {title: Good Ol' Boy (Gettin' Tough), artist: Steve Earle, album: Guitar Town, seconds: 239}
+      - {title: Drinkin' Thing, artist: Gary Stewart, album: Out of Hand, seconds: 183}
+      - {title: So Long Jerry, artist: Ween, album: 12 Golden Country Greats (Deluxe Edition), seconds: 336}
+      - {title: My World Fell Down, artist: Sagittarius, album: Present Tense (Expanded Edition), seconds: 174}
+      - {title: More Than a Life's Work, artist: Aaron MF Olson, album: Songs Album II, seconds: 204}
+      - {title: Father To a Sister of Thought, artist: Pavement, album: Wowee Zowee (Sordid Sentinels Edition), seconds: 210}
+
+  - month: 2026-05
+    tracks:
+      - {title: Devon, artist: Jerry Busch Group, album: 'Cosmic American Music: Motel California', seconds: 190}
+      - {title: This Summer, artist: Brian D'Addario, album: Till the Morning, seconds: 141}
+      - {title: I Just Can't Get Over Losing You, artist: The Lemon Twigs, album: Look For Your Mind!, seconds: 128}
+      - {title: Forever, artist: The Beach Boys, album: Sunflower, seconds: 161}
+      - {title: Dying for You, artist: Charli xcx, album: Wuthering Heights, seconds: 182}
+      - {title: Seven Words, artist: Weyes Blood, album: Front Row Seat to Earth, seconds: 277}
+      - {title: The Payoff, artist: Father John Misty, album: The Payoff - Single, seconds: 352}
+      - {title: 'Whoa (feat. Tyler, The Creator)', artist: Earl Sweatshirt, album: Doris, seconds: 196}
+      - {title: Gather Round, artist: The Lemon Twigs, album: Look For Your Mind!, seconds: 181}
+      - {title: Rock Music, artist: Charli xcx, album: Rock Music - Single, seconds: 115}
+      - {title: Magnet, artist: NRBQ, album: Scraps, seconds: 211}
+      - {title: Telegraph Road, artist: Dire Straits, album: Love Over Gold, seconds: 859}
+      - {title: Ryan Adams Unfollowed Me on Instagram, artist: Jim E. Brown, album: Dirt, seconds: 171}
+      - {title: The Boys Of Summer (Remastered 2024), artist: Don Henley, album: Building The Perfect Beast (Remastered 2024), seconds: 290}
+      - {title: I'll Believe In Anything, artist: Wolf Parade, album: Apologies to the Queen Mary, seconds: 277}
+      - {title: I Found a New Way, artist: Twin Peaks, album: Wild Onion, seconds: 166}
+      - {title: Guillotine, artist: Death Grips, album: Exmilitary, seconds: 223}
+      - {title: The Wozard of Iz, artist: The Avalanches, album: Wildflower, seconds: 180}
+      - {title: Dance Through It, artist: Twin Peaks, album: Lookout Low, seconds: 283}
+      - {title: Fill in the Blank, artist: Car Seat Headrest, album: Teens of Denial, seconds: 245}
+      - {title: Take Pills, artist: Panda Bear, album: Person Pitch, seconds: 324}
+      - {title: Coyote, artist: Thomas Dollbaum, album: Birds of Paradise, seconds: 237}
+      - {title: Physical Fitness, artist: Blurt, album: Blurt + Singles, seconds: 418}
+      - {title: Pale Horse Rider, artist: Cory Hanson, album: Pale Horse Rider, seconds: 246}
+      - {title: Roundabout, artist: 'Yes', album: Fragile, seconds: 516}
+      - {title: True Life, artist: Water From Your Eyes, album: Everyone's Crushed, seconds: 226}
+      - {title: blood pareil, artist: comment debord, album: monde autour, seconds: 265}
+      - {title: You don’t know cuz it’s my life, artist: Kurt Vile, album: Philadelphia's been good to me, seconds: 339}
+      - {title: Army, artist: Ben Folds Five, album: The Unauthorized Biography of Reinhold Messner, seconds: 203}
+      - {title: In a Big Country, artist: Big Country, album: The Crossing (Digitally Remastered), seconds: 283}
+
+  - month: 2026-04
+    tracks:
+      - {title: 'Search and Destroy (Bowie Mix) [2023 Remaster]', artist: Iggy & The Stooges, album: Raw Power (50th Anniversary Legacy Edition), seconds: 209}
+      - {title: The Passenger, artist: Iggy Pop, album: Lust For Life, seconds: 283}
+      - {title: Always Crashing in the Same Car, artist: David Bowie, album: Low (2017 Remaster), seconds: 215}
+      - {title: Vegas, artist: Sluice, album: Companion, seconds: 198}
+      - {title: Brain Stew, artist: Green Day, album: Insomniac, seconds: 193}
+      - {title: SludgeFeast, artist: Dinosaur Jr., album: You're Living All Over Me (Bonus Track Version), seconds: 317}
+      - {title: Leave It In My Dreams, artist: The Voidz, album: Virtue, seconds: 239}
+      - {title: Flexorcist, artist: The Voidz, album: Like All Before You, seconds: 402}
+      - {title: 'MAN LIKE U (Live - Sep 15 2019 - The Forum, Los Angeles, Ca.)', artist: Bon Iver, album: 'VOLUMES: ONE (SELECTIONS FROM MUSIC CONCERTS 2019-2023 BON IVER 6 PIECE BAND)', seconds: 181}
+      - {title: Angor, artist: Angine de Poitrine, album: Vol.II, seconds: 377}
+      - {title: The Waiting Room, artist: Fantastic Cat, album: Cat Out of Hell, seconds: 203}
+      - {title: Wichita Lineman (feat. Nick Cave), artist: Flea, album: Honora, seconds: 263}
+      - {title: Meaning Business, artist: Wendy Eisenberg, album: Wendy Eisenberg, seconds: 259}
+      - {title: Constant Headache, artist: Joyce Manor, album: S/T, seconds: 184}
+      - {title: Chance to Bleed, artist: Kurt Vile, album: Philadelphia's been good to me, seconds: 296}
+      - {title: BRITTANY MURPHY., artist: Slayyyter, album: WOR$T GIRL IN AMERICA, seconds: 224}
+      - {title: Only, artist: Nine Inch Nails, album: With Teeth, seconds: 263}
+      - {title: Yeah x10 (MIXED), artist: Trent Reznor & Atticus Ross, album: 'Challengers [MIXED] by Boys Noize', seconds: 217}
+      - {title: God Break Down the Door, artist: Nine Inch Nails, album: Bad Witch, seconds: 256}
+      - {title: Out In the Street, artist: Bruce Springsteen, album: The River, seconds: 258}
+      - {title: 'Get Down, Make Love', artist: Nine Inch Nails, album: Pretty Hate Machine (Remastered), seconds: 259}
+      - {title: Got Money, artist: Lil Wayne, album: Tha Carter III, seconds: 245}
+      - {title: That Don't Impress Me Much (International Mix), artist: Shania Twain, album: Come On Over (International Version), seconds: 239}
+      - {title: Where’s Your Love Now (Waxahatchee Version), artist: This Is Lorelei & Waxahatchee, album: 'Box for Buddy, Box for Star (Super Deluxe)', seconds: 321}
+
+  - month: 2026-03
+    tracks:
+      - {title: The Power of Love, artist: Jennifer Rush, album: Jennifer Rush, seconds: 361}
+      - {title: Whiskey In the Jar, artist: Metallica, album: 'Garage, Inc.', seconds: 305}
+      - {title: Across the Border, artist: Bruce Springsteen, album: The Ghost of Tom Joad, seconds: 330}
+      - {title: Gods Of War, artist: Def Leppard, album: Hysteria, seconds: 398}
+      - {title: Car, artist: Built to Spill, album: There's Nothing Wrong with Love, seconds: 179}
+      - {title: The Happy Dictator (feat. Sparks), artist: Gorillaz, album: The Mountain, seconds: 285}
+      - {title: Moneytalks, artist: AC/DC, album: The Razors Edge, seconds: 226}
+      - {title: I Just Threw out the Love of My Dreams, artist: Weezer, album: Pinkerton (Deluxe Edition), seconds: 158}
+      - {title: Jesus of Suburbia, artist: Green Day, album: "American Idiot (20th\_Anniversary Deluxe Edition)", seconds: 549}
+      - {title: Mouth Man, artist: This Is Lorelei, album: Holo Boy, seconds: 290}
+      - {title: Bombtrack, artist: Rage Against the Machine, album: Rage Against the Machine, seconds: 244}
+      - {title: Down Rodeo, artist: Rage Against the Machine, album: Evil Empire, seconds: 321}
+      - {title: Like a Stone, artist: Audioslave, album: Audioslave, seconds: 294}
+      - {title: Foreplay / Long Time, artist: Boston, album: Boston, seconds: 468}
+      - {title: Raspberry Beret, artist: Hindu Love Gods, album: Hindu Love Gods, seconds: 234}
+      - {title: And Your Bird Can Sing (2022 Mix), artist: The Beatles, album: Revolver (2022 Mix), seconds: 121}
+      - {title: Old Days, artist: Chicago, album: 'The Very Best of Chicago: Only the Beginning', seconds: 210}
+      - {title: To Be with You, artist: Mr. Big, album: Greatest Hits, seconds: 207}
+      - {title: Drown (2015 Remastered), artist: Son Volt, album: Trace (Remastered), seconds: 200}
+      - {title: Lonely Boy, artist: Andrew Gold, album: 'Rhino Hi-Five: Andrew Gold - EP', seconds: 265}
+      - {title: Diet Pepsi, artist: Addison Rae, album: Addison, seconds: 170}
+      - {title: Von dutch, artist: Charli xcx, album: BRAT, seconds: 164}
+      - {title: The Price You Pay, artist: Bruce Springsteen, album: The River, seconds: 330}
+      - {title: Werewolf Gimmick, artist: The Mountain Goats, album: Beat the Champ, seconds: 155}
+      - {title: Ladies and gentlemen we are floating in space, artist: Spiritualized, album: Ladies and gentlemen we are floating in space, seconds: 234}
+      - {title: Cop Shoot Cop..., artist: Spiritualized, album: Ladies and gentlemen we are floating in space, seconds: 1021}
+      - {title: Koka Kola, artist: The Clash, album: London Calling, seconds: 108}
+      - {title: In The Night, artist: Silver Dolls, album: Silver Dolls, seconds: 193}
+
+  - month: 2026-02
+    tracks:
+      - {title: All My Friends Are so Depressed, artist: Joyce Manor, album: I Used to Go to This Bar, seconds: 163}
+      - {title: Good Thing, artist: Paul Revere & The Raiders, album: The Essential Paul Revere & The Raiders, seconds: 184}
+      - {title: Your Best American Girl, artist: Mitski, album: Puberty 2, seconds: 212}
+      - {title: Colorado, artist: Grizzly Bear, album: Yellow House, seconds: 375}
+      - {title: Casino Queen, artist: Wilco, album: A.M. (Deluxe Edition), seconds: 165}
+      - {title: Free Association, artist: Friendship, album: Caveman Wakes Up, seconds: 275}
+      - {title: Burn It Down, artist: Ratboys, album: Singin’ to an Empty Chair, seconds: 426}
+      - {title: Talisman, artist: Air, album: Moon Safari, seconds: 257}
+      - {title: Beers Again Alone, artist: Jeff Rosenstock, album: We Cool?, seconds: 195}
+      - {title: If I Can't Change Your Mind, artist: Sugar, album: Copper Blue (2012 Deluxe Remaster), seconds: 199}
+      - {title: Lisztomania, artist: Phoenix, album: Wolfgang Amadeus Phoenix, seconds: 242}
+      - {title: Penny in the Lake, artist: Ratboys, album: Singin’ to an Empty Chair, seconds: 232}
+      - {title: Phantasies, artist: Stephen Malkmus, album: Stephen Malkmus, seconds: 160}
+      - {title: Stateside (with Zara Larsson), artist: PinkPantheress, album: Fancy Some More?, seconds: 185}
+      - {title: I Used to Go to This Bar, artist: Joyce Manor, album: I Used to Go to This Bar, seconds: 133}
+      - {title: The Promised Land, artist: Bruce Springsteen, album: Darkness on the Edge of Town, seconds: 269}
+      - {title: European Oils, artist: Destroyer, album: Destroyer's Rubies, seconds: 295}
+      - {title: Wristwatch, artist: MJ Lenderman, album: Manning Fireworks, seconds: 222}
+      - {title: Dancing in the Club (MJ Lenderman Version), artist: This Is Lorelei & MJ Lenderman, album: 'Box for Buddy, Box for Star (Deluxe)', seconds: 298}
+      - {title: Trouble, artist: Fust, album: Genevieve, seconds: 255}
+      - {title: Dying for You, artist: Charli xcx, album: Wuthering Heights, seconds: 182}
+      - {title: Thirteen, artist: Big Star, album: '#1 Record', seconds: 155}
+      - {title: Youngstown, artist: Bruce Springsteen, album: The Ghost of Tom Joad, seconds: 238}
+
+  - month: 2026-01
+    tracks:
+      - {title: There's a Higher Power, artist: The Louvin Brothers, album: Satan Is Real, seconds: 143}
+      - {title: 'Heads Carolina, Tails California', artist: Jo Dee Messina, album: Jo Dee Messina, seconds: 208}
+      - {title: Johnny Strikes Up the Band, artist: Warren Zevon, album: Excitable Boy, seconds: 172}
+      - {title: Holocaust Honey, artist: Daniel Lopatin, album: Marty Supreme (Original Soundtrack), seconds: 177}
+      - {title: Hell of a Ride, artist: Nourished by Time, album: Catching Chickens - EP, seconds: 224}
+      - {title: Land of Confusion (2007 Remaster), artist: Genesis, album: Invisible Touch (2007 Remaster), seconds: 286}
+      - {title: Spanish Bombs, artist: The Clash, album: London Calling, seconds: 199}
+      - {title: Ridin' In My Car, artist: NRBQ, album: All Hopped Up (Deluxe), seconds: 175}
+      - {title: Magnet, artist: NRBQ, album: Scraps, seconds: 211}
+      - {title: The Old Law, artist: Father John Misty, album: The Old Law - Single, seconds: 282}
+      - {title: Greatest Story Ever Told (2023 Remaster), artist: Bobby Weir, album: Ace (50th Anniversary Deluxe Edition), seconds: 232}
+      - {title: Stairway to Heaven, artist: Led Zeppelin, album: Led Zeppelin IV (Remastered), seconds: 483}
+      - {title: Write This Down, artist: George Strait, album: Always Never the Same, seconds: 220}
+      - {title: Romeo and Juliet, artist: Dire Straits, album: Making Movies, seconds: 361}
+      - {title: Where's My Phone?, artist: Mitski, album: Nothing's About to Happen to Me, seconds: 190}
+      - {title: Francis Forever, artist: Mitski, album: Bury Me At Makeout Creek, seconds: 150}
+      - {title: 'Louisiana Woman, Mississippi Man', artist: Loretta Lynn & Conway Twitty, album: 'The #1 Hits Collection', seconds: 152}
+      - {title: 69 année érotique (feat. Jane Birkin), artist: Serge Gainsbourg, album: Jane Birkin & Serge Gainsbourg, seconds: 198}
+      - {title: Flea, artist: Agriculture, album: The Spiritual Sound, seconds: 235}
+      - {title: Out of Hand, artist: Gary Stewart, album: The Essential Gary Stewart, seconds: 180}
+      - {title: Mouth Man, artist: This Is Lorelei, album: Holo Boy, seconds: 290}
+      - {title: Ramekin, artist: Friendship, album: Love the Stranger, seconds: 219}
+      - {title: Money for Nothing, artist: Dire Straits, album: Brothers In Arms, seconds: 506}
+      - {title: Opening Night, artist: Arctic Monkeys & War Child Records, album: Opening Night - Single, seconds: 259}
+      - {title: Oscillating, artist: GUV, album: Warmer Than Gold, seconds: 189}
+
+  - month: 2025-12
+    tracks:
+      - {title: Texas Weather, artist: Cory Hanson, album: I Love People, seconds: 261}
+      - {title: 'Driving Classics, Playing Cars', artist: Water From Your Eyes, album: It's Beautiful - EP, seconds: 635}
+      - {title: Cubs In Five, artist: The Mountain Goats, album: Nine Black Poppies, seconds: 125}
+      - {title: Mouse Trap, artist: Liquid Mike, album: Paul Bunyan's Slingshot, seconds: 158}
+      - {title: If You Could Save Yourself (You'd Save Us All), artist: Ween, album: Quebec, seconds: 288}
+      - {title: Pyramid of Health, artist: Viagra Boys, album: "viagr\_aboys", seconds: 195}
+      - {title: Pretty Eyes Lorraine, artist: Florry, album: Sounds Like..., seconds: 234}
+      - {title: She's Actin' Single (I'm Drinkin' Doubles), artist: Gary Stewart, album: The Essential Gary Stewart, seconds: 167}
+      - {title: From Beyond, artist: Sleep, album: Sleep's Holy Mountain, seconds: 634}
+      - {title: Tha Crossroads, artist: Bone Thugs-n-Harmony, album: E. 1999 Eternal, seconds: 224}
+      - {title: Mouth Man, artist: This Is Lorelei, album: Holo Boy, seconds: 290}
+      - {title: Dead Leaves and the Dirty Ground, artist: The White Stripes, album: White Blood Cells (Deluxe), seconds: 182}
+      - {title: No Matter What (2010 Remaster), artist: Badfinger, album: No Dice (Expanded Edition), seconds: 181}
+      - {title: Sounds Like the Radio, artist: Zach Top, album: Cold Beer & Country Music, seconds: 219}
+      - {title: King Tubby's Meets Rockers Uptown, artist: Augustus Pablo, album: King Tubbys Meets Rockers Uptown, seconds: 153}
+
+  - month: 2025-11
+    tracks:
+      - {title: P***y Palace, artist: Lily Allen, album: West End Girl, seconds: 242}
+      - {title: Song for Dennis Brown, artist: The Mountain Goats, album: The Sunset Tree, seconds: 238}
+      - {title: The Diaz Brothers, artist: The Mountain Goats, album: Transcendental Youth, seconds: 166}
+      - {title: I Love L.A., artist: Randy Newman, album: Trouble In Paradise, seconds: 209}
+      - {title: Liquid Swords, artist: GZA, album: Liquid Swords (Expanded Edition), seconds: 272}
+      - {title: Cousin Dupree, artist: Steely Dan, album: Two Against Nature, seconds: 328}
+      - {title: Dandelions, artist: Whitney, album: Small Talk, seconds: 196}
+      - {title: Acadian Driftwood, artist: The Band, album: Northern Lights-Southern Cross (Expanded Edition), seconds: 403}
+      - {title: Stop the Show, artist: Built to Spill, album: Perfect from Now On, seconds: 386}
+      - {title: Revolution Blues, artist: Neil Young, album: On the Beach, seconds: 244}
+      - {title: Marry Me (2025 Remixed / Remastered), artist: Drive-By Truckers, album: The Definitive Decoration Day, seconds: 343}
+      - {title: Rich Chicago People, artist: Orillia, album: FIRE-WEED, seconds: 183}
+      - {title: Alright Guy, artist: Todd Snider, album: Songs for the Daily Planet, seconds: 270}
+      - {title: Hoover Dam, artist: Sugar, album: Copper Blue (2012 Deluxe Remaster), seconds: 328}
+      - {title: Stop the Show (Live), artist: Built to Spill, album: 'Built to Spill: Live', seconds: 255}
+      - {title: Statistician's Blues (Live), artist: Todd Snider, album: Near Truths and Hotel Rooms Live, seconds: 178}
+      - {title: Everybody Knows This Is Nowhere, artist: Neil Young & Crazy Horse, album: Everybody Knows This Is Nowhere, seconds: 152}
+      - {title: Pink, artist: Boris, album: Pink, seconds: 260}
+      - {title: Something Else, artist: This House is Creaking, album: Something Else - Single, seconds: 228}
+      - {title: In Your Eyes, artist: Peter Gabriel, album: So, seconds: 330}
+      - {title: Au Pays du Cocaine, artist: Geese, album: Getting Killed, seconds: 211}
+      - {title: New Threats From The Soul, artist: Ryan Davis & the Roadhouse Band, album: New Threats From The Soul, seconds: 561}
+      - {title: Wait and Bleed, artist: Slipknot, album: Slipknot, seconds: 148}
+      - {title: Lauren (Track 2), artist: Prince Daddy & the Hyena, album: Cosmic Thrill Seekers, seconds: 206}
+      - {title: Just Like Heaven, artist: Dinosaur Jr., album: You're Living All Over Me (Bonus Track Version), seconds: 174}
+
+  - month: 2025-10
+    tracks:
+      - {title: Candy Breath, artist: Wednesday, album: Bleeds, seconds: 172}
+      - {title: If You Don't Show Me, artist: State Champion, album: Send Flowers, seconds: 257}
+      - {title: Runnin' Outta Luck (feat. Brandon Flowers), artist: Alex Cameron, album: Forced Witness, seconds: 231}
+      - {title: Bitter Sweet Symphony, artist: The Verve, album: Urban Hymns (Remastered 2016), seconds: 357}
+      - {title: Close 2 Me, artist: Rochelle Jordan, album: Through The Wall, seconds: 242}
+      - {title: Tarzan Boy, artist: Baltimora, album: Living In the Background, seconds: 379}
+      - {title: I'll Be Here in the Morning, artist: Townes Van Zandt, album: Townes Van Zandt, seconds: 180}
+      - {title: You Ain't Goin' Nowhere, artist: The Byrds, album: Sweetheart of the Rodeo (Reissue Edition with Bonus Tracks), seconds: 153}
+      - {title: Brothers In Arms, artist: Dire Straits, album: Brothers In Arms, seconds: 419}
+      - {title: Short King, artist: Alex Cameron, album: Short King - Single, seconds: 228}
+      - {title: The Charade, artist: D’Angelo and The Vanguard, album: Black Messiah, seconds: 201}
+      - {title: Untitled (How Does It Feel), artist: D'Angelo, album: Voodoo, seconds: 435}
+      - {title: Name the Band, artist: This Is Lorelei, album: Holo Boy, seconds: 93}
+      - {title: County Fair, artist: Bruce Springsteen, album: 'Tracks II: The Lost Albums', seconds: 295}
+      - {title: Max Potential, artist: Nourished by Time, album: The Passionate Ones, seconds: 233}
+      - {title: Booze Me Up and Get Me High (Live), artist: Ween, album: 'Live At Stubb''s, 7/2000', seconds: 264}
+      - {title: The Girl from Ipanema, artist: Stan Getz & João Gilberto, album: Getz/Gilberto, seconds: 318}
+      - {title: No Other (2019 Remaster), artist: Gene Clark, album: No Other (Deluxe Edition), seconds: 309}
+      - {title: Gulch, artist: Greg Freeman, album: Burnover, seconds: 153}
+      - {title: Christmas Card, artist: Joyce Manor, album: Never Hungover Again, seconds: 125}
+      - {title: Push, artist: Matchbox Twenty, album: Yourself or Someone Like You, seconds: 239}
+      - {title: Gun in Every Home (Nebraska Outtakes), artist: Bruce Springsteen, album: 'Nebraska ''82: Expanded Edition', seconds: 150}
+      - {title: The Bends, artist: Radiohead, album: The Bends, seconds: 246}
+      - {title: Bangers + Mash, artist: Radiohead, album: In Rainbows Disk 2, seconds: 200}
+      - {title: Au Pays du Cocaine, artist: Geese, album: Getting Killed, seconds: 211}
+      - {title: A Good Idea, artist: Sugar, album: Copper Blue (2012 Deluxe Remaster), seconds: 227}
+      - {title: Spellbound, artist: Siouxsie & The Banshees, album: All Souls, seconds: 197}
+
+  - month: 2025-09
+    tracks:
+      - {title: Better If You Make Me, artist: Ryan Davis & the Roadhouse Band, album: New Threats From The Soul, seconds: 360}
+      - {title: Candy's Room, artist: Bruce Springsteen, album: Darkness on the Edge of Town, seconds: 168}
+      - {title: New Kid In Town, artist: Eagles, album: Hotel California, seconds: 305}
+      - {title: Salesman, artist: Greg Freeman, album: Burnover, seconds: 222}
+      - {title: Help On the Way / Slipknot!, artist: Grateful Dead, album: Blues for Allah, seconds: 441}
+      - {title: Franklin's Tower, artist: Grateful Dead, album: Blues for Allah, seconds: 275}
+      - {title: Wait and Bleed, artist: Slipknot, album: Slipknot, seconds: 148}
+      - {title: Playing Classics, artist: Water From Your Eyes, album: It's a Beautiful Place, seconds: 353}
+      - {title: Spiders, artist: System Of A Down, album: System Of A Down (Deluxe), seconds: 215}
+      - {title: High Time, artist: Wand, album: Vertigo, seconds: 422}
+      - {title: Fire on the Mountain (I-II-III), artist: Wand, album: Ganglion Reef, seconds: 307}
+      - {title: '''99', artist: Liquid Mike, album: Hell Is An Airport, seconds: 142}
+      - {title: Fortunate Son, artist: Creedence Clearwater Revival, album: Willy and the Poor Boys, seconds: 142}
+      - {title: Max Potential, artist: Nourished by Time, album: The Passionate Ones, seconds: 233}
+      - {title: Handsome Man, artist: Wednesday, album: Twin Plagues, seconds: 148}
+      - {title: California Über Alles, artist: Dead Kennedys, album: Give Me Convenience or Give Me Death, seconds: 207}
+      - {title: Townies, artist: Wednesday, album: Bleeds, seconds: 195}
+      - {title: Light Night Mountains All That, artist: Ratboys, album: Light Night Mountains All That - Single, seconds: 358}
+      - {title: Clams Casino, artist: Brian Dunne, album: Clams Casino, seconds: 197}
+      - {title: Feel the Pain, artist: Dinosaur Jr., album: Without a Sound, seconds: 258}
+      - {title: Alone Again Or, artist: Love, album: Forever Changes (Remastered), seconds: 197}
+      - {title: Au Pays du Cocaine, artist: Geese, album: Getting Killed, seconds: 211}
+      - {title: Dirty Work, artist: Steely Dan, album: Can't Buy A Thrill, seconds: 190}
+      - {title: Peace Frog, artist: The Doors, album: The Complete Studio Albums, seconds: 170}
+      - {title: Magnet, artist: NRBQ, album: Scraps, seconds: 211}
+      - {title: Forever Never Ends, artist: Jeff Tweedy, album: Twilight Override, seconds: 192}
+      - {title: Eye in the Sky, artist: The Alan Parsons Project, album: Eye In the Sky, seconds: 285}
+      - {title: Bee Karma, artist: Wand, album: Plum, seconds: 235}
+
+  - month: 2025-08
+    tracks:
+      - {title: Under Control, artist: The Strokes, album: Room On Fire, seconds: 187}
+      - {title: The Subway, artist: Chappell Roan, album: The Subway - Single, seconds: 252}
+      - {title: Fugitives Dream, artist: Bruce Springsteen, album: 'Tracks II: The Lost Albums', seconds: 232}
+      - {title: Afterlife, artist: Alex G, album: Headlights, seconds: 210}
+      - {title: Check It Out, artist: John Cougar Mellencamp, album: 'The Lonesome Jubilee (Bonus Track) [2005 Remaster]', seconds: 259}
+      - {title: Bitin' List, artist: Tyler Childers, album: Snipe Hunter, seconds: 177}
+      - {title: Desire Lines, artist: Deerhunter, album: Halcyon Digest, seconds: 404}
+      - {title: Robert De Niro's Waiting, artist: Bananarama, album: Bananarama (Collector's Edition), seconds: 222}
+      - {title: Monte Carlo / No Limits, artist: Ryan Davis & the Roadhouse Band, album: New Threats From The Soul, seconds: 355}
+      - {title: Wheels of Confusion / The Straightener, artist: Black Sabbath, album: 'Black Sabbath, Vol. 4', seconds: 468}
+      - {title: Touch of Grey, artist: Grateful Dead, album: In the Dark, seconds: 351}
+      - {title: Cancer of the Skull, artist: Cameron Winter, album: Heavy Metal, seconds: 331}
+      - {title: God Luck and Good Speed, artist: Weedeater, album: God Luck and Good Speed, seconds: 266}
+      - {title: Hallogallo, artist: Neu!, album: Neu!, seconds: 607}
+      - {title: Yamaha, artist: Dijon, album: Baby, seconds: 268}
+      - {title: AWARDS SEASON, artist: Bon Iver, album: 'SABLE, fABLE', seconds: 316}
+      - {title: 'Suite: Judy Blue Eyes', artist: 'Crosby, Stills & Nash', album: 'Crosby, Stills & Nash', seconds: 444}
+      - {title: The Dress, artist: Dijon, album: Absolutely, seconds: 185}
+      - {title: Curtain, artist: Greg Freeman, album: Burnover, seconds: 399}
+      - {title: Playing Classics, artist: Water From Your Eyes, album: It's a Beautiful Place, seconds: 353}
+      - {title: Elderberry Wine, artist: Wednesday, album: Bleeds, seconds: 216}
+      - {title: Sabbath Bloody Sabbath, artist: Black Sabbath, album: Sabbath Bloody Sabbath, seconds: 347}
+      - {title: I Read You Like an Open Book, artist: The Tages, album: Studio, seconds: 160}
+      - {title: Real Thing, artist: Drugdealer & Weyes Blood, album: Real Thing - Single, seconds: 205}
+      - {title: Gone (Can Mean a Lot of Things), artist: Greg Freeman, album: Burnover, seconds: 153}
+      - {title: Ugly Little Victory, artist: Friendship, album: Love the Stranger, seconds: 208}
+      - {title: Roland the Headless Thompson Gunner, artist: Warren Zevon, album: Excitable Boy, seconds: 228}
+
+  - month: 2025-07
+    tracks:
+      - {title: Beth / Rest, artist: Bon Iver, album: Bon Iver, seconds: 317}
+      - {title: The Outlaw Torn, artist: Metallica, album: Load, seconds: 589}
+      - {title: Manning Fireworks, artist: MJ Lenderman, album: Manning Fireworks, seconds: 180}
+      - {title: Dragula, artist: Rob Zombie, album: Hellbilly Deluxe, seconds: 223}
+      - {title: New Threats From The Soul, artist: Ryan Davis & the Roadhouse Band, album: New Threats From The Soul - Single, seconds: 561}
+      - {title: Taxes, artist: Geese, album: Getting Killed, seconds: 198}
+      - {title: 'Frontin'' (feat. JAŸ-Z) [Radio Mix/Club Mix]', artist: Pharrell Williams, album: The Neptunes Present... Clones, seconds: 237}
+      - {title: Numbers On the Boards, artist: Pusha T, album: My Name Is My Name, seconds: 164}
+      - {title: Maura, artist: Wednesday, album: I Was Trying to Describe You to Someone, seconds: 188}
+      - {title: Total Entertainment Forever, artist: Father John Misty, album: Pure Comedy, seconds: 175}
+      - {title: Dirty Money, artist: Clipse, album: Hell Hath No Fury, seconds: 226}
+      - {title: Right In Time, artist: Lucinda Williams, album: Car Wheels On a Gravel Road, seconds: 276}
+      - {title: Afterlife, artist: Alex G, album: Headlights, seconds: 210}
+      - {title: Mahashmashana, artist: Father John Misty, album: Mahashmashana, seconds: 560}
+      - {title: Phone Calls and Emails, artist: Tyler Childers, album: Rustin' In The Rain, seconds: 256}
+      - {title: Snowblind, artist: Black Sabbath, album: 'Black Sabbath, Vol. 4', seconds: 326}
+      - {title: Be Quiet and Drive (Far Away), artist: Deftones, album: Around the Fur, seconds: 308}
+      - {title: Lavish Habits, artist: Freddie Gibbs & The Alchemist, album: Alfredo 2, seconds: 177}
+      - {title: Bad Miracles, artist: Cory Hanson, album: I Love People, seconds: 234}
+      - {title: Unwell, artist: Matchbox Twenty, album: Exile On Mainstream, seconds: 229}
+      - {title: Trinidad, artist: Geese, album: Getting Killed, seconds: 225}
+      - {title: Better If You Make Me, artist: Ryan Davis & the Roadhouse Band, album: New Threats From The Soul, seconds: 360}
+      - {title: Freiherr in der Wall, artist: Dürerstuben, album: Sheets of Rane - Single, seconds: 289}
+
+  - month: 2025-06
+    tracks:
+      - {title: Afterlife, artist: Alex G, album: Headlights, seconds: 210}
+      - {title: Big Dipper, artist: Built to Spill, album: There's Nothing Wrong with Love, seconds: 250}
+      - {title: Some, artist: Built to Spill, album: There's Nothing Wrong with Love, seconds: 358}
+      - {title: Ace Trumpets, artist: 'Clipse, Pusha T & Malice', album: Let God Sort Em Out, seconds: 154}
+      - {title: Selling Swords, artist: Liquid Mike, album: Groucho Marx / Selling Swords - Single, seconds: 102}
+      - {title: Can't Get Away, artist: Turnstile, album: Time & Space, seconds: 182}
+      - {title: SludgeFeast, artist: Dinosaur Jr., album: You're Living All Over Me (Bonus Track Version), seconds: 317}
+      - {title: Diet Pepsi, artist: Addison Rae, album: Addison, seconds: 170}
+      - {title: Cherub Rock, artist: The Smashing Pumpkins, album: Siamese Dream, seconds: 297}
+      - {title: Misery (feat. Kenny Segal), artist: billy woods, album: GOLLIWOG, seconds: 132}
+      - {title: Julia's War, artist: Hotline TNT, album: Raspberry Moon, seconds: 183}
+      - {title: Love and Mercy (Remastered), artist: Brian Wilson, album: Brian Wilson, seconds: 176}
+      - {title: Vega-Tables, artist: The Beach Boys, album: Smile Sessions, seconds: 229}
+      - {title: (Ghost) Riders In the Sky, artist: The Outlaws, album: Ghost Riders (Remastered), seconds: 351}
+      - {title: The House of the Rising Sun, artist: Dolly Parton, album: 9 to 5 and Odd Jobs, seconds: 243}
+      - {title: Travel Light, artist: Destroyer, album: Dan's Boogie, seconds: 145}
+      - {title: Groucho Marx, artist: Liquid Mike, album: Groucho Marx / Selling Swords - Single, seconds: 115}
+      - {title: River Song, artist: Dennis Wilson, album: Pacific Ocean Blue / Bambu (Deluxe Legacy Edition), seconds: 224}
+      - {title: Wound Up Here (By Holdin On), artist: Wednesday, album: Bleeds, seconds: 209}
+      - {title: Hung Up, artist: Madonna, album: Confessions on a Dance Floor, seconds: 338}
+      - {title: You Better Know, artist: WITCH, album: 'Welcome to Zamrock! How Zambia''s Liberation Led to a Rock Revolution, Vol. 1 (1972-1977)', seconds: 210}
+      - {title: Introduction, artist: WITCH, album: Introduction and In The Past, seconds: 225}
+      - {title: Good Times Roll, artist: The Cars, album: The Cars, seconds: 225}
+      - {title: Poor Man, artist: Five Revolutions, album: 'Welcome To Zamrock! How Zambia''s Liberation Led To a Rock Revolution, Vol. 2 (1972-1977)', seconds: 168}
+      - {title: Dream Baby Dream, artist: Suicide, album: Ghost Riders, seconds: 379}
+      - {title: Lido Shuffle, artist: Boz Scaggs, album: The Essential Boz Scaggs, seconds: 221}
+
+  - month: 2025-05
+    tracks:
+      - {title: Devereaux, artist: Car Seat Headrest, album: The Scholars, seconds: 271}
+      - {title: Syeeda's Song Flute (2020 Remaster), artist: John Coltrane, album: Giant Steps (2020 Remaster), seconds: 426}
+      - {title: Bon Bon, artist: Fcukers, album: Bon Bon - Single, seconds: 210}
+      - {title: Mountain Roads, artist: Allan Wachs, album: 'Wayfaring Strangers: Cosmic American Music', seconds: 260}
+      - {title: Spit, artist: Wishy, album: Triple Seven, seconds: 296}
+      - {title: Bird on a Swing, artist: Cory Hanson, album: I Love People, seconds: 184}
+      - {title: Steppin' Out, artist: Joe Jackson, album: Night and Day (Deluxe Edition), seconds: 259}
+      - {title: People Like Us, artist: Talking Heads, album: True Stories (Bonus Track Version), seconds: 268}
+      - {title: Corinthians (feat. Despot & EL-P), artist: billy woods, album: GOLLIWOG, seconds: 203}
+      - {title: Andromeda, artist: Preoccupations, album: Ill at ease, seconds: 288}
+      - {title: Paris 1919 (Remastered 2024), artist: John Cale, album: Paris 1919 (Deluxe Edition), seconds: 244}
+      - {title: You Don't Have To Go, artist: The War on Drugs, album: A Deeper Understanding, seconds: 403}
+      - {title: St. Bonaventure, artist: Friendship, album: Love the Stranger, seconds: 231}
+      - {title: Killed by Candle Canoeing, artist: Glass-Beagle, album: Early Riser - EP, seconds: 155}
+      - {title: Summer Babe (Winter Version), artist: Pavement, album: Slanted & Enchanted, seconds: 197}
+      - {title: 2009 Toyota Sienna, artist: Glass-Beagle, album: Early Riser - EP, seconds: 227}
+      - {title: Elderberry Wine, artist: Wednesday, album: Bleeds, seconds: 216}
+      - {title: Defense, artist: Panda Bear, album: Sinister Grift, seconds: 275}
+      - {title: Zip City, artist: Drive-By Truckers, album: Southern Rock Opera, seconds: 316}
+      - {title: Whiskey Bottle, artist: Uncle Tupelo, album: No Depression (Legacy Edition), seconds: 286}
+      - {title: Everywhere (2017 Remaster), artist: Fleetwood Mac, album: 'Tango in the Night (2017 Remaster) [Deluxe Edition]', seconds: 227}
+      - {title: Outshined (Remastered 2016), artist: Soundgarden, album: Badmotorfinger (25th Anniversary / Remastered 2016), seconds: 311}
+      - {title: Southernplayalisticadillacmuzik, artist: Outkast, album: Southernplayalisticadillacmuzik, seconds: 318}
+      - {title: Real Thing, artist: Drugdealer & Weyes Blood, album: Real Thing - Single, seconds: 205}
+      - {title: Ramblin' Man, artist: The Allman Brothers Band, album: Brothers and Sisters (Super Deluxe Edition), seconds: 288}
+      - {title: Headphones On, artist: Addison Rae, album: Addison, seconds: 240}
+
+  - month: 2025-04
+    tracks:
+      - {title: All My Life, artist: K-Ci & JoJo, album: Love Always, seconds: 331}
+      - {title: Kaputt, artist: Destroyer, album: Kaputt, seconds: 378}
+      - {title: Cattle And The Creeping Things, artist: The Hold Steady, album: Separation Sunday, seconds: 225}
+      - {title: Route (2015 Remastered), artist: Son Volt, album: Trace (Remastered), seconds: 237}
+      - {title: From, artist: Bon Iver, album: 'SABLE, fABLE', seconds: 183}
+      - {title: S P E Y S I D E, artist: Bon Iver, album: 'SABLE, fABLE', seconds: 209}
+      - {title: Ronnie and Neil, artist: Drive-By Truckers, album: Southern Rock Opera, seconds: 293}
+      - {title: Cult of Personality, artist: Living Colour, album: Cult of Personality EP, seconds: 295}
+      - {title: Blind Spot, artist: Bruce Springsteen, album: 'Tracks II: The Lost Albums', seconds: 215}
+      - {title: New Choppa (feat. A$AP Rocky), artist: Playboi Carti, album: Playboi Carti, seconds: 126}
+      - {title: Canal St. (feat. Bones), artist: A$AP Rocky, album: AT.LONG.LAST.A$AP, seconds: 227}
+      - {title: Feels Like We Only Go Backwards, artist: Tame Impala, album: Lonerism, seconds: 193}
+      - {title: Ghost Ship, artist: Cory Hanson, album: Western Cum, seconds: 251}
+      - {title: Terminal Way, artist: Bill Fox, album: Resonance, seconds: 184}
+      - {title: Live Jack (Live), artist: MJ Lenderman, album: And the Wind (Live and Loose!), seconds: 183}
+      - {title: Dead Flowers, artist: Townes Van Zandt, album: Roadsongs, seconds: 287}
+      - {title: 'First it was a movie, then it was a book', artist: Florry, album: Sounds Like..., seconds: 410}
+      - {title: Here Comes a Regular (Ed Stasium Mix), artist: The Replacements, album: Tim (Let It Bleed Edition), seconds: 296}
+      - {title: Lookin' At You, artist: Samuel Aaron, album: Lookin' At You - Single, seconds: 327}
+      - {title: Bound for the Floor, artist: Local H, album: As Good as Dead, seconds: 223}
+      - {title: Man Made of Meat, artist: Viagra Boys, album: "viagr\_aboys", seconds: 190}
+
+  - month: 2025-03
+    tracks:
+      - {title: Praise, artist: Panda Bear, album: Sinister Grift, seconds: 211}
+      - {title: Get Away, artist: Yuck, album: Yuck (Deluxe Version), seconds: 216}
+      - {title: Just Like Heaven, artist: Dinosaur Jr., album: You're Living All Over Me (Bonus Track Version), seconds: 174}
+      - {title: Doom Singer, artist: Chris Farren, album: Doom Singer, seconds: 200}
+      - {title: Sugar, artist: System Of A Down, album: System Of A Down (Deluxe), seconds: 154}
+      - {title: Mountain Language, artist: Fust, album: Big Ugly, seconds: 257}
+      - {title: Waiting Around to Die, artist: Townes Van Zandt, album: Townes Van Zandt, seconds: 165}
+      - {title: Chic 'N' Stu, artist: System of a Down, album: Steal This Album!, seconds: 144}
+      - {title: The Magnificent Seven (Remastered), artist: The Clash, album: Sandinista! (Remastered), seconds: 333}
+      - {title: Relationships, artist: HAIM, album: Relationships - Single, seconds: 202}
+      - {title: Outer Space, artist: Danny Brown, album: XXX (Deluxe Version), seconds: 164}
+      - {title: Disco 2000, artist: Pulp, album: Different Class, seconds: 274}
+      - {title: The Fear, artist: Pulp, album: This Is Hardcore (Deluxe Edition), seconds: 340}
+      - {title: Fuel, artist: Metallica, album: Reload, seconds: 270}
+      - {title: This Is Hardcore, artist: Pulp, album: This Is Hardcore (Deluxe Edition), seconds: 384}
+      - {title: Bougainvillea, artist: Tobacco City, album: Horses, seconds: 212}
+      - {title: This Summer, artist: Brian D'Addario, album: Till the Morning, seconds: 141}
+      - {title: Dancing in the Club (MJ Lenderman Version), artist: This Is Lorelei & MJ Lenderman, album: 'Box for Buddy, Box for Star (Deluxe)', seconds: 298}
+      - {title: Dancefloors, artist: My Morning Jacket, album: It Still Moves, seconds: 339}
+      - {title: Sun Meet Snow, artist: Destroyer, album: Dan's Boogie, seconds: 217}
+      - {title: Backstreets, artist: Bruce Springsteen, album: Born to Run, seconds: 392}
+
+  - month: 2025-02
+    tracks:
+      - {title: Everything Must Go, artist: Steely Dan, album: Everything Must Go, seconds: 405}
+      - {title: People Of Substance, artist: Craig Finn, album: Always Been, seconds: 180}
+      - {title: Tonight With The Dogs I'm Sleeping, artist: Bonnie "Prince" Billy, album: The Purple Bird, seconds: 220}
+      - {title: Where's Your Love Now, artist: This Is Lorelei, album: 'Box for Buddy, Box for Star', seconds: 371}
+      - {title: Car Wheels On a Gravel Road, artist: Lucinda Williams, album: Car Wheels On a Gravel Road, seconds: 285}
+      - {title: Alright Guy, artist: Todd Snider, album: Songs for the Daily Planet, seconds: 270}
+      - {title: Buckets of Rain, artist: Bob Dylan, album: Blood On the Tracks, seconds: 203}
+      - {title: Spit on a Stranger, artist: Pavement, album: Terror Twilight, seconds: 184}
+      - {title: Loser, artist: Jerry Garcia, album: Garcia (Expanded), seconds: 250}
+      - {title: Nutmeg (feat. RZA), artist: Ghostface Killah, album: Supreme Clientele, seconds: 265}
+      - {title: Mud, artist: Waxahatchee, album: Mud - Single, seconds: 128}
+      - {title: March of Progress, artist: Viet Cong, album: Viet Cong, seconds: 380}
+      - {title: New Fang, artist: Them Crooked Vultures, album: Them Crooked Vultures, seconds: 229}
+      - {title: Cowboy Nudes, artist: Geese, album: 3D Country, seconds: 171}
+      - {title: 'Spinal Meningitis (Got Me Down) [2024 Remastered]', artist: Ween, album: Chocolate and Cheese (Deluxe Edition), seconds: 173}
+      - {title: Ghost Run Free, artist: The Lemon Twigs, album: Everything Harmony, seconds: 190}
+      - {title: Punks In the Beerlight, artist: Silver Jews, album: Tanglewood Numbers, seconds: 211}
+      - {title: Kinky Afro (2007 Remaster), artist: Happy Mondays, album: Pills 'N' Thrills And Bellyaches (Remastered), seconds: 240}
+      - {title: Let Forever Be, artist: The Chemical Brothers, album: Surrender (20th Anniversary Edition), seconds: 236}
+      - {title: Love Will Tear Us Apart (2020 Remaster), artist: Joy Division, album: Love Will Tear Us Apart (2020 Digital Remaster) - Single, seconds: 208}
+      - {title: Object, artist: ween, album: La Cucaracha, seconds: 159}
+      - {title: Boys Latin, artist: Panda Bear, album: Panda Bear Meets the Grim Reaper (Bonus Mr Noah EP Edition), seconds: 252}
+      - {title: Crowbar, artist: Waxahatchee, album: Tigers Blood, seconds: 242}
+
+  - month: 2025-01
+    tracks:
+      - {title: Feed the Birds, artist: SML, album: Small Medium Large, seconds: 368}
+      - {title: Sunbather, artist: Deafheaven, album: Sunbather, seconds: 617}
+      - {title: The Doorway, artist: Neurosis, album: Times of Grace, seconds: 455}
+      - {title: Fireworks, artist: Animal Collective, album: Strawberry Jam, seconds: 411}
+      - {title: Love Takes Miles, artist: Cameron Winter, album: Heavy Metal, seconds: 198}
+      - {title: Let's Ride, artist: Blue Mountain, album: Dog Days, seconds: 224}
+      - {title: I Guess Time Just Makes Fools of Us All, artist: Father John Misty, album: Mahashmashana, seconds: 516}
+      - {title: Astral Weeks, artist: Van Morrison, album: Astral Weeks, seconds: 424}
+      - {title: Tinseltown Swimming in Blood, artist: Destroyer, album: ken (Deluxe Version), seconds: 286}
+      - {title: Spangled, artist: Fust, album: Big Ugly, seconds: 284}
+      - {title: Destroyer's the Temple, artist: Destroyer, album: Thief, seconds: 288}
+      - {title: Baby's Arms, artist: Kurt Vile, album: Smoke Ring For My Halo, seconds: 236}
+      - {title: Forever, artist: The Beach Boys, album: Sunflower, seconds: 161}
+      - {title: Surf's Up, artist: The Beach Boys, album: Surf's Up, seconds: 256}
+      - {title: Crop Circles, artist: Liquid Mike, album: Crop Circles - Single, seconds: 155}
+      - {title: Canadian Lover / Falcon's Escape, artist: Destroyer, album: Thief, seconds: 201}
+      - {title: I'd Rather Be the Devil, artist: John Martyn, album: Solid Air, seconds: 378}
+      - {title: Ol' '55, artist: Tom Waits, album: Closing Time (Remastered), seconds: 236}
+      - {title: Downtown Train (2023 Remaster), artist: Tom Waits, album: Rain Dogs (2023 Remaster), seconds: 232}
+      - {title: Every 1's a Winner, artist: Hot Chocolate, album: Every 1's a Winner, seconds: 289}
+      - {title: Magnolia, artist: Deafheaven, album: Lonely People With Power, seconds: 254}
+      - {title: Love Hurts, artist: Emmylou Harris & Gram Parsons, album: Grievous Angel, seconds: 222}
+      - {title: Standing In the Doorway, artist: Bob Dylan, album: Time Out of Mind, seconds: 463}
+
+  - month: 2024-12
+    tracks:
+      - {title: Something About John Coltrane (feat. Pharoah Sanders), artist: Alice Coltrane, album: Journey in Satchidananda, seconds: 581}
+      - {title: Bark at the Moon, artist: MJ Lenderman, album: Manning Fireworks, seconds: 601}
+      - {title: Guitar Man Upstairs, artist: Drive-By Truckers, album: Southern Rock Opera, seconds: 197}
+      - {title: Uncontrollably Cool, artist: 2nd Grade, album: Scheduled Explosions, seconds: 99}
+      - {title: Dirty Boots, artist: Sonic Youth, album: Goo, seconds: 330}
+      - {title: I'm All F****d Up, artist: This Is Lorelei, album: 'Box for Buddy, Box for Star', seconds: 273}
+      - {title: Love Takes Miles, artist: Cameron Winter, album: Heavy Metal, seconds: 198}
+      - {title: American Caveman, artist: Liquid Mike, album: Paul Bunyan's Slingshot, seconds: 167}
+      - {title: Spit, artist: Wishy, album: Triple Seven, seconds: 296}
+      - {title: Shabby Doll, artist: Elvis Costello & The Attractions, album: Imperial Bedroom, seconds: 288}
+      - {title: Why, artist: Chat Pile, album: God's Country, seconds: 212}
+      - {title: Junkie Boy, artist: Ween, album: Chocolate and Cheese (Deluxe Edition), seconds: 210}
+      - {title: Better Hate, artist: Jessica Pratt, album: Here in the Pitch, seconds: 226}
+      - {title: Unitive Knowledge of the Godhead, artist: OM, album: Pilgrimage, seconds: 351}
+      - {title: CATFISH, artist: Doechii, album: Alligator Bites Never Heal, seconds: 134}
+      - {title: Brothers In Arms, artist: Dire Straits, album: Brothers In Arms, seconds: 419}
+      - {title: Soul Intro / The Chicken (Live 1981), artist: Jaco Pastorius, album: 'The Birthday Concert (Live at Mr. Pip''s, Ft. Lauderdale, FL, 12/1/81)', seconds: 481}
+      - {title: The Back Seat Of My Car (Remastered 2012), artist: Paul & Linda McCartney, album: RAM (Archive Collection), seconds: 271}
+      - {title: Don't Want to Know, artist: John Martyn, album: Solid Air, seconds: 179}
+      - {title: Coyote, artist: Joni Mitchell, album: Hejira, seconds: 301}
+      - {title: Country Pie, artist: Bob Dylan, album: Nashville Skyline, seconds: 99}
+
+  - month: 2024-11
+    tracks:
+      - {title: And Nothing Is Forever, artist: The Cure, album: Songs Of A Lost World, seconds: 413}
+      - {title: On My Knees, artist: MJ Lenderman, album: Manning Fireworks, seconds: 232}
+      - {title: Frownland, artist: Chat Pile, album: Cool World, seconds: 236}
+      - {title: Gun, artist: Uncle Tupelo, album: Still Feel Gone, seconds: 220}
+      - {title: Tried and True, artist: Ween, album: Quebec, seconds: 242}
+      - {title: Surf's Up, artist: The Beach Boys, album: Surf's Up, seconds: 256}
+      - {title: 'Hot Burrito #2 (2019 Remaster)', artist: Dinosaur Jr., album: Where You Been (2019 Expanded & Remastered Edition), seconds: 200}
+      - {title: Take Pills, artist: Panda Bear, album: Person Pitch, seconds: 324}
+      - {title: Mahashmashana, artist: Father John Misty, album: Mahashmashana, seconds: 560}
+      - {title: Mistaken for Strangers, artist: The National, album: Boxer (Bonus Track Version), seconds: 211}
+      - {title: I Don't Want to Get Over You, artist: The Magnetic Fields, album: 69 Love Songs, seconds: 143}
+      - {title: Strawberry Letter 23, artist: The Brothers Johnson, album: Strawberry Letter 23 / The Very Best of the Brothers Johnson (Remastered), seconds: 300}
+      - {title: The Creator Has a Master Plan, artist: Pharoah Sanders, album: Karma, seconds: 1967}
+
+  - month: 2024-10
+    tracks:
+      - {title: Funeralopolis, artist: Electric Wizard, album: Dopethrone, seconds: 523}
+      - {title: Crop Circles, artist: Liquid Mike, album: Crop Circles - Single, seconds: 155}
+      - {title: One For The Road, artist: Johnny Blue Skies, album: Passage Du Desir, seconds: 535}
+      - {title: Journey in Satchidananda (feat. Pharoah Sanders), artist: Alice Coltrane, album: Journey in Satchidananda, seconds: 396}
+      - {title: Suspicious Minds, artist: Elvis Presley, album: The Essential Elvis Presley, seconds: 263}
+      - {title: Firefighters, artist: Being Dead, album: EELS, seconds: 271}
+      - {title: Defense, artist: Panda Bear, album: Sinister Grift, seconds: 275}
+      - {title: TV Dinners, artist: MJ Lenderman, album: Knockin' - EP, seconds: 232}
+      - {title: Junk Drawer Heart, artist: Ryan Davis & the Roadhouse Band, album: Dancing on the Edge, seconds: 385}
+      - {title: My Girls, artist: Animal Collective, album: Merriweather Post Pavilion, seconds: 341}
+      - {title: Fairweather Friends, artist: Queens of the Stone Age, album: ...Like Clockwork, seconds: 223}
+      - {title: Motion Sickness, artist: Cory Hanson, album: Western Cum, seconds: 307}
+      - {title: Sugar, artist: System Of A Down, album: System Of A Down (Deluxe), seconds: 154}
+      - {title: Making Noise for the Ones You Love, artist: Ratboys, album: The Window, seconds: 244}
+      - {title: She Cleans Up, artist: Father John Misty, album: Mahashmashana, seconds: 266}
+
+  - month: 2024-09
+    tracks:
+      - {title: Cowboy Nudes, artist: Geese, album: 3D Country, seconds: 171}
+      - {title: Dragon, artist: King Gizzard & The Lizard Wizard, album: 'PetroDragonic Apocalypse; or, Dawn of Eternal Night: An Annihilation of Planet Earth and the Beginning of Merciless Damnation', seconds: 585}
+      - {title: Wristwatch, artist: MJ Lenderman, album: Manning Fireworks, seconds: 222}
+      - {title: Revolution Blues, artist: Neil Young, album: On the Beach, seconds: 244}
+      - {title: Monolith, artist: T. Rex, album: 'Electric Warrior (Expanded Edition) [2003 Remaster]', seconds: 230}
+      - {title: Inside the Golden Days of Missing You, artist: Silver Jews, album: The Natural Bridge, seconds: 146}
+      - {title: Carry the Zero, artist: Built to Spill, album: Keep It Like a Secret, seconds: 344}
+      - {title: 'Hot Burrito #2 (2019 Remaster)', artist: Dinosaur Jr., album: Where You Been (2019 Expanded & Remastered Edition), seconds: 200}
+      - {title: Borderline, artist: Madonna, album: Madonna, seconds: 321}
+      - {title: Burning (Live…Again), artist: The War on Drugs, album: Live Drugs Again, seconds: 311}
+      - {title: Grand Paradise, artist: Foxing, album: Nearer My God, seconds: 287}
+      - {title: I Can't Tell You Why, artist: Eagles, album: 'Eagles Greatest Hits, Vol. 2', seconds: 295}
+      - {title: Take the Long Way Home, artist: Supertramp, album: Breakfast In America (Remastered), seconds: 309}
+      - {title: Crazy / Forever, artist: Japandroids, album: Post - Nothing, seconds: 364}
+      - {title: Sunday Mornin' Comin' Down, artist: Kris Kristofferson, album: Kristofferson, seconds: 276}
+      - {title: Words (Original Version 1982), artist: F.R. David, album: Words (The Original Album 1982), seconds: 208}
+
+  - month: 2024-08
+    tracks:
+      - {title: Warm Socks, artist: Ween, album: Chocolate and Cheese (Deluxe Edition), seconds: 162}
+      - {title: Dead Flowers, artist: Townes Van Zandt, album: Roadsongs, seconds: 287}
+      - {title: Ol' '55, artist: Tom Waits, album: Closing Time (Remastered), seconds: 236}
+      - {title: Help Me Scrape the Mucus Off M, artist: ween, album: 12 Golden Country Greats, seconds: 166}
+      - {title: Big Fish, artist: Vince Staples, album: Big Fish Theory, seconds: 198}
+      - {title: Le Risque, artist: King Gizzard & The Lizard Wizard, album: Flight b741, seconds: 214}
+      - {title: In the Fade, artist: Queens of the Stone Age, album: Rated R, seconds: 231}
+      - {title: Jupiter's Faerie, artist: Johnny Blue Skies, album: Passage Du Desir, seconds: 444}
+      - {title: Country Pie, artist: Bob Dylan, album: Nashville Skyline, seconds: 99}
+      - {title: (For a While) I Couldn’t Play My Guitar Like a Man, artist: Freeman, album: FREEMAN, seconds: 287}
+      - {title: Guitar Town, artist: Steve Earle, album: Guitar Town (30th Anniversary Deluxe Edition), seconds: 155}
+      - {title: Whip Poor Will (Bonus Track), artist: 'Songs: Ohia', album: Magnolia Electric Co. (Deluxe Edition), seconds: 234}
+      - {title: Spit, artist: Wishy, album: Triple Seven, seconds: 296}
+      - {title: Archbishop Harold Holmes, artist: Jack White, album: No Name, seconds: 171}
+      - {title: 'Holy, Holy', artist: Geordie Greep, album: The New Sound, seconds: 363}
+      - {title: Cherub Rock, artist: The Smashing Pumpkins, album: Siamese Dream, seconds: 297}
+      - {title: Blessed Black Wings, artist: High On Fire, album: Blessed Black Wings, seconds: 464}
+      - {title: Romeo and Juliet, artist: Dire Straits, album: Making Movies, seconds: 361}
+      - {title: Apple, artist: Charli xcx, album: BRAT, seconds: 152}
+      - {title: Acquiesce, artist: Oasis, album: The Masterplan, seconds: 265}
+      - {title: Beetlebum (2012 Remaster), artist: Blur, album: Blur, seconds: 305}
+      - {title: Break Stuff, artist: Limp Bizkit, album: Significant Other, seconds: 167}
+      - {title: Big Dipper, artist: Built to Spill, album: There's Nothing Wrong with Love, seconds: 250}
+      - {title: Here Is No Why (Remastered 2012), artist: The Smashing Pumpkins, album: Mellon Collie And The Infinite Sadness (2012 Remastered), seconds: 225}
+
+  - month: 2024-07
+    tracks:
+      - {title: Burning, artist: The War on Drugs, album: Lost In the Dream, seconds: 348}
+      - {title: A Pot In Which to Piss, artist: Titus Andronicus, album: The Monitor, seconds: 534}
+      - {title: Here Is No Why (Remastered 2012), artist: The Smashing Pumpkins, album: Mellon Collie And The Infinite Sadness (2012 Remastered), seconds: 225}
+      - {title: How You Remind Me, artist: Nickelback, album: Silver Side Up, seconds: 224}
+      - {title: Von dutch, artist: Charli xcx, album: BRAT, seconds: 164}
+      - {title: She's Actin' Single (I'm Drinkin' Doubles), artist: Gary Stewart, album: The Essential Gary Stewart, seconds: 167}
+      - {title: One For The Road, artist: Johnny Blue Skies, album: Passage Du Desir, seconds: 535}
+      - {title: Jupiter's Faerie, artist: Johnny Blue Skies, album: Passage Du Desir, seconds: 444}
+      - {title: Where's Your Love Now, artist: This Is Lorelei, album: 'Box for Buddy, Box for Star', seconds: 371}
+      - {title: Last Train Home, artist: John Mayer, album: Sob Rock, seconds: 187}
+      - {title: Mercury in Retrograde, artist: Sturgill Simpson, album: SOUND & FURY, seconds: 272}
+      - {title: 1% of One, artist: Stephen Malkmus & The Jicks, album: Pig Lib, seconds: 552}
+      - {title: The Fences of Stonehenge, artist: Wild Pink, album: Dulling the Horns, seconds: 158}
+      - {title: Wicked Game, artist: Chris Isaak, album: Heart Shaped World, seconds: 289}
+      - {title: Life Is, artist: Jessica Pratt, album: Here in the Pitch, seconds: 188}
+      - {title: Women Without Whiskey (Drive-By Truckers), artist: Wednesday, album: Mowing the Leaves Instead of Piling 'em Up, seconds: 281}
+      - {title: I'm All F****d Up, artist: This Is Lorelei, album: 'Box for Buddy, Box for Star', seconds: 273}
+      - {title: San Francisco, artist: Bonny Doon, album: Let There Be Music, seconds: 283}
+      - {title: High Time, artist: Wand, album: Vertigo, seconds: 422}
+      - {title: Poncho & Lefty, artist: Townes Van Zandt, album: The Late Great, seconds: 221}
+      - {title: NN 3, artist: Jack White, album: No Name, seconds: 187}
+      - {title: Amethyst, artist: David Nance, album: Pulverized and Slightly Peaced, seconds: 1201}
+      - {title: I Guess Time Just Makes Fools of Us All, artist: Father John Misty, album: Mahashmashana, seconds: 516}
+
+  - month: 2024-06
+    tracks:
+      - {title: 'Feel Like a Stranger (Live at Madison Square Garden, New York, NY 3/9/81)', artist: Grateful Dead, album: 'Madison Square Garden, New York, NY 3/9/81 (Live)', seconds: 547}
+      - {title: Wacky Misadventures of the Passenger, artist: Prince Daddy & the Hyena, album: Cosmic Thrill Seekers, seconds: 349}
+      - {title: Twinkle, artist: Jeff Rosenstock, album: I Look Like Shit, seconds: 259}
+      - {title: Had 2 Try, artist: Hotline TNT, album: Nineteen In Love, seconds: 192}
+      - {title: Use Me (Brutal Hearts), artist: 'Diplo, Sturgill Simpson, Dove Cameron & Johnny Blue Skies', album: 'Diplo Presents Thomas Wesley: Chapter 2 - Swamp Savant', seconds: 202}
+      - {title: Glamorous Indie Rock & Roll, artist: The Killers, album: Hot Fuss, seconds: 255}
+      - {title: Junkie Boy, artist: Ween, album: Chocolate and Cheese (Deluxe Edition), seconds: 210}
+      - {title: From Beyond, artist: Sleep, album: Sleep's Holy Mountain, seconds: 634}
+      - {title: Planet Queen, artist: T. Rex, album: 'Electric Warrior (Expanded Edition) [2003 Remaster]', seconds: 193}
+      - {title: I'm All F****d Up, artist: This Is Lorelei, album: 'Box for Buddy, Box for Star', seconds: 273}
+      - {title: Baby Britain, artist: Elliott Smith, album: XO (Deluxe Edition), seconds: 194}
+      - {title: I Keep Forgettin (Every Time You're Near), artist: Michael McDonald, album: If That's What It Takes, seconds: 222}
+      - {title: Jet (One Hand Clapping Sessions), artist: Paul McCartney & Wings, album: One Hand Clapping (Live Sessions), seconds: 240}
+      - {title: Vaughn, artist: Good Looks, album: Lived Here For a While, seconds: 172}
+      - {title: Your Blood, artist: Destroyer, album: Destroyer's Rubies, seconds: 256}
+      - {title: Jaded, artist: Aerosmith, album: 'Devil''s Got A New Disguise: The Very Best Of Aerosmith', seconds: 215}
+      - {title: Theologians, artist: Wilco, album: What's Your 20? Essential Tracks 1994-2014, seconds: 213}
+      - {title: She's Leaving You, artist: MJ Lenderman, album: Manning Fireworks, seconds: 278}
+      - {title: Snow Charges, artist: Jeff Rosenstock, album: I Look Like Shit, seconds: 218}
+      - {title: Mouse Trap, artist: Liquid Mike, album: Paul Bunyan's Slingshot, seconds: 158}
+      - {title: Thinking of a Place, artist: The War on Drugs, album: A Deeper Understanding, seconds: 671}
+
+  - month: 2024-05
+    tracks:
+      - {title: RUGGED ROAD, artist: Sam Gendel & Sam Wilkes, album: The Doober, seconds: 143}
+      - {title: Little Honda, artist: The Beach Boys, album: All Summer Long (Mono & Stereo), seconds: 113}
+      - {title: Hellhole Ratrace, artist: Girls, album: Album, seconds: 417}
+      - {title: Diamonds On the Soles of Her Shoes, artist: Paul Simon, album: Graceland, seconds: 351}
+      - {title: Church Bells, artist: The Lemon Twigs, album: A Dream Is All We Know, seconds: 127}
+      - {title: The Last Year, artist: Jessica Pratt, album: Here in the Pitch, seconds: 215}
+      - {title: Smile, artist: Wand, album: Vertigo, seconds: 389}
+      - {title: Wild Rose, artist: Cindy Lee, album: Diamond Jubilee, seconds: 230}
+      - {title: 'Scarlet Begonias (Live at Barton Hall, Cornell University, Ithaca, NY 5/8/77)', artist: Grateful Dead, album: Cornell 5/8/77 (Live), seconds: 675}
+      - {title: 'Fire On the Mountain (Live at Barton Hall, Cornell University, Ithaca, NY 5/8/77)', artist: Grateful Dead, album: Cornell 5/8/77 (Live), seconds: 940}
+      - {title: History Lesson Part 2, artist: Minutemen, album: Introducing the Minutemen, seconds: 133}
+      - {title: Here Comes The Rain, artist: Weezer, album: OK Human, seconds: 147}
+      - {title: Like a Hurricane (Live), artist: Neil Young, album: Weld (Live), seconds: 840}
+      - {title: Road to Nowhere, artist: Talking Heads, album: Little Creatures (Deluxe Version), seconds: 259}
+      - {title: About a Girl, artist: Nirvana, album: Bleach (Deluxe Edition), seconds: 168}
+      - {title: Heart-Shaped Box, artist: Nirvana, album: 'In Utero (20th Anniversary) [Remastered]', seconds: 281}
+      - {title: EARFQUAKE, artist: 'Tyler, The Creator', album: IGOR, seconds: 190}
+      - {title: The Spark That Bled, artist: The Flaming Lips, album: The Soft Bulletin, seconds: 355}
+      - {title: Party Police, artist: Alvvays, album: Alvvays, seconds: 228}
+      - {title: Brown Paper Bag, artist: DIIV, album: Frog In Boiling Water, seconds: 265}
+      - {title: To Live And Die In L.A. (From "To Live And Die In L.A." Soundtrack), artist: Wang Chung, album: To Live And Die In L.A. (An Original Motion Picture Soundtrack), seconds: 294}
+      - {title: Long Promised Road, artist: The Beach Boys, album: Surf's Up, seconds: 212}
+      - {title: She's Actin' Single (I'm Drinkin' Doubles), artist: Gary Stewart, album: The Essential Gary Stewart, seconds: 167}
+      - {title: I Thought You'd Change, artist: Hotline TNT, album: Cartwheel, seconds: 171}
+      - {title: Romeo's Tune, artist: Steve Forbert, album: Jack Rabbit Slim, seconds: 212}
+      - {title: Dear God, artist: XTC, album: Skylarking (Remastered), seconds: 219}
+
+  - month: 2024-04
+    tracks:
+      - {title: Plush, artist: Stone Temple Pilots, album: Thank You, seconds: 310}
+      - {title: Perfect Day, artist: Lou Reed, album: Transformer, seconds: 227}
+      - {title: Spit on a Stranger, artist: Pavement, album: Terror Twilight, seconds: 184}
+      - {title: Slave Species of the Gods, artist: Blood Incantation, album: Hidden History of the Human Race, seconds: 329}
+      - {title: One of Us Must Know (Sooner or Later), artist: Bob Dylan, album: Blonde On Blonde, seconds: 295}
+      - {title: I Read You Like an Open Book, artist: The Tages, album: Studio, seconds: 160}
+      - {title: Dreams, artist: Animal Collective, album: 'Spirit They''re Gone, Spirit They''ve Vanished (Remastered 2023)', seconds: 313}
+      - {title: Ride Like the Wind, artist: Christopher Cross, album: Christopher Cross, seconds: 270}
+      - {title: Make Art Not Friends, artist: Sturgill Simpson, album: SOUND & FURY, seconds: 351}
+      - {title: Down By the River, artist: Neil Young & Crazy Horse, album: Everybody Knows This Is Nowhere, seconds: 567}
+      - {title: Hope, artist: Vampire Weekend, album: Only God Was Above Us, seconds: 478}
+      - {title: 'What’s the Frequency, Kenneth? (Remastered)', artist: R.E.M., album: Monster (2019 Remaster), seconds: 240}
+      - {title: Johnny and Mary (feat. Bryan Ferry), artist: Todd Terje, album: It's Album Time, seconds: 392}
+      - {title: All I Wanna Do, artist: The Beach Boys, album: '"Feel Flows" The Sunflower & Surf’s Up Sessions 1969-1971', seconds: 155}
+      - {title: Southern Cross, artist: 'Crosby, Stills & Nash', album: Daylight Again, seconds: 284}
+      - {title: Slut, artist: Todd Rundgren, album: Something/Anything?, seconds: 243}
+      - {title: All I Want Is You, artist: Cindy Lee, album: Diamond Jubilee, seconds: 181}
+      - {title: Dragonaut, artist: Sleep, album: Sleep's Holy Mountain, seconds: 343}
+      - {title: Touch of Grey, artist: Grateful Dead, album: In the Dark, seconds: 351}
+      - {title: Crowbar, artist: Waxahatchee, album: Tigers Blood, seconds: 242}
+      - {title: Crying, artist: Roy Orbison, album: Crying, seconds: 168}
+      - {title: Destroyer's the Temple, artist: Destroyer, album: Thief, seconds: 288}
+      - {title: Ramblin' Man, artist: The Allman Brothers Band, album: Brothers and Sisters (Deluxe Edition), seconds: 288}
+      - {title: Blue Sky, artist: The Allman Brothers Band, album: Eat a Peach, seconds: 312}
+      - {title: Running Through The Campus, artist: Cloud Nothings, album: Final Summer, seconds: 168}
+      - {title: 'Walkabout (with Noah Lennox) [feat. Noah Lennox]', artist: Atlas Sound, album: Logos, seconds: 239}
+      - {title: I'm Straight, artist: The Modern Lovers, album: The Modern Lovers, seconds: 259}
+      - {title: Sam, artist: Sturgill Simpson, album: The Ballad of Dood & Juanita, seconds: 73}
+      - {title: Jenny & the Ess-Dog, artist: Stephen Malkmus, album: Stephen Malkmus, seconds: 165}
+      - {title: People Like Us, artist: Talking Heads, album: True Stories, seconds: 268}
+      - {title: Sultans of Swing, artist: Dire Straits, album: Dire Straits, seconds: 349}
+      - {title: Dear Prudence (Live), artist: Jerry Garcia Band, album: 'GarciaLive Vol. 20: June 18th, 1982 Cape Cod Coliseum', seconds: 836}
+
+  - month: 2024-03
+    tracks:
+      - {title: oHio (feat. Freddie Gibbs), artist: ScHoolboy Q, album: BLUE LIPS, seconds: 291}
+      - {title: Capricho, artist: Fabiano do Nascimento & Sam Gendel, album: The Room, seconds: 266}
+      - {title: Broken Man, artist: St. Vincent, album: All Born Screaming, seconds: 202}
+      - {title: K2, artist: Liquid Mike, album: Paul Bunyan's Slingshot, seconds: 136}
+      - {title: Inner Monologue, artist: Modern Cults, album: Inner Monologue - Single, seconds: 108}
+      - {title: Times Square, artist: Destroyer, album: Poison Season, seconds: 251}
+      - {title: Hand In Hand (2021 Remaster), artist: Elvis Costello & The Attractions, album: This Year's Model (2021 Remaster), seconds: 158}
+      - {title: Boa, artist: Sam Gendel & Sam Wilkes, album: Music for Saxofone & Bass Guitar, seconds: 348}
+      - {title: Hungry Heart, artist: Bruce Springsteen, album: The River, seconds: 199}
+      - {title: Nothing To Find, artist: The War on Drugs, album: A Deeper Understanding, seconds: 370}
+      - {title: Klonopin, artist: Prince Daddy & the Hyena, album: Cosmic Thrill Seekers, seconds: 128}
+      - {title: Photograph, artist: Def Leppard, album: Pyromania, seconds: 248}
+      - {title: The Sublimation Hour, artist: Destroyer, album: 'Streethawk: A Seduction', seconds: 252}
+      - {title: Freak, artist: feeble little horse, album: Girl with Fish, seconds: 108}
+      - {title: Can’t Do Much, artist: Waxahatchee, album: Saint Cloud +3, seconds: 224}
+      - {title: Country Figs, artist: Alex Cameron, album: Forced Witness, seconds: 251}
+      - {title: I Am the Cosmos, artist: Chris Bell, album: I Am the Cosmos, seconds: 223}
+      - {title: Crowbar, artist: Waxahatchee, album: Tigers Blood, seconds: 242}
+      - {title: I Had a Dream, artist: John Prine, album: Storm Windows, seconds: 210}
+      - {title: Against the Wind, artist: Bob Seger & The Silver Bullet Band, album: Against the Wind, seconds: 334}
+      - {title: Factory Belt, artist: Uncle Tupelo, album: No Depression (Legacy Edition), seconds: 194}
+      - {title: Tomorrow's Girls, artist: Donald Fagen, album: Kamakiriad, seconds: 378}
+      - {title: Ghost (Live), artist: Phish, album: 'Live Phish, Volume 11: 11/17/97 (McNichols Sports Arena, Denver, CO)', seconds: 1285}
+      - {title: In Chains, artist: The War on Drugs, album: A Deeper Understanding, seconds: 441}
+      - {title: Waiting for the Lizard, artist: Glass-Beagle, album: Waiting for the Lizard - Single, seconds: 202}
+
+  - month: 2024-02
+    tracks:
+      - {title: My Golden Years, artist: The Lemon Twigs, album: My Golden Years - Single, seconds: 194}
+      - {title: What Happens To a Heart, artist: The Lemon Twigs, album: Everything Harmony, seconds: 235}
+      - {title: Desperados Under the Eaves, artist: Warren Zevon, album: Warren Zevon (Collector's Edition), seconds: 289}
+      - {title: Trouble (Remastered 2020), artist: Cat Stevens, album: 'Harold And Maude (Original Motion Picture Soundtrack) [Deluxe Edition]', seconds: 164}
+      - {title: I Wanna Talk About Me, artist: Toby Keith, album: Pull My Chain, seconds: 184}
+      - {title: One of Us Cannot Be Wrong, artist: FATHER JOHN MISTY, album: Anthem +3, seconds: 453}
+      - {title: These Words, artist: The Lemon Twigs, album: Do Hollywood, seconds: 221}
+      - {title: Beef Rap, artist: MF DOOM, album: MM..FOOD, seconds: 280}
+      - {title: I Got You (At the End of the Century), artist: Wilco, album: Being There, seconds: 237}
+      - {title: Rhymes Like Dimes (feat. DJ Cucumber Slice), artist: MF DOOM, album: 'Operation: Doomsday (Complete)', seconds: 259}
+      - {title: Until You Came Along, artist: Golden Smog, album: Weird Tales, seconds: 300}
+      - {title: Mama Couldn't Be Persuaded, artist: Warren Zevon, album: Warren Zevon (Collector's Edition), seconds: 178}
+      - {title: Alesis, artist: Mk.gee, album: Two Star & The Dream Police, seconds: 198}
+      - {title: Only in Dreams, artist: Weezer, album: Weezer, seconds: 479}
+      - {title: Everybody Knows This Is Nowhere, artist: Neil Young & Crazy Horse, album: Everybody Knows This Is Nowhere, seconds: 152}
+      - {title: Out In the Street, artist: Bruce Springsteen, album: The River, seconds: 258}
+      - {title: Capricorn, artist: Vampire Weekend, album: Only God Was Above Us, seconds: 250}
+      - {title: Gen-X Cops, artist: Vampire Weekend, album: Only God Was Above Us, seconds: 228}
+      - {title: Kewere, artist: Sam Gendel & Fabiano do Nascimento, album: The Room, seconds: 243}
+      - {title: 'What’s the Frequency, Kenneth? (Remastered)', artist: R.E.M., album: Monster (2019 Remaster), seconds: 240}
+      - {title: Living On The Edge Of The World (Studio Outtake - 1979), artist: Bruce Springsteen, album: 'The Ties That Bind: The River Collection', seconds: 257}
+      - {title: Surf's Up, artist: The Beach Boys, album: Smile Sessions, seconds: 252}
+      - {title: Rudolph, artist: MJ Lenderman, album: Rudolph - Single, seconds: 211}
+      - {title: Rivers, artist: Sugar Ray, album: Fly - EP, seconds: 172}
+      - {title: Nothing Changes, artist: MGMT, album: Loss Of Life, seconds: 395}
+      - {title: Waiting for the Lizard, artist: Glass-Beagle, album: Waiting for the Lizard - Single, seconds: 202}
+      - {title: Broken Man, artist: St. Vincent, album: All Born Screaming, seconds: 202}
+
+  - month: 2024-01
+    tracks:
+      - {title: Doom Singer, artist: Chris Farren, album: Doom Singer, seconds: 200}
+      - {title: 'Jackie, Dressed In Cobras', artist: The New Pornographers, album: Twin Cinema, seconds: 186}
+      - {title: I Saw Field's Santa 2004, artist: Glass-Beagle, album: I Saw Field's Santa 2004 - Single, seconds: 198}
+      - {title: The Sublimation Hour, artist: Destroyer, album: 'Streethawk: A Seduction', seconds: 252}
+      - {title: Right Back to It (feat. MJ Lenderman), artist: Waxahatchee, album: Tigers Blood, seconds: 273}
+      - {title: Can’t Do Much, artist: Waxahatchee, album: Saint Cloud +3, seconds: 224}
+      - {title: A Dangerous Woman Up to a Point, artist: Destroyer, album: Destroyer's Rubies, seconds: 362}
+      - {title: In the Morning, artist: Destroyer, album: ken (Deluxe Version), seconds: 197}
+      - {title: Goddamn Lonely Love (Remastered), artist: Drive-By Truckers, album: The Complete Dirty South, seconds: 302}
+      - {title: Marry Me, artist: Drive-By Truckers, album: Decoration Day, seconds: 342}
+      - {title: Not Ready Yet, artist: Mo Troper, album: Troper Sings Brion, seconds: 419}
+      - {title: Poet in Residence, artist: 2nd Grade, album: Easy Listening, seconds: 181}
+      - {title: 'Lawyers, Guns and Money', artist: Warren Zevon, album: Excitable Boy, seconds: 209}
+      - {title: Mourning Sound, artist: Grizzly Bear, album: Painted Ruins, seconds: 262}
+      - {title: 'Morning Dew (Live at RFK Stadium, Washington, DC, 6/10/73)', artist: Grateful Dead, album: 'RFK Stadium, Washington, DC, 6/10/73 (Live)', seconds: 715}
+      - {title: Just Be Simple, artist: 'Songs: Ohia', album: Magnolia Electric Co. (Deluxe Edition), seconds: 261}
+      - {title: Under Our Pillows, artist: The Smile, album: Wall of Eyes, seconds: 374}
+
+  - month: 2023-12
+    tracks:
+      - {title: June, artist: Destroyer, album: LABYRINTHITIS, seconds: 393}
+      - {title: Bubblegum Dog, artist: MGMT, album: Loss Of Life, seconds: 262}
+      - {title: Blue Eyes, artist: Destroyer, album: Kaputt, seconds: 247}
+      - {title: Angeles, artist: Cory Hanson, album: Pale Horse Rider, seconds: 302}
+      - {title: More Than a Feeling, artist: Boston, album: Boston, seconds: 285}
+      - {title: September Gurls, artist: Big Star, album: Radio City, seconds: 168}
+      - {title: 'Here Comes Sunshine (Live At Curtis Hixon Convention Center, Tampa, FL, December 19, 1973)', artist: Grateful Dead, album: 'Dick''s Picks Vol. 1: 12/19/73 (Curtis Hixon Hall, Tampa, FL)', seconds: 864}
+      - {title: Carry the Zero, artist: Built to Spill, album: Keep It Like a Secret, seconds: 344}
+      - {title: Cowboy Nudes, artist: Geese, album: 3D Country, seconds: 171}
+      - {title: Gaucho, artist: Steely Dan, album: Gaucho, seconds: 332}
+      - {title: Fairytale of New York (feat. Kirsty MacColl), artist: The Pogues, album: If I Should Fall from Grace with God (Expanded Edition), seconds: 272}
+      - {title: Pulling Mussels (From the Shell), artist: Squeeze, album: Argybargy (Deluxe Edition), seconds: 240}
+      - {title: Encore, artist: Jay-Z, album: The Black Album, seconds: 251}
+      - {title: Goodbye Mr. Blue, artist: FATHER JOHN MISTY, album: Chloë and the Next 20th Century, seconds: 301}
+      - {title: Here Comes a Regular (Ed Stasium Mix), artist: The Replacements, album: Tim (Let It Bleed Edition), seconds: 296}
+      - {title: Cue Synthesizer, artist: Destroyer, album: Have We Met, seconds: 235}
+
+  - month: 2023-11
+    tracks:
+      - {title: Bobby Jean, artist: Bruce Springsteen, album: Born In the U.S.A., seconds: 228}
+      - {title: The Queen Is Dead, artist: The Smiths, album: The Queen Is Dead, seconds: 385}
+      - {title: Mother Nature, artist: MGMT, album: Loss Of Life, seconds: 236}
+      - {title: Poor Poor Pitiful Me, artist: Warren Zevon, album: Warren Zevon, seconds: 186}
+      - {title: Simple Creatures, artist: Star Moles, album: Simple Creatures - Single, seconds: 306}
+      - {title: New Kid In Town, artist: Eagles, album: 'Eagles Greatest Hits, Vol. 2', seconds: 305}
+      - {title: Bassackwards, artist: Kurt Vile, album: Bottle It In, seconds: 586}
+      - {title: An Ocean In Between the Waves, artist: The War on Drugs, album: Lost In the Dream, seconds: 432}
+      - {title: Another Story from the Center of the Earth, artist: Cory Hanson, album: Pale Horse Rider, seconds: 474}
+      - {title: Plum, artist: Wand, album: Plum, seconds: 257}
+      - {title: Sample In a Jar (Live), artist: Phish, album: Chicago '94 (Live), seconds: 313}
+      - {title: Temporary Secretary, artist: Paul McCartney, album: McCartney II (Archive Collection), seconds: 196}
+      - {title: Romeo's Tune, artist: Steve Forbert, album: Jack Rabbit Slim, seconds: 212}
+      - {title: Lonely Boy, artist: Andrew Gold, album: What's Wrong With This Picture?, seconds: 265}
+      - {title: Bridge to Your Heart, artist: Wax, album: American English, seconds: 255}
+      - {title: Protection, artist: Graham Parker & The Rumour, album: Squeezing Out Sparks + Live Sparks, seconds: 235}
+      - {title: Science Fiction, artist: Arctic Monkeys, album: Tranquility Base Hotel & Casino, seconds: 186}
+      - {title: Mainstreet, artist: Bob Seger & The Silver Bullet Band, album: Night Moves, seconds: 223}
+
+  - month: 2023-10
+    tracks:
+      - {title: Tonight (feat. Ezra Koenig), artist: Phoenix, album: Alpha Zulu, seconds: 247}
+      - {title: You Got It, artist: Roy Orbison, album: Mystery Girl (Bonus Track Version), seconds: 210}
+      - {title: Western Cum, artist: Cory Hanson, album: Western Cum / I Can't Keep My Eyes Open - Single, seconds: 247}
+      - {title: Cities In Dust, artist: Siouxsie & The Banshees, album: Tinderbox (Remastered & Expanded), seconds: 232}
+      - {title: Don't Get 2 Close (2 My Fantasy), artist: Ween, album: Pure Guava, seconds: 204}
+      - {title: Plant Life, artist: Parquet Courts, album: Sympathy for Life, seconds: 351}
+      - {title: Heaven or Las Vegas, artist: Cocteau Twins, album: Heaven Or Las Vegas (Remastered), seconds: 298}
+      - {title: Prove It All Night, artist: Bruce Springsteen, album: Darkness on the Edge of Town, seconds: 240}
+      - {title: Here Comes Sunshine (Demo), artist: Grateful Dead, album: Wake of the Flood (50th Anniversary Deluxe Edition), seconds: 455}
+      - {title: Heroes and Villains, artist: Brian Wilson, album: SMiLE, seconds: 293}
+      - {title: Any Time of Day, artist: The Lemon Twigs, album: Everything Harmony, seconds: 171}
+      - {title: Beat the Clock, artist: Sparks, album: No. 1 In Heaven, seconds: 264}
+      - {title: Theia (Extended Mix), artist: King Gizzard & The Lizard Wizard, album: The Silver Cord, seconds: 1241}
+      - {title: You Have Bought Yourself a Boat (Live), artist: MJ Lenderman, album: And the Wind (Live and Loose!), seconds: 168}
+      - {title: Bela Lugosi's Dead (Official Version), artist: Bauhaus, album: The Bela Session - EP, seconds: 577}
+
+  - month: 2023-09
+    tracks:
+      - {title: Hitch, artist: Speedy Ortiz, album: Major Arcana, seconds: 155}
+      - {title: Hunter, artist: Jess Williamson, album: Time Ain't Accidental, seconds: 229}
+      - {title: Sarah, artist: ween, album: Pure Guava, seconds: 131}
+      - {title: I Don't Wanna Leave You On the Farm, artist: Ween, album: 12 Golden Country Greats, seconds: 165}
+      - {title: get him back!, artist: Olivia Rodrigo, album: GUTS, seconds: 211}
+      - {title: 'This Must Be the Place (Naive Melody) [Live]', artist: Talking Heads, album: 'Stop Making Sense (Live) [Special New Edition]', seconds: 297}
+      - {title: Sherry Darling, artist: Bruce Springsteen, album: The River, seconds: 243}
+      - {title: Wrecking Ball, artist: Bruce Springsteen, album: Wrecking Ball, seconds: 350}
+      - {title: Natural One, artist: The Folk Implosion, album: Kids (Original Motion Picture Soundtrack), seconds: 189}
+      - {title: Will Anybody Ever Love Me?, artist: Sufjan Stevens, album: Javelin, seconds: 249}
+      - {title: Swingin Party (Ed Stasium Mix), artist: The Replacements, album: Tim (Let It Bleed Edition), seconds: 230}
+      - {title: Smoke Detector, artist: The National, album: Laugh Track, seconds: 467}
+      - {title: Life Admin, artist: Jeff Rosenstock, album: Hellmode, seconds: 163}
+      - {title: Thunder Road, artist: Bruce Springsteen, album: Born to Run, seconds: 289}
+      - {title: Infinite Surprise, artist: Wilco, album: Cousin, seconds: 343}
+
+  - month: 2023-08
+    tracks:
+      - {title: Evicted, artist: Wilco, album: Cousin, seconds: 210}
+      - {title: Random Rules, artist: Silver Jews, album: American Water, seconds: 238}
+      - {title: Just Like Heaven, artist: Dinosaur Jr., album: You're Living All Over Me (Bonus Track Version), seconds: 174}
+      - {title: Knockin, artist: MJ Lenderman, album: Knockin - Single, seconds: 204}
+      - {title: Cosmic Leash, artist: Chris Farren, album: Doom Singer, seconds: 282}
+      - {title: Mountains High, artist: Joanna Sternberg, album: I've Got Me, seconds: 180}
+      - {title: She Chose Me, artist: Randy Newman, album: Dark Matter, seconds: 192}
+      - {title: Bands, artist: Andy Prieboy, album: The Questionable Profits of Pure Novelty, seconds: 205}
+      - {title: Doubt, artist: Slow Pulp, album: Yard, seconds: 156}
+      - {title: Cowgirl Giving, artist: Florry, album: The Holey Bible, seconds: 305}
+      - {title: Country Roads, artist: Spirit Night, album: Bury the Dead, seconds: 254}
+      - {title: Rudolph, artist: MJ Lenderman, album: Rudolph - Single, seconds: 211}
+      - {title: 'Scarlet Begonias (Live At Lakeland Civic Center Arena, Lakeland, FA, May 21, 1977)', artist: Grateful Dead, album: 'Dick''s Picks Vol. 29: 5/19/77 (Fox Theater, Atlanta, GA) & 5/21/77 (Lakeland Civic Center Arena, Lakeland, FL)', seconds: 705}
+      - {title: 'Fire On the Mountain (Live At Lakeland Civic Center Arena, Lakeland, FA, May 21, 1977)', artist: Grateful Dead, album: 'Dick''s Picks Vol. 29: 5/19/77 (Fox Theater, Atlanta, GA) & 5/21/77 (Lakeland Civic Center Arena, Lakeland, FL)', seconds: 773}
+      - {title: Help Me Scrape the Mucus Off M, artist: ween, album: 12 Golden Country Greats, seconds: 166}
+      - {title: Timebomb, artist: Old 97's, album: Too Far to Care (Expanded), seconds: 189}
+      - {title: Wings, artist: Cory Hanson, album: Western Cum, seconds: 297}
+      - {title: Summertime Sadness, artist: Lana Del Rey, album: Born to Die, seconds: 266}
+      - {title: Summer Girls, artist: LFO, album: Lfo, seconds: 257}
+      - {title: The Magnificent Seven (Remastered), artist: The Clash, album: Sandinista! (Remastered), seconds: 333}
+      - {title: Gun, artist: Uncle Tupelo, album: Still Feel Gone, seconds: 220}
+      - {title: Amoreena, artist: Elton John, album: Tumbleweed Connection (Remastered), seconds: 303}
+      - {title: Revolution Rock, artist: The Clash, album: London Calling, seconds: 333}
+      - {title: Making Noise for the Ones You Love, artist: Ratboys, album: The Window, seconds: 244}
+      - {title: Crossed that Line, artist: Ratboys, album: The Window, seconds: 126}
+      - {title: Cannonball, artist: The Breeders, album: Last Splash, seconds: 214}
+      - {title: Gigantic (2007 Remaster), artist: Pixies, album: Surfer Rosa (2007 Remaster), seconds: 236}
+      - {title: Late For the Sky (Remastered), artist: Jackson Browne, album: Late For the Sky (Remastered), seconds: 342}
+      - {title: USA, artist: Jeff Rosenstock, album: POST-, seconds: 452}
+      - {title: Will U Still U, artist: Jeff Rosenstock, album: Hellmode, seconds: 201}
+
+  - month: 2023-07
+    tracks:
+      - {title: Wake Up!, artist: Swatches, album: An Early Afternoon... - EP, seconds: 173}
+      - {title: People Are Toys to You, artist: Joanna Sternberg, album: I've Got Me, seconds: 164}
+      - {title: Don't Look Back in Anger (Remastered), artist: Oasis, album: '(What''s The Story) Morning Glory? [Deluxe Remastered Edition]', seconds: 290}
+      - {title: But Not Kiss, artist: Faye Webster, album: Underdressed at the Symphony, seconds: 223}
+      - {title: Rudolph, artist: MJ Lenderman, album: Rudolph - Single, seconds: 211}
+      - {title: Clean Slate, artist: The Mountain Goats, album: Jenny from Thebes, seconds: 229}
+      - {title: iMi, artist: Bon Iver, album: 'i,i', seconds: 196}
+      - {title: Lust For Life, artist: Girls, album: Album, seconds: 145}
+      - {title: Pork Roll Egg and Cheese (Live), artist: Ween, album: Live In Chicago (Live), seconds: 151}
+      - {title: Starfish And Coffee (2020 Remaster), artist: Prince, album: Sign O' The Times, seconds: 170}
+      - {title: You Shatter, artist: Sweeping Promises, album: Good Living Is Coming For You, seconds: 196}
+      - {title: Ottoman, artist: Vampire Weekend, album: Ottoman - Single, seconds: 242}
+      - {title: Miss Gradenko (Remastered 2003), artist: The Police, album: Synchronicity (Remastered 2003), seconds: 120}
+      - {title: Vampire Empire, artist: Big Thief, album: Vampire Empire / Born For Loving You - Single, seconds: 192}
+      - {title: I Punch Above, artist: Floating Action, album: I Punch Above - Single, seconds: 192}
+      - {title: Plush, artist: Stone Temple Pilots, album: Core (Super Deluxe Edition), seconds: 314}
+      - {title: In the Meantime, artist: Spacehog, album: Resident Alien, seconds: 300}
+      - {title: MODERN JAM (feat. Teezo Touchdown), artist: Travis Scott, album: UTOPIA, seconds: 255}
+      - {title: 'China Cat Sunflower (Live at County Fairgrounds, Des Moines, IA, 6 / 16 / 74)', artist: Grateful Dead, album: 'Road Trips, Vol. 2 No. 3: 6/16/74 (State Fairgrounds, Des Moines, IA) & 6/18/74 [Freedom Hall, Louisville, KY]', seconds: 637}
+      - {title: 'I Know You Rider (Live at County Fairgrounds, Des Moines, IA, 6 / 16 / 74)', artist: Grateful Dead, album: 'Road Trips, Vol. 2 No. 3: 6/16/74 (State Fairgrounds, Des Moines, IA) & 6/18/74 [Freedom Hall, Louisville, KY]', seconds: 292}
+
+  - month: 2023-06
+    tracks:
+      - {title: Southern Cross, artist: 'Crosby, Stills & Nash', album: Daylight Again, seconds: 284}
+      - {title: Strangest Thing, artist: The War on Drugs, album: A Deeper Understanding, seconds: 401}
+      - {title: Under the Pressure, artist: The War on Drugs, album: Lost In the Dream, seconds: 532}
+      - {title: Disintegration (2010 Remaster), artist: The Cure, album: Disintegration (2010 Remaster), seconds: 500}
+      - {title: Lullaby, artist: The Cure, album: Disintegration (Deluxe Edition - Remastered), seconds: 250}
+      - {title: Just Like Heaven, artist: The Cure, album: 'Kiss Me, Kiss Me, Kiss Me', seconds: 212}
+      - {title: Dopesmoker (2022 Remastered Version), artist: Sleep, album: Dopesmoker, seconds: 3809}
+      - {title: My Old School, artist: Steely Dan, album: Countdown To Ecstasy, seconds: 339}
+      - {title: L.M.L.Y.P., artist: Ween, album: 'GodWeenSatan: The Oneness', seconds: 528}
+      - {title: Time Ain't Accidental, artist: Jess Williamson, album: Time Ain't Accidental, seconds: 207}
+      - {title: Bending Hectic, artist: The Smile, album: Bending Hectic - Single, seconds: 484}
+      - {title: Star Treatment, artist: Arctic Monkeys, album: Tranquility Base Hotel & Casino, seconds: 355}
+      - {title: Roam, artist: The B-52's, album: Cosmic Thing, seconds: 295}
+      - {title: Housefly, artist: Cory Hanson, album: Western Cum, seconds: 199}
+      - {title: Paprika, artist: Japanese Breakfast, album: Jubilee, seconds: 220}
+      - {title: Sunflower (feat. Steve Lacy), artist: Vampire Weekend, album: Father of the Bride, seconds: 138}
+      - {title: The Second Arrangement, artist: Steely Dan, album: The Second Arrangement, seconds: 354}
+      - {title: Total Football, artist: Parquet Courts, album: Wide Awake!, seconds: 241}
