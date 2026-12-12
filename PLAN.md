@@ -12,7 +12,7 @@ A small, playful personal site with a tasteful web 1.0 look. It works on phones,
 | Stack | Eleventy 3 (Markdown + Nunjucks templates) that outputs plain HTML/CSS. Vanilla JS only where needed. |
 | Look | Tasteful homage: pixel/bitmap accents, 88x31 buttons, a fake hit counter, a few GIFs. Modern responsive CSS underneath. |
 | Hosting | Cloudflare (static assets) at `nickbrown.live`, bought through Cloudflare Registrar. `thenickatnite.github.io` redirects to it. |
-| Playlists | Links out to Apple Music, listed by month. No embedded players, so no third-party frames or scripts. |
+| Playlists | Track lists pulled from the public Apple Music playlist pages at build time, with a cached JSON fallback. No embedded players, so no third-party frames or scripts. |
 | Map | MapLibre GL + self-hosted PMTiles in an R2 bucket. Custom retro style. |
 | Dynamic features | None. The counter and similar touches are jokes. No backend. |
 | Analytics | Cloudflare Web Analytics (cookieless, no banner). |
@@ -26,7 +26,7 @@ Status as of 2026-12-12: ✅ done, 🔨 in progress, 📝 stub or planned.
 2. 🔨 **Live music map**: a zoomable map of every venue, with pins clustered by city. Clicking a pin shows the venue, dates, bands and notes. A list view below the map works without JS and for screen readers. _The show list is live (84 shows, 2023–2026, PR #17). The map itself is next._
 3. 🔨 **Jam band page** (replacing the Grateful Dead shrine): JRAD and the wider jam scene, with favorite shows linked to archive.org and setlists that pop open without JS. Jam-family shows from the music data get highlighted on the map. _In progress; the old shrine had only two placeholder shows._
 4. 🔨 **Movie corner**: a few hand-written takes plus a "recently watched" box pulled from Letterboxd RSS at build time. _The Letterboxd box is live; the hand-written takes are still to come._
-5. 📝 **Monthly playlists** (new): Nick's song-a-day playlists, one per month since 2023, on Apple Music. A page lists them newest first, grouped by year, each linking to the playlist. _Planned; being built in its own thread._
+5. 📝 **Monthly playlists** (new): Nick's song-a-day playlists, one per month since 2023, on Apple Music. `/playlists/` shows a year grid, stats and top artists, and each month gets a track-list page at `/playlists/YYYY-MM/` that links to Apple Music. Data lives in `data/playlists.yaml`, and track lists come from the public playlist pages at build time, falling back to `/assets/data/playlists.json` (like Letterboxd). _In progress; waiting on the playlist links._
 6. ✅ **Holiday letters**: the yearly letters (2025, 2026) with an Atom feed at `/letters/feed.xml`.
 7. 📝 **Links / buttons**: a links page with 88x31 buttons. _Nick's own button and copy-paste HTML are up; the list of cool sites is still empty._
 8. ✅ **The boring page**: one short work blurb and the resume PDF, labeled as boring.
@@ -38,13 +38,14 @@ Status as of 2026-12-12: ✅ done, 🔨 in progress, 📝 stub or planned.
 ├── data/                      # hand-edited content, checked by the build
 │   ├── venues.yaml            # id, name, city, lat, lng: one entry per venue
 │   ├── shows.yaml             # date, venue, bands[], notes, tags[]
+│   ├── playlists.yaml         # one Apple Music link per month (in progress)
 │   └── dead.yaml              # favorite shows (becomes the jam band page's data)
 ├── src/
 │   ├── _data/                 # loaders that read and validate data/, plus letterboxd.js and site.js
 │   ├── _includes/             # base layout and the letter layout
 │   ├── _headers               # CSP, HSTS and other security headers
 │   ├── assets/                # css, img (incl. social cards), gifs, files (resume)
-│   ├── music/  movies/  dead/  letters/  links/
+│   ├── music/  movies/  dead/  letters/  links/  playlists/
 │   ├── boring.md  index.md  404.md
 │   └── sitemap.njk  robots.njk  letters-feed.njk
 ├── scripts/                   # header and link checks, GIF still frames (tile helpers later)
@@ -121,7 +122,7 @@ Deploys go through GitHub Actions instead of Cloudflare's Git integration, so th
 - [x] Letterboxd username: `thenickatnite` (feed: `https://letterboxd.com/thenickatnite/rss/`).
 - [x] Backfill the show list for 2023–2026 (84 shows, 48 venues, from the Apple Notes table).
 - [ ] Double-check venues marked `unverified: true` in `venues.yaml`, and send shows from before 2023 if you want them on the map.
-- [ ] Monthly playlists: share the Apple Music links (or a public profile) for each month since 2023.
+- [ ] Monthly playlists: share the Apple Music link for each month since 2023, with each playlist set to public.
 - [ ] Jam band page: favorite JRAD and jam shows, with why each one rules.
 - [ ] Movie corner: a few hand-written takes.
 - [ ] Links page: the sites and friends' pages to list, and any 88x31 buttons you love.
