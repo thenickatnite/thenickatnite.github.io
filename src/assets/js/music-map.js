@@ -1,0 +1,156 @@
+// Live Music Map: an interactive map of every venue on the page, built on self-hosted MapLibre.
+// The show list below the map works without this script; the map only adds to it.
+import * as maplibregl from "/assets/vendor/maplibre/maplibre-gl.mjs";
+
+const section = document.getElementById("music-map");
+const picker = document.getElementById("venue-picker");
+const details = document.getElementById("venue-details");
+
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const readableDate = (iso) => {
+  const [year, month, day] = iso.split("-").map(Number);
+  return `${MONTHS[month - 1]} ${day}, ${year}`;
+};
+
+const el = (tag, props = {}, children = []) => {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children);
+  return node;
+};
+
+// Fills the details panel with one venue's shows. Built with DOM nodes and textContent, never
+// HTML strings, so band names and notes can't inject markup.
+const showVenue = (venue) => {
+  const count = venue.shows.length;
+  details.replaceChildren(
+    el("h3", { textContent: venue.name }),
+    el("p", { className: "where", textContent: `${venue.city} · ${count} show${count === 1 ? "" : "s"}` }),
+    el(
+      "ol",
+      { className: "venue-shows" },
+      venue.shows.map((show) =>
+        el("li", {}, [
+          el("time", { dateTime: show.date, textContent: readableDate(show.date) }),
+          document.createTextNode(` ${show.bands.join(", ")}`),
+          ...(show.recording?.startsWith("https://")
+            ? [document.createTextNode(" "), el("a", { href: show.recording, textContent: "(tape)" })]
+            : []),
+        ]),
+      ),
+    ),
+    el("p", {}, [el("a", { href: `#venue-${venue.id}`, textContent: "Find it in the venue table" })]),
+  );
+  picker.value = venue.id;
+};
+
+const start = async () => {
+  const response = await fetch("/music/venues.geojson");
+  if (!response.ok) throw new Error(`venues.geojson: HTTP ${response.status}`);
+  const geojson = await response.json();
+  const venues = new Map(geojson.features.map((f) => [f.properties.id, { ...f.properties, lngLat: f.geometry.coordinates }]));
+
+  const bounds = new maplibregl.LngLatBounds();
+  for (const venue of venues.values()) bounds.extend(venue.lngLat);
+
+  document.querySelector("#map .map-fallback")?.remove();
+  picker.disabled = false;
+  const map = new maplibregl.Map({
+    container: "map",
+    style: "/assets/map/style.json",
+    bounds,
+    fitBoundsOptions: { padding: 40, maxZoom: 11 },
+    maxZoom: 17,
+    attributionControl: { compact: true },
+    cooperativeGestures: matchMedia("(pointer: coarse)").matches,
+  });
+  map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
+
+  const select = (id, { fly = true } = {}) => {
+    const venue = venues.get(id);
+    if (!venue) return;
+    showVenue(venue);
+    if (fly) map.flyTo({ center: venue.lngLat, zoom: Math.max(map.getZoom(), 13) });
+  };
+
+  map.on("load", () => {
+    map.addSource("venues", {
+      type: "geojson",
+      data: geojson,
+      cluster: true,
+      clusterRadius: 36,
+      clusterMaxZoom: 12,
+    });
+
+    map.addLayer({
+      id: "clusters",
+      type: "circle",
+      source: "venues",
+      filter: ["has", "point_count"],
+      paint: {
+        "circle-color": "#000080",
+        "circle-radius": ["step", ["get", "point_count"], 14, 5, 18, 15, 24],
+        "circle-stroke-color": "#ffff00",
+        "circle-stroke-width": 2,
+      },
+    });
+    map.addLayer({
+      id: "cluster-count",
+      type: "symbol",
+      source: "venues",
+      filter: ["has", "point_count"],
+      layout: { "text-field": ["get", "point_count_abbreviated"], "text-font": ["Noto Sans Bold"], "text-size": 13 },
+      paint: { "text-color": "#ffffff" },
+    });
+    map.addLayer({
+      id: "venue-pins",
+      type: "circle",
+      source: "venues",
+      filter: ["!", ["has", "point_count"]],
+      paint: {
+        "circle-color": "#d40000",
+        "circle-radius": ["interpolate", ["linear"], ["get", "count"], 1, 7, 6, 12],
+        "circle-stroke-color": "#ffffff",
+        "circle-stroke-width": 2,
+      },
+    });
+    map.addLayer({
+      id: "venue-names",
+      type: "symbol",
+      source: "venues",
+      filter: ["!", ["has", "point_count"]],
+      minzoom: 11,
+      layout: {
+        "text-field": ["get", "name"],
+        "text-font": ["Noto Sans Bold"],
+        "text-size": 12,
+        "text-offset": [0, 1.3],
+        "text-anchor": "top",
+        "text-optional": true,
+      },
+      paint: { "text-color": "#000080", "text-halo-color": "#ffffff", "text-halo-width": 1.5 },
+    });
+
+    map.on("click", "clusters", async (event) => {
+      const feature = event.features[0];
+      const zoom = await map.getSource("venues").getClusterExpansionZoom(feature.properties.cluster_id);
+      map.easeTo({ center: feature.geometry.coordinates, zoom });
+    });
+    map.on("click", "venue-pins", (event) => select(event.features[0].properties.id, { fly: false }));
+    for (const layer of ["clusters", "venue-pins"]) {
+      map.on("mouseenter", layer, () => (map.getCanvas().style.cursor = "pointer"));
+      map.on("mouseleave", layer, () => (map.getCanvas().style.cursor = ""));
+    }
+  });
+
+  picker.addEventListener("change", () => select(picker.value));
+};
+
+if (section && picker && details) {
+  start().catch((error) => {
+    // No WebGL, a blocked request or similar: keep the fallback note and let the list do the job.
+    const box = document.getElementById("map");
+    box.replaceChildren(el("p", { className: "map-fallback", textContent: "The map couldn't load. Every venue and show is in the list below." }));
+    picker.disabled = true;
+    console.warn("Live Music Map could not start:", error);
+  });
+}

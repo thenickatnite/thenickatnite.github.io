@@ -1,9 +1,33 @@
 ---
 title: Live Music Map
-description: Every show Nick has seen live, with the venue, the bands and a few notes.
+description: A map of every venue where Nick has seen live music, and every show, with the bands he saw.
+stylesheet: /assets/vendor/maplibre/maplibre-gl.css
+script: /assets/js/music-map.js
 ---
 
-<p>Every show I've seen live, newest first, with the venue, the bands and a few notes. A zoomable map of the venues is coming next.</p>
+<p>Every place I've seen live music, and who I saw there. Pick a pin on the map, or scroll down for the full list.</p>
+
+{% if music.venues.length %}
+<section class="music-map" id="music-map" aria-labelledby="map-title">
+  <h2 id="map-title">The Map</h2>
+  <p class="map-help">Drag to pan and scroll or pinch to zoom. Numbered circles are groups of venues: pick one to zoom in. Pick a red pin to see who I saw there.</p>
+  <div class="map-layout">
+    <div id="map" class="map-canvas"><p class="map-fallback">Loading the map… It needs JavaScript and WebGL, and every venue and show is also in the list below.</p></div>
+    <div class="map-panel">
+      <label for="venue-picker">Jump to a venue</label>
+      <select id="venue-picker" disabled>
+        <option value="">Choose a venue…</option>
+        {%- for venue in music.venues | sort(false, false, "name") %}
+        <option value="{{ venue.id }}">{{ venue.name }} ({{ venue.city }})</option>
+        {%- endfor %}
+      </select>
+      <div id="venue-details" class="venue-details" aria-live="polite">
+        <p>Pick a pin or a venue to see every show I caught there.</p>
+      </div>
+    </div>
+  </div>
+</section>
+{% endif %}
 
 {% if music.shows.length %}
 <p class="show-stats">{{ music.stats.shows }} show{% if music.stats.shows != 1 %}s{% endif %} &middot; {{ music.stats.bands }} band{% if music.stats.bands != 1 %}s{% endif %} &middot; {{ music.stats.venues }} venue{% if music.stats.venues != 1 %}s{% endif %} &middot; {{ music.stats.cities }} cit{% if music.stats.cities != 1 %}ies{% else %}y{% endif %}</p>
