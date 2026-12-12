@@ -474,6 +474,41 @@ pre.copy {
   margin: 0.25rem 0 0;
   font-size: 0.875rem;
 }
+.cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  border: 2px inset var(--bevel-dark);
+  background: var(--window);
+}
+.month-grid .cover {
+  display: block;
+  margin-bottom: 0.375rem;
+}
+.month-grid .cover-missing {
+  position: relative;
+  aspect-ratio: 1;
+  border: 2px inset var(--bevel-dark);
+  background: var(--window);
+}
+/* A note on an empty frame until the month gets a cover photo. Positioned so the link's
+   underline doesn't reach it; pseudo-element text isn't read out as part of the link. */
+.month-grid .cover-missing::before {
+  content: "\266B" / "";
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--bevel-dark);
+  font-size: 3rem;
+}
+.month-cover {
+  float: right;
+  width: 15rem;
+  max-width: 45%;
+  margin: 0 0 1rem 1rem;
+}
 .month-grid .month-name {
   font-family: "Times New Roman", Times, serif;
   font-size: 1.25rem;
@@ -489,6 +524,7 @@ pre.copy {
   font-style: italic;
 }
 .track-list {
+  clear: both;
   padding: 0.5rem 1rem 0.5rem 2.75rem;
   background: var(--paper);
   border: 2px inset var(--bevel-dark);

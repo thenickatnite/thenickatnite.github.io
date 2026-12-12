@@ -17,6 +17,7 @@
 
 playlists:
   - month: 2026-12
+    url: https://music.apple.com/us/playlist/2026-12/pl.u-7agpFWGLmPa
     tracks:
       - {title: Party Mindset, artist: Andrew W.K., album: You're Not Alone, seconds: 252}
       - {title: Big City, artist: Merle Haggard, album: Big City, seconds: 182}
@@ -32,6 +33,7 @@ playlists:
       - {title: Kim Smoltz, artist: Ween, album: Shinola Vol. 2, seconds: 282}
 
   - month: 2026-11
+    url: https://music.apple.com/us/playlist/2026-11/pl.u-Jd42FDGdvB7
     tracks:
       - {title: Alex Chilton, artist: The Replacements, album: Pleased To Meet Me, seconds: 196}
       - {title: Can't Hardly Wait, artist: The Replacements, album: Pleased To Meet Me, seconds: 183}
@@ -50,6 +52,7 @@ playlists:
       - {title: 'Starting From Zero [From GTAVI: Original Score]', artist: Justice & Michael McDonald, album: 'Grand Theft Auto VI: Original Score', seconds: 191}
 
   - month: 2026-10
+    url: https://music.apple.com/us/playlist/2026-10/pl.u-V6rNFB6V0ao
     tracks:
       - {title: 'Eyes of the World (Live at Boston Music Hall, Boston, MA, 6/11/1976)', artist: Grateful Dead, album: 'Boston Music Hall, Boston, MA 6/11/76 (Live)', seconds: 792}
       - {title: Jeepster, artist: T. Rex, album: 'Electric Warrior (Expanded Edition) [2003 Remaster]', seconds: 252}
@@ -78,6 +81,7 @@ playlists:
       - {title: Over and Over, artist: Neil Young, album: Ragged Glory, seconds: 508}
 
   - month: 2026-09
+    url: https://music.apple.com/us/playlist/2026-09/pl.u-mdlEuzDEKa8
     tracks:
       - {title: The Fountain, artist: DIIV, album: ZIRP!, seconds: 205}
       - {title: 8 (circle), artist: Bon Iver, album: '22, A Million', seconds: 306}
@@ -101,6 +105,7 @@ playlists:
       - {title: Train In Vain (Stand By Me), artist: The Clash, album: London Calling, seconds: 192}
 
   - month: 2026-08
+    url: https://music.apple.com/us/playlist/2026-08/pl.u-JdVNuDGdvB7
     tracks:
       - {title: Human Sadness, artist: The Voidz, album: Tyranny, seconds: 657}
       - {title: Throw Back the Little Ones, artist: Steely Dan, album: Katy Lied, seconds: 193}
@@ -135,6 +140,7 @@ playlists:
       - {title: No Friends, artist: Dinosaur Jr., album: There Near, seconds: 228}
 
   - month: 2026-07
+    url: https://music.apple.com/us/playlist/2026-07/pl.u-V6jKFB6V0ao
     tracks:
       - {title: Deceptacon, artist: Le Tigre, album: Le Tigre, seconds: 185}
       - {title: '10,000 Years', artist: High On Fire, album: The Art of Self Defense, seconds: 472}
@@ -167,6 +173,7 @@ playlists:
       - {title: brand new chanel$, artist: Slayyyter, album: brand new chanel$ - Single, seconds: 239}
 
   - month: 2026-06
+    url: https://music.apple.com/us/playlist/2026-06/pl.u-mdo4szDEKa8
     tracks:
       - {title: Arena Americanada, artist: Boards of Canada, album: Inferno, seconds: 322}
       - {title: Just Like Honey, artist: The Jesus and Mary Chain, album: Psychocandy, seconds: 182}
@@ -200,6 +207,7 @@ playlists:
       - {title: Father To a Sister of Thought, artist: Pavement, album: Wowee Zowee (Sordid Sentinels Edition), seconds: 210}
 
   - month: 2026-05
+    url: https://music.apple.com/us/playlist/2026-05/pl.u-mdA8uzDEKa8
     tracks:
       - {title: Devon, artist: Jerry Busch Group, album: 'Cosmic American Music: Motel California', seconds: 190}
       - {title: This Summer, artist: Brian D'Addario, album: Till the Morning, seconds: 141}
@@ -233,6 +241,7 @@ playlists:
       - {title: In a Big Country, artist: Big Country, album: The Crossing (Digitally Remastered), seconds: 283}
 
   - month: 2026-04
+    url: https://music.apple.com/us/playlist/2026-04/pl.u-DEgBiaqEALp
     tracks:
       - {title: 'Search and Destroy (Bowie Mix) [2023 Remaster]', artist: Iggy & The Stooges, album: Raw Power (50th Anniversary Legacy Edition), seconds: 209}
       - {title: The Passenger, artist: Iggy Pop, album: Lust For Life, seconds: 283}
@@ -260,6 +269,7 @@ playlists:
       - {title: Where’s Your Love Now (Waxahatchee Version), artist: This Is Lorelei & Waxahatchee, album: 'Box for Buddy, Box for Star (Super Deluxe)', seconds: 321}
 
   - month: 2026-03
+    url: https://music.apple.com/us/playlist/2026-03/pl.u-36q8TPL61NR
     tracks:
       - {title: The Power of Love, artist: Jennifer Rush, album: Jennifer Rush, seconds: 361}
       - {title: Whiskey In the Jar, artist: Metallica, album: 'Garage, Inc.', seconds: 305}
@@ -291,6 +301,7 @@ playlists:
       - {title: In The Night, artist: Silver Dolls, album: Silver Dolls, seconds: 193}
 
   - month: 2026-02
+    url: https://music.apple.com/us/playlist/2026-02/pl.u-ea4Ltzd591j
     tracks:
       - {title: All My Friends Are so Depressed, artist: Joyce Manor, album: I Used to Go to This Bar, seconds: 163}
       - {title: Good Thing, artist: Paul Revere & The Raiders, album: The Essential Paul Revere & The Raiders, seconds: 184}
@@ -317,6 +328,7 @@ playlists:
       - {title: Youngstown, artist: Bruce Springsteen, album: The Ghost of Tom Joad, seconds: 238}
 
   - month: 2026-01
+    url: https://music.apple.com/us/playlist/2026-01/pl.u-md7rszDEKa8
     tracks:
       - {title: There's a Higher Power, artist: The Louvin Brothers, album: Satan Is Real, seconds: 143}
       - {title: 'Heads Carolina, Tails California', artist: Jo Dee Messina, album: Jo Dee Messina, seconds: 208}
@@ -345,6 +357,7 @@ playlists:
       - {title: Oscillating, artist: GUV, album: Warmer Than Gold, seconds: 189}
 
   - month: 2025-12
+    url: https://music.apple.com/us/playlist/2025-12/pl.u-9GbJFxaGD4R
     tracks:
       - {title: Texas Weather, artist: Cory Hanson, album: I Love People, seconds: 261}
       - {title: 'Driving Classics, Playing Cars', artist: Water From Your Eyes, album: It's Beautiful - EP, seconds: 635}
@@ -363,6 +376,7 @@ playlists:
       - {title: King Tubby's Meets Rockers Uptown, artist: Augustus Pablo, album: King Tubbys Meets Rockers Uptown, seconds: 153}
 
   - month: 2025-11
+    url: https://music.apple.com/us/playlist/2025-11/pl.u-DEoNsaqEALp
     tracks:
       - {title: P***y Palace, artist: Lily Allen, album: West End Girl, seconds: 242}
       - {title: Song for Dennis Brown, artist: The Mountain Goats, album: The Sunset Tree, seconds: 238}
@@ -391,6 +405,7 @@ playlists:
       - {title: Just Like Heaven, artist: Dinosaur Jr., album: You're Living All Over Me (Bonus Track Version), seconds: 174}
 
   - month: 2025-10
+    url: https://music.apple.com/us/playlist/2025-10/pl.u-36b4TPL61NR
     tracks:
       - {title: Candy Breath, artist: Wednesday, album: Bleeds, seconds: 172}
       - {title: If You Don't Show Me, artist: State Champion, album: Send Flowers, seconds: 257}
@@ -421,6 +436,7 @@ playlists:
       - {title: Spellbound, artist: Siouxsie & The Banshees, album: All Souls, seconds: 197}
 
   - month: 2025-09
+    url: https://music.apple.com/us/playlist/2025-09/pl.u-eamjHzd591j
     tracks:
       - {title: Better If You Make Me, artist: Ryan Davis & the Roadhouse Band, album: New Threats From The Soul, seconds: 360}
       - {title: Candy's Room, artist: Bruce Springsteen, album: Darkness on the Edge of Town, seconds: 168}
@@ -452,6 +468,7 @@ playlists:
       - {title: Bee Karma, artist: Wand, album: Plum, seconds: 235}
 
   - month: 2025-08
+    url: https://music.apple.com/us/playlist/2025-08/pl.u-ea6mhzd591j
     tracks:
       - {title: Under Control, artist: The Strokes, album: Room On Fire, seconds: 187}
       - {title: The Subway, artist: Chappell Roan, album: The Subway - Single, seconds: 252}
@@ -482,6 +499,7 @@ playlists:
       - {title: Roland the Headless Thompson Gunner, artist: Warren Zevon, album: Excitable Boy, seconds: 228}
 
   - month: 2025-07
+    url: https://music.apple.com/us/playlist/2025-07/pl.u-dgmLTM4KWgN
     tracks:
       - {title: Beth / Rest, artist: Bon Iver, album: Bon Iver, seconds: 317}
       - {title: The Outlaw Torn, artist: Metallica, album: Load, seconds: 589}
@@ -508,6 +526,7 @@ playlists:
       - {title: Freiherr in der Wall, artist: Dürerstuben, album: Sheets of Rane - Single, seconds: 289}
 
   - month: 2025-06
+    url: https://music.apple.com/us/playlist/2025-06/pl.u-1W5Vt8bWG7p
     tracks:
       - {title: Afterlife, artist: Alex G, album: Headlights, seconds: 210}
       - {title: Big Dipper, artist: Built to Spill, album: There's Nothing Wrong with Love, seconds: 250}
@@ -537,6 +556,7 @@ playlists:
       - {title: Lido Shuffle, artist: Boz Scaggs, album: The Essential Boz Scaggs, seconds: 221}
 
   - month: 2025-05
+    url: https://music.apple.com/us/playlist/2025-05/pl.u-aJB0sPoDgmZ
     tracks:
       - {title: Devereaux, artist: Car Seat Headrest, album: The Scholars, seconds: 271}
       - {title: Syeeda's Song Flute (2020 Remaster), artist: John Coltrane, album: Giant Steps (2020 Remaster), seconds: 426}
@@ -566,6 +586,7 @@ playlists:
       - {title: Headphones On, artist: Addison Rae, album: Addison, seconds: 240}
 
   - month: 2025-04
+    url: https://music.apple.com/us/playlist/2025-04/pl.u-36WETPL61NR
     tracks:
       - {title: All My Life, artist: K-Ci & JoJo, album: Love Always, seconds: 331}
       - {title: Kaputt, artist: Destroyer, album: Kaputt, seconds: 378}
@@ -590,6 +611,7 @@ playlists:
       - {title: Man Made of Meat, artist: Viagra Boys, album: "viagr\_aboys", seconds: 190}
 
   - month: 2025-03
+    url: https://music.apple.com/us/playlist/2025-03/pl.u-ealEFzd591j
     tracks:
       - {title: Praise, artist: Panda Bear, album: Sinister Grift, seconds: 211}
       - {title: Get Away, artist: Yuck, album: Yuck (Deluxe Version), seconds: 216}
@@ -614,6 +636,7 @@ playlists:
       - {title: Backstreets, artist: Bruce Springsteen, album: Born to Run, seconds: 392}
 
   - month: 2025-02
+    url: https://music.apple.com/us/playlist/2025-02/pl.u-dg0ZUM4KWgN
     tracks:
       - {title: Everything Must Go, artist: Steely Dan, album: Everything Must Go, seconds: 405}
       - {title: People Of Substance, artist: Craig Finn, album: Always Been, seconds: 180}
@@ -640,6 +663,7 @@ playlists:
       - {title: Crowbar, artist: Waxahatchee, album: Tigers Blood, seconds: 242}
 
   - month: 2025-01
+    url: https://music.apple.com/us/playlist/2025-01/pl.u-1WBbc8bWG7p
     tracks:
       - {title: Feed the Birds, artist: SML, album: Small Medium Large, seconds: 368}
       - {title: Sunbather, artist: Deafheaven, album: Sunbather, seconds: 617}
@@ -666,6 +690,7 @@ playlists:
       - {title: Standing In the Doorway, artist: Bob Dylan, album: Time Out of Mind, seconds: 463}
 
   - month: 2024-12
+    url: https://music.apple.com/us/playlist/2024-12/pl.u-1W81u8bWG7p
     tracks:
       - {title: Something About John Coltrane (feat. Pharoah Sanders), artist: Alice Coltrane, album: Journey in Satchidananda, seconds: 581}
       - {title: Bark at the Moon, artist: MJ Lenderman, album: Manning Fireworks, seconds: 601}
@@ -690,6 +715,7 @@ playlists:
       - {title: Country Pie, artist: Bob Dylan, album: Nashville Skyline, seconds: 99}
 
   - month: 2024-11
+    url: https://music.apple.com/us/playlist/2024-11/pl.u-Jd1VTDGdvB7
     tracks:
       - {title: And Nothing Is Forever, artist: The Cure, album: Songs Of A Lost World, seconds: 413}
       - {title: On My Knees, artist: MJ Lenderman, album: Manning Fireworks, seconds: 232}
@@ -706,6 +732,7 @@ playlists:
       - {title: The Creator Has a Master Plan, artist: Pharoah Sanders, album: Karma, seconds: 1967}
 
   - month: 2024-10
+    url: https://music.apple.com/us/playlist/2024-10/pl.u-7LY3TWGLmPa
     tracks:
       - {title: Funeralopolis, artist: Electric Wizard, album: Dopethrone, seconds: 523}
       - {title: Crop Circles, artist: Liquid Mike, album: Crop Circles - Single, seconds: 155}
@@ -724,6 +751,7 @@ playlists:
       - {title: She Cleans Up, artist: Father John Misty, album: Mahashmashana, seconds: 266}
 
   - month: 2024-09
+    url: https://music.apple.com/us/playlist/2024-09/pl.u-1WLmh8bWG7p
     tracks:
       - {title: Cowboy Nudes, artist: Geese, album: 3D Country, seconds: 171}
       - {title: Dragon, artist: King Gizzard & The Lizard Wizard, album: 'PetroDragonic Apocalypse; or, Dawn of Eternal Night: An Annihilation of Planet Earth and the Beginning of Merciless Damnation', seconds: 585}
@@ -743,6 +771,7 @@ playlists:
       - {title: Words (Original Version 1982), artist: F.R. David, album: Words (The Original Album 1982), seconds: 208}
 
   - month: 2024-08
+    url: https://music.apple.com/us/playlist/2024-08/pl.u-aJe9IPoDgmZ
     tracks:
       - {title: Warm Socks, artist: Ween, album: Chocolate and Cheese (Deluxe Edition), seconds: 162}
       - {title: Dead Flowers, artist: Townes Van Zandt, album: Roadsongs, seconds: 287}
@@ -770,6 +799,7 @@ playlists:
       - {title: Here Is No Why (Remastered 2012), artist: The Smashing Pumpkins, album: Mellon Collie And The Infinite Sadness (2012 Remastered), seconds: 225}
 
   - month: 2024-07
+    url: https://music.apple.com/us/playlist/2024-07/pl.u-JdjPFDGdvB7
     tracks:
       - {title: Burning, artist: The War on Drugs, album: Lost In the Dream, seconds: 348}
       - {title: A Pot In Which to Piss, artist: Titus Andronicus, album: The Monitor, seconds: 534}
@@ -796,6 +826,7 @@ playlists:
       - {title: I Guess Time Just Makes Fools of Us All, artist: Father John Misty, album: Mahashmashana, seconds: 516}
 
   - month: 2024-06
+    url: https://music.apple.com/us/playlist/2024-06/pl.u-V69aCB6V0ao
     tracks:
       - {title: 'Feel Like a Stranger (Live at Madison Square Garden, New York, NY 3/9/81)', artist: Grateful Dead, album: 'Madison Square Garden, New York, NY 3/9/81 (Live)', seconds: 547}
       - {title: Wacky Misadventures of the Passenger, artist: Prince Daddy & the Hyena, album: Cosmic Thrill Seekers, seconds: 349}
@@ -820,6 +851,7 @@ playlists:
       - {title: Thinking of a Place, artist: The War on Drugs, album: A Deeper Understanding, seconds: 671}
 
   - month: 2024-05
+    url: https://music.apple.com/us/playlist/2024-05/pl.u-7XKpCWGLmPa
     tracks:
       - {title: RUGGED ROAD, artist: Sam Gendel & Sam Wilkes, album: The Doober, seconds: 143}
       - {title: Little Honda, artist: The Beach Boys, album: All Summer Long (Mono & Stereo), seconds: 113}
@@ -849,6 +881,7 @@ playlists:
       - {title: Dear God, artist: XTC, album: Skylarking (Remastered), seconds: 219}
 
   - month: 2024-04
+    url: https://music.apple.com/us/playlist/2024-04/pl.u-JgpGsDGdvB7
     tracks:
       - {title: Plush, artist: Stone Temple Pilots, album: Thank You, seconds: 310}
       - {title: Perfect Day, artist: Lou Reed, album: Transformer, seconds: 227}
@@ -884,6 +917,7 @@ playlists:
       - {title: Dear Prudence (Live), artist: Jerry Garcia Band, album: 'GarciaLive Vol. 20: June 18th, 1982 Cape Cod Coliseum', seconds: 836}
 
   - month: 2024-03
+    url: https://music.apple.com/us/playlist/2024-03/pl.u-7XK7TWGLmPa
     tracks:
       - {title: oHio (feat. Freddie Gibbs), artist: ScHoolboy Q, album: BLUE LIPS, seconds: 291}
       - {title: Capricho, artist: Fabiano do Nascimento & Sam Gendel, album: The Room, seconds: 266}
@@ -912,6 +946,7 @@ playlists:
       - {title: Waiting for the Lizard, artist: Glass-Beagle, album: Waiting for the Lizard - Single, seconds: 202}
 
   - month: 2024-02
+    url: https://music.apple.com/us/playlist/2024-02/pl.u-9qqLhxaGD4R
     tracks:
       - {title: My Golden Years, artist: The Lemon Twigs, album: My Golden Years - Single, seconds: 194}
       - {title: What Happens To a Heart, artist: The Lemon Twigs, album: Everything Harmony, seconds: 235}
@@ -942,6 +977,7 @@ playlists:
       - {title: Broken Man, artist: St. Vincent, album: All Born Screaming, seconds: 202}
 
   - month: 2024-01
+    url: https://music.apple.com/us/playlist/2024-01/pl.u-DZZ6uaqEALp
     tracks:
       - {title: Doom Singer, artist: Chris Farren, album: Doom Singer, seconds: 200}
       - {title: 'Jackie, Dressed In Cobras', artist: The New Pornographers, album: Twin Cinema, seconds: 186}
@@ -962,6 +998,7 @@ playlists:
       - {title: Under Our Pillows, artist: The Smile, album: Wall of Eyes, seconds: 374}
 
   - month: 2023-12
+    url: https://music.apple.com/us/playlist/2023-12/pl.u-7Xd3TWGLmPa
     tracks:
       - {title: June, artist: Destroyer, album: LABYRINTHITIS, seconds: 393}
       - {title: Bubblegum Dog, artist: MGMT, album: Loss Of Life, seconds: 262}
@@ -981,6 +1018,7 @@ playlists:
       - {title: Cue Synthesizer, artist: Destroyer, album: Have We Met, seconds: 235}
 
   - month: 2023-11
+    url: https://music.apple.com/us/playlist/2023-11/pl.u-VxWdTB6V0ao
     tracks:
       - {title: Bobby Jean, artist: Bruce Springsteen, album: Born In the U.S.A., seconds: 228}
       - {title: The Queen Is Dead, artist: The Smiths, album: The Queen Is Dead, seconds: 385}
@@ -1002,6 +1040,7 @@ playlists:
       - {title: Mainstreet, artist: Bob Seger & The Silver Bullet Band, album: Night Moves, seconds: 223}
 
   - month: 2023-10
+    url: https://music.apple.com/us/playlist/2023-10/pl.u-maM7SzDEKa8
     tracks:
       - {title: Tonight (feat. Ezra Koenig), artist: Phoenix, album: Alpha Zulu, seconds: 247}
       - {title: You Got It, artist: Roy Orbison, album: Mystery Girl (Bonus Track Version), seconds: 210}
@@ -1020,6 +1059,7 @@ playlists:
       - {title: Bela Lugosi's Dead (Official Version), artist: Bauhaus, album: The Bela Session - EP, seconds: 577}
 
   - month: 2023-09
+    url: https://music.apple.com/us/playlist/2023-09/pl.u-9qZ4HxaGD4R
     tracks:
       - {title: Hitch, artist: Speedy Ortiz, album: Major Arcana, seconds: 155}
       - {title: Hunter, artist: Jess Williamson, album: Time Ain't Accidental, seconds: 229}
@@ -1038,6 +1078,7 @@ playlists:
       - {title: Infinite Surprise, artist: Wilco, album: Cousin, seconds: 343}
 
   - month: 2023-08
+    url: https://music.apple.com/us/playlist/2023-08/pl.u-30N3uPL61NR
     tracks:
       - {title: Evicted, artist: Wilco, album: Cousin, seconds: 210}
       - {title: Random Rules, artist: Silver Jews, album: American Water, seconds: 238}
@@ -1071,6 +1112,7 @@ playlists:
       - {title: Will U Still U, artist: Jeff Rosenstock, album: Hellmode, seconds: 201}
 
   - month: 2023-07
+    url: https://music.apple.com/us/playlist/2023-07/pl.u-e7Zpuzd591j
     tracks:
       - {title: Wake Up!, artist: Swatches, album: An Early Afternoon... - EP, seconds: 173}
       - {title: People Are Toys to You, artist: Joanna Sternberg, album: I've Got Me, seconds: 164}
@@ -1094,6 +1136,7 @@ playlists:
       - {title: 'I Know You Rider (Live at County Fairgrounds, Des Moines, IA, 6 / 16 / 74)', artist: Grateful Dead, album: 'Road Trips, Vol. 2 No. 3: 6/16/74 (State Fairgrounds, Des Moines, IA) & 6/18/74 [Freedom Hall, Louisville, KY]', seconds: 292}
 
   - month: 2023-06
+    url: https://music.apple.com/us/playlist/2023-06/pl.u-dG7WcM4KWgN
     tracks:
       - {title: Southern Cross, artist: 'Crosby, Stills & Nash', album: Daylight Again, seconds: 284}
       - {title: Strangest Thing, artist: The War on Drugs, album: A Deeper Understanding, seconds: 401}
