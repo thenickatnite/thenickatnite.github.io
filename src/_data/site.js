@@ -3,6 +3,25 @@ export default {
   author: "Nick Brown",
   url: "https://nickbrown.live",
   description: "Nick Brown's corner of the web: live music, Joe Russo's Almost Dead and other jam bands, monthly playlists, movies, and other eccentricities.",
+  // Who the site is about, for search engines and AI tools (schema.org Person JSON-LD in
+  // src/_includes/person-jsonld.njk). Only facts that are already public on the site go here.
+  person: {
+    name: "Nick Brown",
+    alternateName: "thenickatnite",
+    jobTitle: "Applied Scientist",
+    worksFor: "Haus",
+    knowsAbout: ["Causal inference", "Live music", "Jam bands", "Movies"],
+    city: "Chicago",
+    region: "IL",
+    country: "US",
+    image: "/assets/img/nick.jpg",
+    // Profiles that are also Nick. Each one is linked on the site with rel="me".
+    sameAs: [
+      "https://www.linkedin.com/in/nicholas-brown-economics/",
+      "https://github.com/thenickatnite",
+      "https://letterboxd.com/thenickatnite/",
+    ],
+  },
   // Link-preview cards (Open Graph / Twitter), 1200x630. A page picks one with
   // `socialImage: <key>` in its front matter; otherwise it gets "site".
   socialImages: {

@@ -1,0 +1,45 @@
+{#- Structured data (schema.org JSON-LD) so search engines and AI tools can tell this Nick Brown
+    apart from the others: one Person with a stable @id, the site, and the page. The home page is
+    his profile page (Google's ProfilePage type). Not executed as script, so the CSP allows it. -#}
+{%- set p = site.person -%}
+{%- set personId = site.url + "/#person" -%}
+{%- set pageType = "ProfilePage" if page.url == "/" else "WebPage" -%}
+{%- if pageType == "ProfilePage" -%}
+{%- set pageLd = { "@type": pageType, "@id": site.url + page.url + "#page", "url": site.url + page.url, "name": metaTitle or title or site.title, "description": description or site.description, "isPartOf": { "@id": site.url + "/#website" }, "mainEntity": { "@id": personId } } -%}
+{%- else -%}
+{%- set pageLd = { "@type": pageType, "@id": site.url + page.url + "#page", "url": site.url + page.url, "name": metaTitle or title or site.title, "description": description or site.description, "isPartOf": { "@id": site.url + "/#website" }, "author": { "@id": personId } } -%}
+{%- endif -%}
+{%- set ld = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": personId,
+      "name": p.name,
+      "alternateName": p.alternateName,
+      "url": site.url + "/",
+      "image": site.url + p.image,
+      "jobTitle": p.jobTitle,
+      "worksFor": { "@type": "Organization", "name": p.worksFor },
+      "knowsAbout": p.knowsAbout,
+      "homeLocation": {
+        "@type": "Place",
+        "name": p.city + ", " + p.region,
+        "address": { "@type": "PostalAddress", "addressLocality": p.city, "addressRegion": p.region, "addressCountry": p.country }
+      },
+      "sameAs": p.sameAs
+    },
+    {
+      "@type": "WebSite",
+      "@id": site.url + "/#website",
+      "url": site.url + "/",
+      "name": site.title,
+      "description": site.description,
+      "inLanguage": "en-US",
+      "author": { "@id": personId },
+      "publisher": { "@id": personId }
+    },
+    pageLd
+  ]
+} -%}
+<script type="application/ld+json">{{ ld | dump | replace("<", "\\u003c") | safe }}</script>

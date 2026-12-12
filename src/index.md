@@ -1,10 +1,12 @@
 ---
 title: Welcome to Nick's Place!
+# What search results and link previews show. The page heading stays "Welcome to Nick's Place!".
+metaTitle: "Nick Brown, Chicago :: Nick's Place"
 ---
 
 <picture><source srcset="/assets/img/nick.avif" type="image/avif"><source srcset="/assets/img/nick.webp" type="image/webp"><img class="portrait" src="/assets/img/nick.jpg" alt="Nick in Quebec City, wearing a White Sox cap and a striped rugby shirt, giving a thumbs-up to an old iron cannon on a grassy rampart, with historic buildings behind him" width="720" height="540" fetchpriority="high"></picture>
 
-Howdy, and thanks for stopping by. I'm **Nick**, and I live in Chicago.
+Howdy, and thanks for stopping by. I'm **Nick Brown**, and I live in Chicago.
 
 This site is about the things I care about way too much:
 
