@@ -5,6 +5,7 @@ layout: base.njk
 permalink: /letters/
 bodyClass: holiday
 stylesheet: /assets/css/holiday.css
+socialImage: letters
 ---
 <ul class="lights" aria-hidden="true">{% for i in range(0, 16) %}<li></li>{% endfor %}</ul>
 
@@ -30,5 +31,7 @@ stylesheet: /assets/css/holiday.css
 {% else %}
 <p>No letters yet.</p>
 {% endif %}
+
+<p class="feed-link">New letters by <a href="/letters/feed.xml">RSS feed</a>.</p>
 
 <p class="credits">Clip art: <a href="https://openclipart.org/">Openclipart</a>. GIFs: <a href="https://gifcities.org/">GifCities</a>.</p>

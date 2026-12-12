@@ -1,4 +1,5 @@
 import footnote from "markdown-it-footnote";
+import site from "./src/_data/site.js";
 
 const escapeHtml = (text) =>
   String(text).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -38,6 +39,14 @@ export default function (eleventyConfig) {
   // Shown in the footer as the "last updated" stamp.
   eleventyConfig.addGlobalData("buildDate", () => new Date());
   eleventyConfig.addFilter("isoDate", (date) => date.toISOString().slice(0, 10));
+
+  // For feeds: root-relative and #fragment links in a page's HTML -> full URLs on the live site.
+  eleventyConfig.addFilter("absoluteLinks", (html, pageUrl) =>
+    String(html).replace(
+      /\b(href|src)="(\/(?!\/)[^"]*|#[^"]*)"/g,
+      (_, attr, url) => `${attr}="${new URL(url, site.url + pageUrl).href}"`,
+    ),
+  );
 
   // 3.5 -> "★★★½"
   eleventyConfig.addFilter("stars", (rating) => "★".repeat(Math.floor(rating)) + (rating % 1 ? "½" : ""));
