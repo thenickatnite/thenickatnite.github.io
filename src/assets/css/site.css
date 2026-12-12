@@ -266,6 +266,22 @@ img { max-width: 100%; height: auto; }
   margin: 0;
   padding: 1rem;
 }
+.map-placeholder {
+  display: grid;
+  place-items: center;
+  height: 100%;
+}
+.map-start {
+  padding: 0.5rem 1.25rem;
+  font: inherit;
+  font-weight: bold;
+  background: var(--window);
+  border: 2px outset var(--bevel-light);
+  cursor: pointer;
+}
+.map-start:active {
+  border-style: inset;
+}
 .map-help {
   font-size: 0.875rem;
 }
