@@ -20,6 +20,7 @@ const TRACK = {
   title: { type: "string", required: true },
   artist: { type: "string", required: true },
   album: { type: "string" },
+  seconds: { type: "number", min: 1 },
 };
 
 const PLAYLIST = {
@@ -157,7 +158,8 @@ export default async function () {
       month: entry.month,
       year,
       name: `${MONTH_NAMES[Number(month) - 1]} ${year}`,
-      title: text(entry.title) || fetched.title,
+      // Playlists named just "YYYY-MM" don't need their name repeated.
+      title: [entry.title, fetched.title].map((title) => text(title)).find((title) => title && title !== entry.month) ?? "",
       url: entry.url ?? "",
       note: entry.note ?? "",
       placeholder: entry.placeholder === true,
@@ -181,11 +183,18 @@ export default async function () {
     years.at(-1).months.push(month);
   }
 
-  // Most-picked artists across every month (ties alphabetical).
+  // Most-picked artists across every month (ties alphabetical). Spellings that differ only in
+  // case ("ween" and "Ween") count as one artist, shown with the most common spelling.
   const counts = new Map();
-  for (const track of months.flatMap((month) => month.tracks)) counts.set(track.artist, (counts.get(track.artist) ?? 0) + 1);
-  const topArtists = [...counts]
-    .map(([artist, songs]) => ({ artist, songs }))
+  for (const track of months.flatMap((month) => month.tracks)) {
+    const key = track.artist.toLowerCase();
+    const row = counts.get(key) ?? { songs: 0, spellings: new Map() };
+    row.songs++;
+    row.spellings.set(track.artist, (row.spellings.get(track.artist) ?? 0) + 1);
+    counts.set(key, row);
+  }
+  const topArtists = [...counts.values()]
+    .map((row) => ({ artist: [...row.spellings].sort((a, b) => b[1] - a[1])[0][0], songs: row.songs }))
     .filter((row) => row.songs > 1)
     .sort((a, b) => b.songs - a.songs || a.artist.localeCompare(b.artist))
     .slice(0, 10);
