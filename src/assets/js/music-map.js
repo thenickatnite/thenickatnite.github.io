@@ -68,7 +68,7 @@ const start = async () => {
   const bounds = new maplibregl.LngLatBounds();
   for (const venue of venues.values()) bounds.extend(venue.lngLat);
 
-  document.querySelector("#map .map-fallback")?.remove();
+  document.getElementById("map").replaceChildren();
   picker.disabled = false;
   const map = new maplibregl.Map({
     container: "map",
@@ -159,21 +159,46 @@ const start = async () => {
   });
 
   picker.addEventListener("change", () => select(picker.value));
+  return select;
 };
 
 const TRIGGERS = ["pointerdown", "pointermove", "touchstart", "keydown", "wheel", "scroll", "focusin"];
 
+let starting;
 const startOnce = () => {
+  if (starting) return starting;
   for (const type of TRIGGERS) removeEventListener(type, startOnce, true);
-  start().catch((error) => {
-    // No WebGL, a blocked request or similar: keep the fallback note and let the list do the job.
+  starting = start().catch((error) => {
+    // No WebGL, a blocked request or similar: say so and let the list do the job.
     const box = document.getElementById("map");
     box.replaceChildren(el("p", { className: "map-fallback", textContent: "The map couldn't load. Every venue and show is in the list below." }));
     picker.disabled = true;
     console.warn("Live Music Map could not start:", error);
   });
+  return starting;
 };
 
 if (section && picker && details) {
+  // The map starts on the visitor's first scroll, tap, key press or mouse move. Until then the box
+  // offers a button, so a visitor who just looks at the page still has an obvious way in.
+  const box = document.getElementById("map");
+  const button = el("button", { type: "button", className: "map-start", textContent: "Show the map" });
+  button.addEventListener("click", () => {
+    button.disabled = true;
+    button.textContent = "Loading the map…";
+    startOnce();
+  });
+  box.replaceChildren(el("div", { className: "map-placeholder" }, [button]));
+  // Choosing a venue before the map has loaded starts it, then shows that venue.
+  picker.disabled = false;
+  picker.addEventListener(
+    "change",
+    async () => {
+      const id = picker.value;
+      const select = await startOnce();
+      if (select && id) select(id);
+    },
+    { once: true },
+  );
   for (const type of TRIGGERS) addEventListener(type, startOnce, { capture: true, passive: true });
 }

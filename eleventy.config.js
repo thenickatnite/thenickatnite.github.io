@@ -1,3 +1,5 @@
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
 import footnote from "markdown-it-footnote";
 import site from "./src/_data/site.js";
 
@@ -18,6 +20,18 @@ export default function (eleventyConfig) {
   });
 
   eleventyConfig.addWatchTarget("data/");
+
+  // "/assets/css/site.css" -> "/assets/css/site.css?v=1a2b3c4d". Assets are cached for a day
+  // (src/_headers), so the URL changes whenever the file does and browsers fetch the new copy.
+  const assetVersions = new Map();
+  eleventyConfig.addFilter("versioned", (url) => {
+    if (!assetVersions.has(url)) {
+      const hash = createHash("sha256").update(readFileSync(`src${url}`)).digest("hex").slice(0, 8);
+      assetVersions.set(url, `${url}?v=${hash}`);
+    }
+    return assetVersions.get(url);
+  });
+  eleventyConfig.on("eleventy.before", () => assetVersions.clear());
 
   // Footnotes in Markdown: "text[^1]" and a "[^1]: the note" line. Notes render as a numbered
   // list at the end, linked both ways.
