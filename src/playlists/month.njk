@@ -3,6 +3,8 @@ pagination:
   data: playlists.months
   size: 1
   alias: playlist
+  # List every month in collections.all, so the sitemap includes them (not just the first one).
+  addAllPagesToCollections: true
 permalink: "/playlists/{{ playlist.month }}/"
 eleventyComputed:
   title: "{{ playlist.name }}"
