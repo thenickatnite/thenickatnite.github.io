@@ -260,9 +260,11 @@ img { max-width: 100%; height: auto; }
   font-size: 0.9375rem;
 }
 
-/* Live music: the map (shown only when its script starts) */
-.music-map[hidden] {
-  display: none;
+/* Live music: the map. Its box keeps a fixed size whether or not the script starts, so the
+   page doesn't shift when the map appears. */
+.map-fallback {
+  margin: 0;
+  padding: 1rem;
 }
 .map-help {
   font-size: 0.875rem;

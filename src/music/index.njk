@@ -8,14 +8,14 @@ script: /assets/js/music-map.js
 <p>Every place I've seen live music, and who I saw there. Pick a pin on the map, or scroll down for the full list.</p>
 
 {% if music.venues.length %}
-<section class="music-map" id="music-map" aria-labelledby="map-title" hidden>
+<section class="music-map" id="music-map" aria-labelledby="map-title">
   <h2 id="map-title">The Map</h2>
   <p class="map-help">Drag to pan and scroll or pinch to zoom. Numbered circles are groups of venues: pick one to zoom in. Pick a red pin to see who I saw there.</p>
   <div class="map-layout">
-    <div id="map" class="map-canvas"></div>
+    <div id="map" class="map-canvas"><p class="map-fallback">Loading the map… It needs JavaScript and WebGL, and every venue and show is also in the list below.</p></div>
     <div class="map-panel">
       <label for="venue-picker">Jump to a venue</label>
-      <select id="venue-picker">
+      <select id="venue-picker" disabled>
         <option value="">Choose a venue…</option>
         {%- for venue in music.venues | sort(false, false, "name") %}
         <option value="{{ venue.id }}">{{ venue.name }} ({{ venue.city }})</option>

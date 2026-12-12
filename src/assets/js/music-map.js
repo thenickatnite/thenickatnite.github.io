@@ -52,7 +52,8 @@ const start = async () => {
   const bounds = new maplibregl.LngLatBounds();
   for (const venue of venues.values()) bounds.extend(venue.lngLat);
 
-  section.hidden = false;
+  document.querySelector("#map .map-fallback")?.remove();
+  picker.disabled = false;
   const map = new maplibregl.Map({
     container: "map",
     style: "/assets/map/style.json",
@@ -146,8 +147,10 @@ const start = async () => {
 
 if (section && picker && details) {
   start().catch((error) => {
-    // No WebGL, a blocked request or similar: hide the map and leave the list to do the job.
-    section.hidden = true;
+    // No WebGL, a blocked request or similar: keep the fallback note and let the list do the job.
+    const box = document.getElementById("map");
+    box.replaceChildren(el("p", { className: "map-fallback", textContent: "The map couldn't load. Every venue and show is in the list below." }));
+    picker.disabled = true;
     console.warn("Live Music Map could not start:", error);
   });
 }
