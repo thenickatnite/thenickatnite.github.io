@@ -2,8 +2,8 @@
   "ci": {
     "collect": {
       "staticDistDir": "./_site",
-      "url": ["/404.html", "/", "/boring/", "/jam/", "/letters/", "/music/", "/playlists/", "/playlists/2023-08/"],
-      "numberOfRuns": 1,
+      "url": ["/", "/boring/", "/jam/", "/letters/2025/", "/music/", "/playlists/2023-08/"],
+      "numberOfRuns": 2,
       "settings": {
         "preset": "desktop",
         "skipAudits": ["is-on-https", "redirects-http", "uses-http2"]

@@ -2,7 +2,7 @@
 title: Welcome to Nick's Place!
 ---
 
-<img class="portrait" src="/assets/img/nick.jpg" alt="Nick in Quebec City, wearing a White Sox cap and a striped rugby shirt, giving a thumbs-up to an old iron cannon on a grassy rampart, with historic buildings behind him" width="800" height="600">
+<picture><source srcset="/assets/img/nick.avif" type="image/avif"><source srcset="/assets/img/nick.webp" type="image/webp"><img class="portrait" src="/assets/img/nick.jpg" alt="Nick in Quebec City, wearing a White Sox cap and a striped rugby shirt, giving a thumbs-up to an old iron cannon on a grassy rampart, with historic buildings behind him" width="720" height="540" fetchpriority="high"></picture>
 
 Howdy, and thanks for stopping by. I'm **Nick**, and I live in Chicago.
 
