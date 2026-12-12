@@ -1,0 +1,59 @@
+---
+title: Almost Dead & Other Jams
+description: Every Joe Russo's Almost Dead show and other jam band show Nick has seen, with a link to the tape of each one on the Internet Archive.
+---
+
+<p>Joe Russo's Almost Dead is my favorite band to see live, and the Dead family and a few other jam bands aren't far behind. Here's every one of those shows I've been to, with a link to a recording of that exact night on the <a href="https://archive.org/details/etree">Internet Archive's Live Music Archive</a>, thanks to the tapers who share them. Open a show's setlist to see what they played.</p>
+
+{% if music.jam.shows %}
+<p class="show-stats">{{ music.jam.shows }} show{% if music.jam.shows != 1 %}s{% endif %} &middot; {{ music.jam.bands.length }} band{% if music.jam.bands.length != 1 %}s{% endif %} &middot; {{ music.jam.recordings }} tape{% if music.jam.recordings != 1 %}s{% endif %} to stream</p>
+
+{%- for group in music.jam.bands %}
+<section aria-labelledby="band-{{ loop.index }}">
+<h2 id="band-{{ loop.index }}">{{ group.band }}</h2>
+<ol class="jam-shows">
+{%- for show in group.shows %}
+  <li{% if show.placeholder %} class="placeholder"{% endif %}>
+    <h3><time datetime="{{ show.date }}">{{ show.date | readableDate }}</time></h3>
+    <p class="where"><a href="/music/#venue-{{ show.venue.id }}">{{ show.venue.name }}</a> &middot; {{ show.venue.city }}</p>
+    {%- if show.bands.length > 1 %}
+    <p>With {{ show.bands.slice(1) | join(", ") }}</p>
+    {%- endif %}
+    {%- if show.notes %}
+    <p>{{ show.notes }}</p>
+    {%- endif %}
+    {%- if show.setlist %}
+    <details class="setlist">
+      <summary>Setlist<span class="visually-hidden">: {{ group.band }}, {{ show.date | readableDate }}</span></summary>
+      {%- for set in show.setlist %}
+      {%- if set.set %}
+      <p class="set-name">{{ set.set }}</p>
+      {%- endif %}
+      <ol>
+        {%- for song in set.songs %}
+        <li>{{ song }}</li>
+        {%- endfor %}
+      </ol>
+      {%- endfor %}
+      {%- if show.recording %}
+      <p><a href="{{ show.recording }}">Hear this show on the Internet Archive<span class="visually-hidden">: {{ group.band }}, {{ show.date | readableDate }}</span></a></p>
+      {%- endif %}
+    </details>
+    {%- endif %}
+    {%- if show.recording %}
+    <p class="listen"><a href="{{ show.recording }}">Listen on the Internet Archive<span class="visually-hidden">: {{ group.band }}, {{ show.date | readableDate }}</span></a></p>
+    {%- else %}
+    <p class="listen no-tape">No tape of this one on the Internet Archive yet.</p>
+    {%- endif %}
+  </li>
+{%- endfor %}
+</ol>
+</section>
+{%- endfor %}
+{% else %}
+<p>The list is still being typed up. Check back soon!</p>
+{% endif %}
+
+<p class="fine-print">Setlists come from JamBase, setlist.fm and nugs.net, checked against the tapes.</p>
+
+<p>Want every show, jam or not? It's all on the <a href="/music/">Live Music Map</a>.</p>
