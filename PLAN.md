@@ -23,8 +23,8 @@ A small, playful personal site with a tasteful web 1.0 look. It works on phones,
 Status as of 2026-12-12: ✅ done, 🔨 in progress, 📝 stub or planned.
 
 1. ✅ **Home / about**: who Nick is (the fun version), a fake visitor counter, an "under construction" corner and a site map.
-2. 🔨 **Live music map**: a zoomable map of every venue, with pins clustered by city. Clicking a pin shows the venue, dates, bands and notes. A list view below the map works without JS and for screen readers. _The show list is live (84 shows, 2023–2026, PR #17). The map itself is next._
-3. 🔨 **Jam band page** (replacing the Grateful Dead shrine): JRAD and the wider jam scene, with favorite shows linked to archive.org and setlists that pop open without JS. Jam-family shows from the music data get highlighted on the map. _In progress; the old shrine had only two placeholder shows._
+2. 🔨 **Live music map**: a zoomable map of every venue, with pins clustered by city. Clicking a pin shows the venue, dates, bands and notes. A list view below the map works without JS and for screen readers. _The show list is live (84 shows, 2023–2026, PR #17). The interactive map, with venue pins that show the artists seen there, is in progress._
+3. ✅ **JRAD & Jams** (replaced the Grateful Dead shrine, PR #18): every JRAD, Dead-family and jam band show from the music data at `/jam/`, each linked to its archive.org tape, with setlists that pop open without JS. `/dead/` redirects there. Later, these shows get highlighted on the map.
 4. 🔨 **Movie corner**: a few hand-written takes plus a "recently watched" box pulled from Letterboxd RSS at build time. _The Letterboxd box is live; the hand-written takes are still to come._
 5. 📝 **Monthly playlists** (new): Nick's song-a-day playlists, one per month since 2023, on Apple Music. `/playlists/` shows a year grid, stats and top artists, and each month gets a track-list page at `/playlists/YYYY-MM/` that links to Apple Music. Data lives in `data/playlists.yaml`, and track lists come from the public playlist pages at build time, falling back to `/assets/data/playlists.json` (like Letterboxd). _In progress; waiting on the playlist links._
 6. ✅ **Holiday letters**: the yearly letters (2025, 2026) with an Atom feed at `/letters/feed.xml`.
@@ -37,15 +37,15 @@ Status as of 2026-12-12: ✅ done, 🔨 in progress, 📝 stub or planned.
 .
 ├── data/                      # hand-edited content, checked by the build
 │   ├── venues.yaml            # id, name, city, lat, lng: one entry per venue
-│   ├── shows.yaml             # date, venue, bands[], notes, tags[]
-│   ├── playlists.yaml         # one Apple Music link per month (in progress)
-│   └── dead.yaml              # favorite shows (becomes the jam band page's data)
+│   ├── shows.yaml             # date, venue, bands[], notes, tags[], recording, setlist
+│   └── playlists.yaml         # one Apple Music link per month (in progress)
 ├── src/
 │   ├── _data/                 # loaders that read and validate data/, plus letterboxd.js and site.js
 │   ├── _includes/             # base layout and the letter layout
 │   ├── _headers               # CSP, HSTS and other security headers
+│   ├── _redirects             # e.g. /dead/ → /jam/
 │   ├── assets/                # css, img (incl. social cards), gifs, files (resume)
-│   ├── music/  movies/  dead/  letters/  links/  playlists/
+│   ├── music/  movies/  jam/  letters/  links/  playlists/
 │   ├── boring.md  index.md  404.md
 │   └── sitemap.njk  robots.njk  letters-feed.njk
 ├── scripts/                   # header and link checks, GIF still frames (tile helpers later)
@@ -111,8 +111,8 @@ Deploys go through GitHub Actions instead of Cloudflare's Git integration, so th
 1. ✅ **Teardown + skeleton** (branch `rebuild`): delete al-folio. Add Eleventy, the base layout, nav, home page and the boring page with the resume.
 2. ✅ **CI/CD + hosting**: buy the domain, set up the Cloudflare project, workflows, headers, branch protection, Dependabot and the github.io redirect.
 3. ✅ **Look and feel** (kept the original look; added favicon, 88x31 button, GIF support): palette, fonts, buttons, counter, GIF accents, mobile pass.
-4. 🔨 **Content pages**: Letterboxd box ✅, holiday letters + feed ✅, link previews, sitemap and robots.txt ✅ (PR #16). Still to do: hand-written movie takes, the jam band page (replacing the Dead shrine, in progress), the monthly playlists page (in progress) and the links list.
-5. 🔨 **Music map v1**: data and validation ✅, show list page that works without JS ✅ (PR #17, 84 shows 2023–2026). Next: a MapLibre map using a temporary public demo basemap.
+4. 🔨 **Content pages**: Letterboxd box ✅, holiday letters + feed ✅, link previews, sitemap and robots.txt ✅ (PR #16). JRAD & Jams ✅ (PR #18). Still to do: hand-written movie takes, the monthly playlists page (in progress) and the links list.
+5. 🔨 **Music map v1**: data and validation ✅, show list page that works without JS ✅ (PR #17, 84 shows 2023–2026). In progress: a MapLibre map using a temporary public demo basemap, with venue pins that list the artists seen there.
 6. **Map v2**: self-hosted PMTiles on R2, the custom retro style, and jam-family highlighting.
 7. **Content backfill**: ongoing (shows before 2023, new shows as they happen, a new playlist each month).
 
@@ -123,7 +123,7 @@ Deploys go through GitHub Actions instead of Cloudflare's Git integration, so th
 - [x] Backfill the show list for 2023–2026 (84 shows, 48 venues, from the Apple Notes table).
 - [ ] Double-check venues marked `unverified: true` in `venues.yaml`, and send shows from before 2023 if you want them on the map.
 - [ ] Monthly playlists: share the Apple Music link for each month since 2023, with each playlist set to public.
-- [ ] Jam band page: favorite JRAD and jam shows, with why each one rules.
+- [ ] JRAD & Jams: any setlists or archive.org tapes still missing, and a line on why a show rules if you want one.
 - [ ] Movie corner: a few hand-written takes.
 - [ ] Links page: the sites and friends' pages to list, and any 88x31 buttons you love.
 - [x] Map coverage: North America. Extract a bounding box of about lon -170 → -50, lat 7 → 72, up to ~z10.

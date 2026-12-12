@@ -13,8 +13,9 @@ const htmlFiles = (dir) =>
   });
 
 const resolves = (url) => {
-  const path = join(root, decodeURIComponent(url.split(/[?#]/)[0]));
-  if (url.endsWith("/")) return existsSync(join(path, "index.html"));
+  const pathname = decodeURIComponent(url.split(/[?#]/)[0]);
+  const path = join(root, pathname);
+  if (pathname.endsWith("/")) return existsSync(join(path, "index.html"));
   return existsSync(path) && statSync(path).isFile();
 };
 
