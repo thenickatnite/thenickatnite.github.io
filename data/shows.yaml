@@ -1,0 +1,379 @@
+# Live Music Map: shows.
+#
+# One entry per show (a festival can be one entry per day). Fields:
+#   date        (required) YYYY-MM-DD
+#   venue       (required) a venue id from data/venues.yaml
+#   bands       (required) a list, headliner first, e.g. [Dead & Company] or [Wilco, Feist]
+#   notes       (optional) a sentence or a paragraph
+#   tags        (optional) a list from: dead-family, festival
+#   unverified  (optional) true means Claude guessed part of this entry; check it and delete
+#               the flag
+#   placeholder (optional) true marks an example entry; delete it once real shows are in
+#
+# Privacy: a show is only published after its date has passed, so listing an upcoming
+# show here is fine. Don't name the people you went with unless they've said that's OK.
+#
+# The build checks this file and stops with a message if something's off.
+
+shows:
+  - date: 2026-12-10
+    venue: aragon-ballroom
+    bands: ["Weezer", "The Linda Lindas"]
+    unverified: true  # Notes spelled it "The Linda Linda’s"
+
+  - date: 2026-10-29
+    venue: schubas
+    bands: ["Poolish as “The Rolling Stones”", "Growing Boys as “One Direction”", "Glass-Beagle as “The Big Byrds”"]
+
+  - date: 2026-10-25
+    venue: lincoln-hall
+    bands: ["Greg Freeman"]
+
+  - date: 2026-10-24
+    venue: lincoln-hall
+    bands: ["Hello Shark"]
+
+  - date: 2026-10-22
+    venue: beat-kitchen
+    bands: ["Ovven", "Samuel Aaron", "Glass-Beagle"]
+
+  - date: 2026-10-02
+    venue: salt-shed
+    bands: ["Joe Russo’s Almost Dead"]
+    tags: [dead-family]
+
+  - date: 2026-08-02
+    venue: hideout
+    bands: ["Cory Hanson + Slowhand", "Temp Wishes"]
+
+  - date: 2026-07-25
+    venue: wicker-park-fest
+    bands: ["Liquid Mike"]
+    tags: [festival]
+
+  - date: 2026-07-24
+    venue: wicker-park-fest
+    bands: ["Ryan Davis and the Roadhouse Band"]
+    tags: [festival]
+
+  - date: 2026-07-23
+    venue: metro
+    bands: ["Jeff Rosenstock", "AJJ"]
+
+  - date: 2026-07-18
+    venue: west-fest
+    bands: ["Model/Actriz", "Nuxx"]
+    tags: [festival]
+
+  - date: 2026-07-16
+    venue: metro
+    bands: ["Jeff Rosenstock", "Good Luck"]
+
+  - date: 2026-07-12
+    venue: wrigley-field
+    bands: ["Tyler Childers", "Jon Batiste", "Wednesday"]
+
+  - date: 2026-06-13
+    venue: bric-a-brac-records
+    bands: ["This House is Creaking"]
+
+  - date: 2026-06-05
+    venue: gman-tavern
+    bands: ["Orillia", "Max and the Fellow Travelers", "Glass-Beagle"]
+
+  - date: 2026-05-14
+    venue: hideout
+    bands: ["Brown Horse", "Glass-Beagle"]
+
+  - date: 2026-05-02
+    venue: metro
+    bands: ["The Lemon Twigs", "Josephine Network"]
+
+  - date: 2026-04-29
+    venue: united-center
+    bands: ["Bruce Springsteen"]
+
+  - date: 2026-03-14
+    venue: riviera-theatre
+    bands: ["Dark Star Orchestra"]
+    tags: [dead-family]
+
+  - date: 2026-02-26
+    venue: gman-tavern
+    bands: ["Cash Langdon", "Glass-Beagle", "Joe Glass"]
+
+  - date: 2026-01-29
+    venue: empty-bottle
+    bands: ["Friendship"]
+
+  - date: 2025-11-04
+    venue: thalia-hall
+    bands: ["Cindy Lee", "Freak Heat Waves"]
+
+  - date: 2025-10-25
+    venue: greek-theatre-la
+    bands: ["Joe Russo’s Almost Dead"]
+    tags: [dead-family]
+
+  - date: 2025-10-24
+    venue: fox-theater-oakland
+    bands: ["Joe Russo’s Almost Dead"]
+    tags: [dead-family]
+
+  - date: 2025-09-10
+    venue: empty-bottle
+    bands: ["Wand", "Cory Hanson"]
+
+  - date: 2025-07-26
+    venue: alpine-valley
+    bands: ["Tyler Childers", "The Hold Steady", "Medium Build"]
+
+  - date: 2025-07-17
+    venue: salt-shed-fairgrounds
+    bands: ["Father John Misty", "Lucinda Williams", "Hamilton Leithauser"]
+
+  - date: 2025-06-18
+    venue: salt-shed
+    bands: ["MJ Lenderman", "Colin Miller"]
+
+  - date: 2025-06-12
+    venue: schubas
+    bands: ["Florry", "Lily Seabird", "Glass-Beagle"]
+
+  - date: 2025-05-22
+    venue: beat-kitchen
+    bands: ["Glass-Beagle", "Growing Boys"]
+
+  - date: 2025-02-21
+    venue: hideout
+    bands: ["Samuel Aaron & Noah Roth", "Growing Boys", "Astrachan"]
+
+  - date: 2024-12-07
+    venue: palace-theatre-st-paul
+    bands: ["Joe Russo’s Almost Dead"]
+    tags: [dead-family]
+
+  - date: 2024-12-06
+    venue: salt-shed
+    bands: ["Joe Russo’s Almost Dead"]
+    tags: [dead-family]
+
+  - date: 2024-12-05
+    venue: riverside-theater
+    bands: ["Joe Russo’s Almost Dead"]
+    tags: [dead-family]
+
+  - date: 2024-11-23
+    venue: hideout
+    bands: ["Glass-Beagle", "Wild Trout"]
+
+  - date: 2024-11-16
+    venue: burlington
+    bands: ["Tuff Sudz", "Glass-Beagle"]
+
+  - date: 2024-11-08
+    venue: salt-shed
+    bands: ["Godspeed You! Black Emperor", "Alan Sparhawk"]
+
+  - date: 2024-11-01
+    venue: house-of-blues-chicago
+    bands: ["Drive-By Truckers"]
+
+  - date: 2024-10-17
+    venue: thalia-hall
+    bands: ["MJ Lenderman and the Wind", "Ryan Davis & the Roadhouse Band"]
+
+  - date: 2024-10-02
+    venue: salt-shed-fairgrounds
+    bands: ["Sturgill Simpson"]
+
+  - date: 2024-09-22
+    venue: riot-fest
+    bands: ["Sublime", "Slayer", "Dr. Dog", "Rob Zombie", "Laura Jane Grace with Catbite", "GWAR", "Mastodon", "GEL"]
+    tags: [festival]
+
+  - date: 2024-09-21
+    venue: riot-fest
+    bands: ["Beck", "Pavement", "St. Vincent", "Spoon", "The Armed", "The Dead Milkmen"]
+    tags: [festival]
+
+  - date: 2024-09-20
+    venue: riot-fest
+    bands: ["Fall Out Boy", "The Offspring", "Public Enemy", "Suicidal Tendencies", "All"]
+    tags: [festival]
+
+  - date: 2024-09-08
+    venue: sleeping-village
+    bands: ["High on Fire", "Negative Approach", "Ready For Death"]
+
+  - date: 2024-09-07
+    venue: credit-union-1-amphitheatre
+    bands: ["Willie Nelson", "Bob Dylan", "John Mellencamp", "Southern Avenue"]
+
+  - date: 2024-09-01
+    venue: northerly-island
+    bands: ["King Gizzard & the Lizard Wizard", "Geese"]
+
+  - date: 2024-08-31
+    venue: judson-moore
+    bands: ["Toadvine"]
+
+  - date: 2024-08-16
+    venue: carols-pub
+    bands: ["Glass-Beagle", "Cass Cwik"]
+
+  - date: 2024-07-27
+    venue: northerly-island
+    bands: ["Vampire Weekend", "Princess", "Ra Ra Riot"]
+
+  - date: 2024-07-21
+    venue: pitchfork-fest
+    bands: ["Alanis Morissette", "Brittany Howard", "MUNA", "Crumb", "Hailu Mergia", "Model/Actriz", "Joanna Sternberg", "Akenya"]
+    tags: [festival]
+
+  - date: 2024-07-20
+    venue: pitchfork-fest
+    bands: ["Carly Rae Jepsen", "Jessie Ware", "De La Soul", "Wednesday", "feeble little horse", "Hotline TNT", "L’Rain", "Lifeguard"]
+    tags: [festival]
+
+  - date: 2024-07-19
+    venue: subterranean
+    bands: ["Hotline TNT", "Graham Hunt"]
+
+  - date: 2024-07-19
+    venue: pitchfork-fest
+    bands: ["Black Pumas", "Jeff Rosenstock", "100 gecs", "Billy Woods & Kenny Segal", "Tkay Maidza", "Rosali & Mowed Sound", "Angry Blackman"]
+    tags: [festival]
+
+  - date: 2024-07-13
+    venue: square-roots-fest
+    bands: ["Glass-Beagle"]
+    tags: [festival]
+
+  - date: 2024-07-11
+    venue: california-clipper
+    bands: ["Swatches"]
+
+  - date: 2024-06-28
+    venue: sleeping-village
+    bands: ["MJ Lenderman and the Wind", "Dari Bay"]
+
+  - date: 2024-06-01
+    venue: red-rocks
+    bands: ["Joe Russo’s Almost Dead"]
+    tags: [dead-family]
+
+  - date: 2024-05-26
+    venue: aragon-ballroom
+    bands: ["LCD Soundsystem"]
+
+  - date: 2024-04-11
+    venue: lincoln-hall
+    bands: ["Destroyer", "Lightning Dust"]
+
+  - date: 2024-03-31
+    venue: california-clipper
+    bands: ["Glass-Beagle"]
+
+  - date: 2024-03-22
+    venue: hideout
+    bands: ["Florry", "Lily Seabird", "Cass Cwik"]
+
+  - date: 2024-03-06
+    venue: fallen-log
+    bands: ["Modern Cults", "Slow Riser", "Rosebud"]
+
+  - date: 2023-11-15
+    venue: slowdown
+    bands: ["Cory Hanson + Slowhand", "David Nance Group"]
+
+  - date: 2023-10-14
+    venue: lodge-room
+    bands: ["The Beths", "Jess Kallen"]
+
+  - date: 2023-09-17
+    venue: orange-peel
+    bands: ["Old 97s", "John Hollier"]
+
+  - date: 2023-09-08
+    venue: surly-festival-field
+    bands: ["Ween"]
+
+  - date: 2023-08-14
+    venue: iowa-state-fair
+    bands: ["The Black Keys", "The Velveteers"]
+
+  - date: 2023-08-05
+    venue: hinterland
+    bands: ["Zach Bryan", "Noah Kahan", "Angel Olsen", "The Teskey Brothers", "Joy Oladokun", "Wilderado"]
+    tags: [festival]
+
+  - date: 2023-08-04
+    venue: hinterland
+    bands: ["Bon Iver", "Sylvan Esso", "Houndmouth", "The Regrettes", "Skeggs"]
+    tags: [festival]
+
+  - date: 2023-08-03
+    venue: mcgrath-amphitheatre
+    bands: ["Clutch", "Dinosaur Jr", "Red Fang"]
+
+  - date: 2023-07-26
+    venue: water-works-park
+    bands: ["Lynyrd Skynyrd"]
+
+  - date: 2023-07-08
+    venue: eighty-thirty-five
+    bands: ["Big Boi", "Thumpasaurus"]
+    tags: [festival]
+
+  - date: 2023-07-07
+    venue: eighty-thirty-five
+    bands: ["The War on Drugs", "House of Large Sizes", "Deerhoof"]
+    tags: [festival]
+
+  - date: 2023-07-05
+    venue: woolys
+    bands: ["The Mountain Goats", "Mint Mile"]
+
+  - date: 2023-07-02
+    venue: beat-kitchen
+    bands: ["Swatches", "Moonglow", "Dilly Dalley Alley"]
+
+  - date: 2023-06-23
+    venue: water-works-park
+    bands: ["Charley Crockett", "Myron Elkins"]
+
+  - date: 2023-06-10
+    venue: wrigley-field
+    bands: ["Dead and Company"]
+    tags: [dead-family]
+
+  - date: 2023-06-09
+    venue: wrigley-field
+    bands: ["Dead and Company"]
+    tags: [dead-family]
+
+  - date: 2023-03-25
+    venue: riviera-theatre
+    bands: ["Wilco", "Horsegirl"]
+
+  - date: 2023-03-15
+    venue: woolys
+    bands: ["Weyes Blood", "Vagabon"]
+
+  - date: 2023-03-06
+    venue: woolys
+    bands: ["White Reaper", "Militarie Gun", "Mamalarkey"]
+
+  - date: 2023-03-02
+    venue: stephens-auditorium
+    bands: ["Bobby Weir and the Wolf Bros"]
+    tags: [dead-family]
+
+  - date: 2023-02-18
+    venue: t-mobile-center
+    bands: ["Bruce Springsteen and the E-Street Band"]
+
+  - date: 2023-02-16
+    venue: woolys
+    bands: ["The Dip"]

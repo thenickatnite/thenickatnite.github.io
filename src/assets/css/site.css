@@ -231,6 +231,92 @@ img { max-width: 100%; height: auto; }
   border-style: dashed;
 }
 
+/* Live music: show list and venue table */
+.show-stats {
+  font-weight: bold;
+}
+.year-jump ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+.show-list {
+  padding: 0;
+  list-style: none;
+}
+.show-list > li {
+  margin-bottom: 0.75rem;
+  padding: 0.625rem 1rem;
+  background: var(--paper);
+  border: 2px inset var(--bevel-dark);
+}
+.show-list p {
+  margin: 0.25rem 0 0;
+}
+.show-list .show-date {
+  margin: 0;
+  font-size: 0.875rem;
+}
+.show-list .show-bands {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+.show-list .where {
+  font-style: italic;
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+  margin: 0.375rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.tag {
+  padding: 0 0.375rem;
+  border: 1px solid var(--ink);
+  background: var(--accent);
+  font-size: 0.8125rem;
+}
+.show-list .placeholder,
+.venue-table .placeholder th {
+  border-style: dashed;
+}
+.table-scroll {
+  overflow-x: auto;
+}
+.venue-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--paper);
+}
+.venue-table caption {
+  text-align: left;
+  font-style: italic;
+  padding-bottom: 0.25rem;
+}
+.venue-table th,
+.venue-table td {
+  padding: 0.375rem 0.5rem;
+  border: 1px solid var(--bevel-dark);
+  text-align: left;
+  vertical-align: top;
+}
+.venue-table thead th {
+  background: var(--title-bar);
+  color: var(--title-ink);
+}
+.venue-table .former-name {
+  font-weight: normal;
+  font-size: 0.875rem;
+}
+.venue-table tr:target {
+  background: var(--accent);
+}
+
 /* Code people copy: wraps so it fits on phones. */
 pre.copy {
   padding: 0.75rem;
@@ -256,6 +342,13 @@ pre.copy {
 }
 
 @media (max-width: 30rem) {
+  .venue-table {
+    font-size: 0.875rem;
+  }
+  .venue-table th,
+  .venue-table td {
+    padding: 0.25rem 0.375rem;
+  }
   .portrait {
     float: none;
     display: block;

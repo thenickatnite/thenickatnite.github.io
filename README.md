@@ -36,6 +36,7 @@ See [PLAN.md](PLAN.md) for the roadmap.
 ## Content data
 
 - **`data/dead.yaml`** holds favorite Grateful Dead shows. The file's comments list the fields. The build checks every entry and stops with a clear message on a typo, a bad date or a missing field.
+- **`data/venues.yaml`** and **`data/shows.yaml`** feed the Live Music Map's show list. Each venue (name, city, coordinates) is entered once and shows point at it by id. A show is only published once its date has passed (Chicago time), and the build stops on an unknown venue id, a bad date or out-of-range coordinates. `unverified: true` marks a guess to double-check.
 - **Letterboxd:** the Movie Corner's "Recently Watched" list is fetched from the RSS feed at build time, and CI rebuilds daily to keep it fresh. Feed text is reduced to plain text and shape-checked, and templates autoescape. If Letterboxd is down, the build reuses the copy published at `/assets/data/letterboxd.json`.
 
 ## Adding things to pages

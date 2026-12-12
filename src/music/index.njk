@@ -1,0 +1,69 @@
+---
+title: Live Music Map
+description: Every show Nick has seen live, with the venue, the bands and a few notes.
+---
+
+<p>Every show I've seen live, newest first, with the venue, the bands and a few notes. A zoomable map of the venues is coming next.</p>
+
+{% if music.shows.length %}
+<p class="show-stats">{{ music.stats.shows }} show{% if music.stats.shows != 1 %}s{% endif %} &middot; {{ music.stats.bands }} band{% if music.stats.bands != 1 %}s{% endif %} &middot; {{ music.stats.venues }} venue{% if music.stats.venues != 1 %}s{% endif %} &middot; {{ music.stats.cities }} cit{% if music.stats.cities != 1 %}ies{% else %}y{% endif %}</p>
+
+<nav class="year-jump" aria-label="Jump to a year">
+  <ul>
+    {%- for group in music.years %}
+    <li><a href="#year-{{ group.year }}">{{ group.year }}</a></li>
+    {%- endfor %}
+    <li><a href="#venues">Venues</a></li>
+  </ul>
+</nav>
+
+<h2>Every Show</h2>
+
+{%- for group in music.years %}
+<section aria-labelledby="year-{{ group.year }}">
+<h3 id="year-{{ group.year }}">{{ group.year }}</h3>
+<ol class="show-list">
+{%- for show in group.shows %}
+  <li{% if show.placeholder %} class="placeholder"{% endif %}>
+    <p class="show-date"><time datetime="{{ show.date }}">{{ show.date | readableDate }}</time></p>
+    <p class="show-bands">{{ show.bands | join(", ") }}</p>
+    <p class="where"><a href="#venue-{{ show.venue.id }}">{{ show.venue.name }}</a> &middot; {{ show.venue.city }}</p>
+    {%- if show.tags.length %}
+    <ul class="tags" aria-label="Tags">
+      {%- for tag in show.tags %}
+      <li class="tag tag-{{ tag }}">{{ music.tagLabels[tag] }}</li>
+      {%- endfor %}
+    </ul>
+    {%- endif %}
+    {%- if show.notes %}
+    <p>{{ show.notes }}</p>
+    {%- endif %}
+  </li>
+{%- endfor %}
+</ol>
+</section>
+{%- endfor %}
+
+<h2 id="venues">Venues</h2>
+
+<div class="table-scroll">
+<table class="venue-table">
+  <caption>Every venue, most visited first</caption>
+  <thead>
+    <tr><th scope="col">Venue</th><th scope="col">City</th><th scope="col">Shows</th><th scope="col">Last visit</th></tr>
+  </thead>
+  <tbody>
+    {%- for venue in music.venues %}
+    <tr id="venue-{{ venue.id }}"{% if venue.placeholder %} class="placeholder"{% endif %}>
+      <th scope="row">{{ venue.name }}{% if venue.former_name %} <span class="former-name">(then {{ venue.former_name }})</span>{% endif %}</th>
+      <td>{{ venue.city }}</td>
+      <td>{{ venue.shows.length }}</td>
+      <td><a href="#year-{{ venue.shows[0].date.slice(0, 4) }}"><time datetime="{{ venue.shows[0].date }}">{{ venue.shows[0].date | readableDate }}</time></a></td>
+    </tr>
+    {%- endfor %}
+  </tbody>
+</table>
+</div>
+{% else %}
+<p>The list is still being typed up. Check back soon!</p>
+{% endif %}
