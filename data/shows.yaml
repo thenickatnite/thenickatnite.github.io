@@ -794,3 +794,11 @@ shows:
   - date: 2022-02-18
     venue: mission-ballroom
     bands: ["The War on Drugs"]
+
+  - date: 2021-10-30
+    venue: hi-dive
+    bands: ["Blood Incantation", "Vermin Womb", "Casket Huffer", "Prison Glue"]
+
+  - date: 2021-08-20
+    venue: larimer-lounge
+    bands: ["The Mountain Goats", "Laura Cortese & the Dance Cards"]

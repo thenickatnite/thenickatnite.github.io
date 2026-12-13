@@ -110,6 +110,12 @@ venues:
     lat: 34.1196
     lng: -118.2963
 
+  - id: hi-dive
+    name: Hi-Dive
+    city: Denver, CO
+    lat: 39.7157
+    lng: -104.9873
+
   - id: hideout
     name: The Hideout
     city: Chicago, IL
@@ -127,6 +133,12 @@ venues:
     city: Chicago, IL
     lat: 41.8885
     lng: -87.629
+
+  - id: larimer-lounge
+    name: Larimer Lounge
+    city: Denver, CO
+    lat: 39.7601
+    lng: -104.984
 
   - id: mission-ballroom
     name: Mission Ballroom
