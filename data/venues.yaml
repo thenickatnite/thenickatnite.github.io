@@ -19,14 +19,12 @@ venues:
     city: Des Moines, IA
     lat: 41.5852
     lng: -93.629
-    unverified: true
 
   - id: alpine-valley
     name: Alpine Valley Music Theatre
     city: East Troy, WI
     lat: 42.7372
     lng: -88.4306
-    unverified: true
 
   - id: aragon-ballroom
     name: Aragon Ballroom
@@ -45,14 +43,12 @@ venues:
     city: Chicago, IL
     lat: 41.932
     lng: -87.707
-    unverified: true
 
   - id: burlington
     name: The Burlington
     city: Chicago, IL
     lat: 41.9247
     lng: -87.7123
-    unverified: true
 
   - id: california-clipper
     name: California Clipper
@@ -65,14 +61,12 @@ venues:
     city: Chicago, IL
     lat: 41.9673
     lng: -87.6677
-    unverified: true
 
   - id: credit-union-1-amphitheatre
     name: Credit Union 1 Amphitheatre
     city: Tinley Park, IL
     lat: 41.545
     lng: -87.7944
-    unverified: true
 
   - id: empty-bottle
     name: Empty Bottle
@@ -115,7 +109,6 @@ venues:
     city: Saint Charles, IA
     lat: 41.2937
     lng: -93.8183
-    unverified: true
 
   - id: house-of-blues-chicago
     name: House of Blues
@@ -140,7 +133,6 @@ venues:
     city: Chicago, IL
     lat: 41.9368
     lng: -87.6927
-    unverified: true
 
   - id: water-works-park
     name: Lauridsen Amphitheater at Water Works Park
@@ -159,14 +151,12 @@ venues:
     city: Los Angeles, CA
     lat: 34.1112
     lng: -118.1918
-    unverified: true
 
   - id: mcgrath-amphitheatre
     name: McGrath Amphitheatre
     city: Cedar Rapids, IA
     lat: 41.9721
     lng: -91.6713
-    unverified: true
 
   - id: metro
     name: Metro
@@ -221,14 +211,12 @@ venues:
     city: Chicago, IL
     lat: 41.9072
     lng: -87.6575
-    unverified: true
 
   - id: salt-shed-fairgrounds
     name: The Salt Shed Fairgrounds
     city: Chicago, IL
     lat: 41.9065
     lng: -87.6585
-    unverified: true
 
   - id: schubas
     name: Schubas Tavern
@@ -247,21 +235,18 @@ venues:
     city: Omaha, NE
     lat: 41.2668
     lng: -95.9312
-    unverified: true
 
   - id: square-roots-fest
     name: Square Roots Fest
     city: Chicago, IL
     lat: 41.9658
     lng: -87.6885
-    unverified: true
 
   - id: stephens-auditorium
     name: Stephens Auditorium
     city: Ames, IA
     lat: 42.0254
     lng: -93.6383
-    unverified: true
 
   - id: subterranean
     name: Subterranean
@@ -274,7 +259,6 @@ venues:
     city: Minneapolis, MN
     lat: 44.9731
     lng: -93.2092
-    unverified: true
 
   - id: t-mobile-center
     name: T-Mobile Center
@@ -299,14 +283,12 @@ venues:
     city: Chicago, IL
     lat: 41.8962
     lng: -87.6765
-    unverified: true
 
   - id: wicker-park-fest
     name: Wicker Park Fest
     city: Chicago, IL
     lat: 41.9087
     lng: -87.6745
-    unverified: true
 
   - id: woolys
     name: Wooly’s

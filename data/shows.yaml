@@ -28,7 +28,7 @@ shows:
   - date: 2026-12-10
     venue: aragon-ballroom
     bands: ["Weezer", "The Linda Lindas"]
-    unverified: true  # Notes spelled it "The Linda Linda’s"
+
 
   - date: 2026-10-29
     venue: schubas

@@ -121,7 +121,8 @@ Deploys go through GitHub Actions instead of Cloudflare's Git integration, so th
 - [x] Domain: **`nickbrown.live`**, live on Cloudflare. Tiles will live at `tiles.nickbrown.live`.
 - [x] Letterboxd username: `thenickatnite` (feed: `https://letterboxd.com/thenickatnite/rss/`).
 - [x] Backfill the show list for 2023–2026 (84 shows, 48 venues, from the Apple Notes table).
-- [ ] Double-check venues marked `unverified: true` in `venues.yaml`, and send shows from before 2023 if you want them on the map.
+- [x] Venue pins checked (2026-12-13).
+- [ ] Send shows from before 2023 if you want them on the map.
 - [ ] Monthly playlists: new months need a line in `data/playlists.yaml` with the share link, plus a cover photo once you pick one.
 - [ ] Jam Bands: any setlists or archive.org tapes still missing, and a line on why a show rules if you want one.
 - [ ] Movie corner: a few hand-written takes.
