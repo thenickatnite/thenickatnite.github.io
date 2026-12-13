@@ -10,7 +10,7 @@ Howdy, and thanks for stopping by. I'm **Nick Brown**, and I live in Chicago.
 
 This site is about the things I care about way too much:
 
-- **Live music.** Every show I've seen since 2022, pinned on the [Live Music Map](/music/).
+- **Live music.** Every show I've seen since 2021, pinned on the [Live Music Map](/music/).
 - **A song a day.** Every month gets its own playlist, and they're all on the [Monthly Playlists](/playlists/) page.
 - **Jam bands.** Every [Joe Russo's Almost Dead and jam band show](/jam/) I've seen, with setlists and the tapes to prove it.
 - **Movies.** See what I've been watching in the [Movie Corner](/movies/).
