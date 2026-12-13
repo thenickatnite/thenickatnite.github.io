@@ -716,15 +716,30 @@ shows:
 
   - date: 2022-10-26
     venue: gas-lamp
-    bands: ["Wheatus"]
+    bands: ["Wheatus", "Fat Tony"]
 
-  - date: 2022-08-19
+  - date: 2022-08-20
     venue: pioneer-courthouse-square
-    bands: ["Modest Mouse", "Blitzen Trapper"]
+    bands: ["Modest Mouse", "Rolling Blackouts Coastal Fever"]
+
+  - date: 2022-08-06
+    venue: hinterland
+    bands: ["Nathaniel Rateliff & The Night Sweats", "Lake Street Dive", "Trampled by Turtles", "Jenny Lewis", "Durand Jones & The Indications"]
+    tags: [festival]
+
+  - date: 2022-08-05
+    venue: hinterland
+    bands: ["Glass Animals", "Turnstile", "The Aces", "Goth Babe", "Petey"]
+    tags: [festival]
+
+  - date: 2022-08-04
+    venue: hinterland
+    bands: ["Billy Strings", "Sierra Ferrell", "The Texas Gentlemen"]
+    tags: [festival]
 
   - date: 2022-07-16
     venue: woolys
-    bands: ["The Mountain Goats"]
+    bands: ["The Mountain Goats", "Abby Hamilton"]
 
   - date: 2022-07-09
     venue: eighty-thirty-five
