@@ -713,3 +713,69 @@ shows:
   - date: 2023-02-16
     venue: woolys
     bands: ["The Dip"]
+
+  - date: 2022-10-26
+    venue: gas-lamp
+    bands: ["Wheatus"]
+
+  - date: 2022-08-19
+    venue: pioneer-courthouse-square
+    bands: ["Modest Mouse", "Blitzen Trapper"]
+
+  - date: 2022-07-16
+    venue: woolys
+    bands: ["The Mountain Goats"]
+
+  - date: 2022-07-09
+    venue: eighty-thirty-five
+    bands: ["Charli XCX"]
+    tags: [festival]
+
+  - date: 2022-07-08
+    venue: eighty-thirty-five
+    bands: ["Father John Misty", "Japanese Breakfast", "Guided By Voices"]
+    tags: [festival]
+
+  - date: 2022-06-25
+    venue: wrigley-field
+    bands: ["Dead and Company"]
+    tags: [dead-family]
+    recording: https://archive.org/details/dac2022-06-25.AKGmix.toaste.flac16
+    setlist:
+      - set: Set 1
+        songs:
+          - "Scarlet Begonias"
+          - "The Wheel"
+          - "New Speedway Boogie"
+          - "Big Railroad Blues"
+          - "Dancing in the Street"
+          - "Tennessee Jed"
+          - "Sugaree"
+      - set: Set 2
+        songs:
+          - "Casey Jones"
+          - "Ramble On Rose"
+          - "Help on the Way"
+          - "Slipknot!"
+          - "Franklin's Tower"
+          - "Drums"
+          - "Space"
+          - "Days Between"
+          - "Fire on the Mountain"
+          - "One More Saturday Night"
+      - set: Encore
+        songs:
+          - "Brokedown Palace"
+          - "Touch of Grey"
+
+  - date: 2022-06-20
+    venue: woolys
+    bands: ["Jeff Rosenstock"]
+
+  - date: 2022-02-25
+    venue: gothic-theatre
+    bands: ["Godspeed You! Black Emperor"]
+
+  - date: 2022-02-18
+    venue: mission-ballroom
+    bands: ["The War on Drugs"]

@@ -86,11 +86,23 @@ venues:
     lat: 37.8082
     lng: -122.27
 
+  - id: gas-lamp
+    name: Gas Lamp
+    city: Des Moines, IA
+    lat: 41.5866
+    lng: -93.6383
+
   - id: gman-tavern
     name: Gman Tavern
     city: Chicago, IL
     lat: 41.95
     lng: -87.6589
+
+  - id: gothic-theatre
+    name: Gothic Theatre
+    city: Englewood, CO
+    lat: 39.6566
+    lng: -104.9877
 
   - id: greek-theatre-la
     name: Greek Theatre
@@ -116,6 +128,12 @@ venues:
     lat: 41.8885
     lng: -87.629
 
+  - id: mission-ballroom
+    name: Mission Ballroom
+    city: Denver, CO
+    lat: 39.7758
+    lng: -104.9786
+
   - id: northerly-island
     name: Huntington Bank Pavilion at Northerly Island
     city: Chicago, IL
@@ -133,6 +151,12 @@ venues:
     city: Chicago, IL
     lat: 41.9368
     lng: -87.6927
+
+  - id: pioneer-courthouse-square
+    name: Pioneer Courthouse Square
+    city: Portland, OR
+    lat: 45.5189
+    lng: -122.6793
 
   - id: water-works-park
     name: Lauridsen Amphitheater at Water Works Park
