@@ -16,7 +16,7 @@
     "check:links": "node scripts/check-links.js"
   },
   "devDependencies": {
-    "@11ty/eleventy": "3.1.8",
+    "@11ty/eleventy": "3.2.0",
     "html-validate": "11.23.0",
     "js-yaml": "5.5.0",
     "maplibre-gl": "6.20.0",
