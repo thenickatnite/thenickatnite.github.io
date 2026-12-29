@@ -1,7 +1,8 @@
 # Year in review lists, one entry per year. Each year gets a page at /year-in-review/<year>/.
 #   year    (required) "YYYY"
 #   movies_url  (optional) https link to that year's Letterboxd list
-#   fiction, nonfiction  books read, each a list of { title, author, note, reread, top_pick }
+#   fiction, nonfiction  books read, each a list of { title, author, note, reread, tag, top_pick }
+#           `tag` (optional) is a short label shown beside the title, like the Reread one.
 #   albums  a list of { title, artist, note, top_pick }
 #   movies  a ranked list of { title, rating, note }, copied from the Letterboxd list, best first.
 #           Ratings are Nick's stars, 0.5 to 5.
@@ -18,7 +19,7 @@ years:
       - {title: "The Lathe of Heaven", author: "Ursula K. Le Guin", top_pick: true}
       - {title: "The Bell Jar", author: "Sylvia Plath"}
       - {title: "Lonesome Dove", author: "Larry McMurtry", reread: true, top_pick: true}
-      - {title: "Dungeon Crawler Carl", author: "Matt Dinniman"}
+      - {title: "Dungeon Crawler Carl", author: "Matt Dinniman", tag: "Coworker core"}
       - {title: "Mason & Dixon", author: "Thomas Pynchon"}
       - {title: "Butcher’s Crossing", author: "John Williams", top_pick: true}
       - {title: "Augustus", author: "John Williams"}

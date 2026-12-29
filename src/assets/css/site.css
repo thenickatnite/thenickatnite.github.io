@@ -572,6 +572,9 @@ pre.copy {
 }
 
 /* Year in review: books and albums */
+.review-list .tag {
+  display: inline-block; /* keeps a two-word tag in one box on phones */
+}
 .review-list {
   margin: 0 0 1rem;
   padding: 0.5rem 1rem;
