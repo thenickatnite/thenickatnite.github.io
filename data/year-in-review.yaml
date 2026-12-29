@@ -72,11 +72,11 @@ years:
       - {title: "All Set The Bone", artist: "Greg Freeman", top_pick: true}
       - {title: "Nature’s Pill", artist: "Wishy"}
       - {title: "Popstar", artist: "Tinashe"}
-      - {title: "At Work In The Fields Of The Bomb EP", artist: "Deafheaven"}
+      - {title: "At Work In The Fields Of The Bomb EP", artist: "Deafheaven", top_pick: true}
       - {title: "Live at Carnegie Hall", artist: "Cameron Winter"}
       - {title: "Tomorrow! Or The Day After That", artist: "Wide Orbit"}
       - {title: "A Mile South of Heaven", artist: "Jess Williamson"}
       - {title: "Autosmile", artist: "@"}
-      - {title: "Awesome", artist: "Heathers"}
+      - {title: "Awesome", artist: "Heathers", top_pick: true}
       - {title: "Girls and Boys", artist: "2nd Grade"}
       - {title: "pb band live 25 at power station", artist: "Panda Bear"}
