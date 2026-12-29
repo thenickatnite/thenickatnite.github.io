@@ -43,6 +43,7 @@ export default {
     { label: "Monthly Playlists", url: "/playlists/" },
     { label: "Jam Bands", url: "/jam/" },
     { label: "Movie Corner", url: "/movies/" },
+    { label: "2026 in Review", url: "/year-in-review/2026/" },
     { label: "Holiday Letters", url: "/letters/" },
     { label: "The Boring Page", url: "/boring/" },
   ],

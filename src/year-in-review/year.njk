@@ -1,0 +1,58 @@
+---
+pagination:
+  data: yearInReview
+  size: 1
+  alias: review
+  addAllPagesToCollections: true
+permalink: "/year-in-review/{{ review.year }}/"
+eleventyComputed:
+  title: "{{ review.year }} in Review"
+  description: "The books Nick read and his favorite new albums of {{ review.year }}."
+---
+{%- macro entries(items, by) %}
+<ul class="review-list">
+{%- for item in items %}
+  <li>
+    <cite>{{ item.title }}</cite>
+    {%- if item.top_pick %} <span class="tag"><span aria-hidden="true">★ </span>Top pick</span>{% endif %}
+    <span class="by">{{ item[by] }}</span>
+    {%- if item.note %}
+    <p>{{ item.note }}</p>
+    {%- endif %}
+  </li>
+{%- endfor %}
+</ul>
+{%- endmacro %}
+
+<p>The books I read and my favorite new albums of {{ review.year }}.{% if review.movies %} The movies are <a href="{{ review.movies }}">on Letterboxd</a>.{% endif %}</p>
+
+{%- if review.bookCount %}
+<h2 id="books">Books</h2>
+<p class="show-stats">{{ review.bookCount }} read</p>
+{%- if review.fiction %}
+<h3>Fiction</h3>
+{{ entries(review.fiction, "author") }}
+{%- endif %}
+{%- if review.nonfiction %}
+<h3>Nonfiction</h3>
+{{ entries(review.nonfiction, "author") }}
+{%- endif %}
+{%- endif %}
+
+{%- if review.albums %}
+<h2 id="albums">Favorite New Albums</h2>
+<p class="show-stats">{{ review.albums.length }} albums</p>
+{{ entries(review.albums, "artist") }}
+{%- endif %}
+
+{%- if yearInReview.length > 1 %}
+<nav class="year-jump" aria-label="Other years">
+  <ul>
+    {%- for other in yearInReview %}
+    {%- if other.year != review.year %}
+    <li><a href="/year-in-review/{{ other.year }}/">{{ other.year }}</a></li>
+    {%- endif %}
+    {%- endfor %}
+  </ul>
+</nav>
+{%- endif %}

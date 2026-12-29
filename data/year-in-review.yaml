@@ -1,0 +1,82 @@
+# Year in review lists, one entry per year. Each year gets a page at /year-in-review/<year>/.
+#   year    (required) "YYYY"
+#   movies  (optional) https link to that year's Letterboxd list
+#   fiction, nonfiction  books read, each a list of { title, author, note, top_pick }
+#   albums  a list of { title, artist, note, top_pick }
+#           `note` (optional) is shown under the entry. `top_pick: true` marks a favorite.
+years:
+  - year: "2026"
+    movies: https://letterboxd.com/thenickatnite/list/2026-movies/
+    fiction:
+      - {title: "When We Cease to Understand the World", author: "Benjamin Labatut"}
+      - {title: "Burr", author: "Gore Vidal"}
+      - {title: "The School of Night", author: "Karl Ove Knausgaard"}
+      - {title: "A Good Man Is Hard to Find", author: "Flannery O’Connor"}
+      - {title: "Zen and the Art of Motorcycle Maintenance", author: "Robert M. Pirsig"}
+      - {title: "The Lathe of Heaven", author: "Ursula K. Le Guin"}
+      - {title: "The Bell Jar", author: "Sylvia Plath"}
+      - {title: "Lonesome Dove", author: "Larry McMurtry"}
+      - {title: "Dungeon Crawler Carl", author: "Matt Dinniman"}
+      - {title: "Mason & Dixon", author: "Thomas Pynchon"}
+      - {title: "Butcher’s Crossing", author: "John Williams"}
+      - {title: "Augustus", author: "John Williams"}
+      - {title: "Harlem Shuffle", author: "Colson Whitehead"}
+    nonfiction:
+      - {title: "Automation and the Future of Work", author: "Aaron Benanav"}
+      - {title: "A Philosophy of Software Design", author: "John Ousterhout"}
+      - {title: "Tao Te Ching", author: "Lao Tzu"}
+      - {title: "Is This It: The Never Ending Rise and Fall of the Strokes", author: "Steven Hyden"}
+      - {title: "Won’t Back Down: Heartland Rock and the Fight for America", author: "Erin Osmon"}
+      - {title: "Transcendental Style in Film", author: "Paul Schrader"}
+      - {title: "Anti-Fascist Economics", author: "Isabella Weber"}
+    albums:
+      - {title: "The Spiritual Sound", artist: "Agriculture", note: "I know it came out in 2025, BITE ME"}
+      - {title: "Warmer Than Gold", artist: "Guv"}
+      - {title: "I Used to Go to This Bar", artist: "Joyce Manor", top_pick: true}
+      - {title: "Singin’ to an Empty Chair", artist: "Ratboys"}
+      - {title: "Gnawing at the Cord", artist: "Ovven"}
+      - {title: "The Mountain", artist: "Gorillaz"}
+      - {title: "An Undying Love for a Burning World", artist: "Neurosis"}
+      - {title: "Transmitter", artist: "Cut Worms", top_pick: true}
+      - {title: "WOR$T GIRL IN AMERICA/wor$t man in america", artist: "Slayyyter", top_pick: true}
+      - {title: "Vol. II", artist: "Angine de Poitrine"}
+      - {title: "…Beginning of the End", artist: "Portrayal of Guilt"}
+      - {title: "Honora", artist: "Flea"}
+      - {title: "Wendy Eisenberg", artist: "Wendy Eisenberg"}
+      - {title: "Total Dive", artist: "Brown Horse"}
+      - {title: "Look For Your Mind!", artist: "The Lemon Twigs", top_pick: true}
+      - {title: "Inferno", artist: "Boards of Canada"}
+      - {title: "Cost of Living Adjustment", artist: "Cola"}
+      - {title: "Cry Baby", artist: "Vince Staples"}
+      - {title: "Demand to Be Taken to Heaven Alive!", artist: "Horse Lords"}
+      - {title: "Mutiny After Midnight", artist: "Johnny Blue Skies"}
+      - {title: "Songs Album II", artist: "Aaron MF Olson"}
+      - {title: "Confessions II", artist: "Madonna"}
+      - {title: "you seem pretty sad for a girl so in love", artist: "Olivia Rodrigo"}
+      - {title: "Frozen Charlotte", artist: "Jack White"}
+      - {title: "A ? Of When", artist: "Panda Bear & Sonic Boom", top_pick: true}
+      - {title: "Blame the Clown", artist: "Twisted Teens"}
+      - {title: "Florida Water Blues", artist: "Twisted Teens", top_pick: true}
+      - {title: "The Holy Cross Tigers", artist: "Twisted Teens"}
+      - {title: "Reality Awaits", artist: "The Strokes", top_pick: true}
+      - {title: "Music, Fashion, Film", artist: "Charli XCX"}
+      - {title: "i26connector", artist: "i26connector"}
+      - {title: "Days", artist: "The Mountain Goats"}
+      - {title: "Big World", artist: "Hovvdy"}
+      - {title: "Still Coming Down", artist: "Wild Pink", top_pick: true}
+      - {title: "There Near", artist: "Dinosaur Jr."}
+      - {title: "Ultimate Love Forever", artist: "Lex Walton"}
+      - {title: "Who Loves the Sun", artist: "Chat Pile"}
+      - {title: "The Singer in My Band", artist: "This Is Lorelei"}
+      - {title: "American Pyramid", artist: "Graham Hunt"}
+      - {title: "All Set The Bone", artist: "Greg Freeman", top_pick: true}
+      - {title: "Nature’s Pill", artist: "Wishy"}
+      - {title: "Popstar", artist: "Tinashe"}
+      - {title: "At Work In The Fields Of The Bomb EP", artist: "Deafheaven"}
+      - {title: "Live at Carnegie Hall", artist: "Cameron Winter"}
+      - {title: "Tomorrow! Or The Day After That", artist: "Wide Orbit"}
+      - {title: "A Mile South of Heaven", artist: "Jess Williamson"}
+      - {title: "Autosmile", artist: "@"}
+      - {title: "Awesome", artist: "Heathers"}
+      - {title: "Girls and Boys", artist: "2nd Grade"}
+      - {title: "pb band live 25 at power station", artist: "Panda Bear"}

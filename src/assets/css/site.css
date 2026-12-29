@@ -570,3 +570,29 @@ pre.copy {
 .month-pager .newer {
   margin-left: auto;
 }
+
+/* Year in review: books and albums */
+.review-list {
+  margin: 0 0 1rem;
+  padding: 0.5rem 1rem;
+  background: var(--paper);
+  border: 2px inset var(--bevel-dark);
+  list-style: none;
+}
+.review-list > li {
+  padding: 0.375rem 0;
+}
+.review-list > li + li {
+  border-top: 1px dotted var(--bevel-dark);
+}
+.review-list cite {
+  font-weight: bold;
+}
+.review-list .by {
+  display: block;
+  font-size: 0.875rem;
+}
+.review-list p {
+  margin: 0.125rem 0 0;
+  font-size: 0.875rem;
+}

@@ -4,3 +4,6 @@
 /dead/ /jam/ 301
 /links / 301
 /links/ / 301
+# The bare address goes to the newest year in review. Update it each year, along with the nav.
+/year-in-review /year-in-review/2026/ 302
+/year-in-review/ /year-in-review/2026/ 302
