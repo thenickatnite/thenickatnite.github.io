@@ -16,6 +16,7 @@ eleventyComputed:
     <cite>{{ item.title }}</cite>
     {%- if item.top_pick %} <span class="tag"><span aria-hidden="true">★ </span>Top pick</span>{% endif %}
     {%- if item.reread %} <span class="tag">Reread</span>{% endif %}
+    {%- if item.tag %} <span class="tag">{{ item.tag }}</span>{% endif %}
     <span class="by">{{ item[by] }}</span>
     {%- if item.note %}
     <p>{{ item.note }}</p>

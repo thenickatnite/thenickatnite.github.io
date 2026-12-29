@@ -8,6 +8,7 @@ const BOOK = {
   author: { type: "string", required: true },
   note: { type: "string" },
   reread: { type: "boolean" },
+  tag: { type: "string" },
   top_pick: { type: "boolean" },
 };
 
