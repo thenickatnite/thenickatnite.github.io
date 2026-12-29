@@ -69,7 +69,7 @@ years:
       - {title: "There Near", artist: "Dinosaur Jr."}
       - {title: "Ultimate Love Forever", artist: "Lex Walton"}
       - {title: "Who Loves the Sun", artist: "Chat Pile"}
-      - {title: "The Singer in My Band", artist: "This Is Lorelei"}
+      - {title: "The Singer in My Band", artist: "This Is Lorelei", top_pick: true}
       - {title: "American Pyramid", artist: "Graham Hunt"}
       - {title: "All Set The Bone", artist: "Greg Freeman", top_pick: true}
       - {title: "Nature’s Pill", artist: "Wishy"}
