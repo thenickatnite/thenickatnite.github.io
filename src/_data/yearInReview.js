@@ -7,6 +7,7 @@ const BOOK = {
   title: { type: "string", required: true },
   author: { type: "string", required: true },
   note: { type: "string" },
+  reread: { type: "boolean" },
   top_pick: { type: "boolean" },
 };
 

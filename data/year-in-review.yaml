@@ -1,24 +1,24 @@
 # Year in review lists, one entry per year. Each year gets a page at /year-in-review/<year>/.
 #   year    (required) "YYYY"
 #   movies  (optional) https link to that year's Letterboxd list
-#   fiction, nonfiction  books read, each a list of { title, author, note, top_pick }
+#   fiction, nonfiction  books read, each a list of { title, author, note, reread, top_pick }
 #   albums  a list of { title, artist, note, top_pick }
 #           `note` (optional) is shown under the entry. `top_pick: true` marks a favorite.
 years:
   - year: "2026"
     movies: https://letterboxd.com/thenickatnite/list/2026-movies/
     fiction:
-      - {title: "When We Cease to Understand the World", author: "Benjamin Labatut"}
+      - {title: "When We Cease to Understand the World", author: "Benjamin Labatut", top_pick: true}
       - {title: "Burr", author: "Gore Vidal"}
-      - {title: "The School of Night", author: "Karl Ove Knausgaard"}
+      - {title: "The School of Night", author: "Karl Ove Knausgaard", top_pick: true}
       - {title: "A Good Man Is Hard to Find", author: "Flannery O’Connor"}
       - {title: "Zen and the Art of Motorcycle Maintenance", author: "Robert M. Pirsig"}
-      - {title: "The Lathe of Heaven", author: "Ursula K. Le Guin"}
+      - {title: "The Lathe of Heaven", author: "Ursula K. Le Guin", top_pick: true}
       - {title: "The Bell Jar", author: "Sylvia Plath"}
-      - {title: "Lonesome Dove", author: "Larry McMurtry"}
+      - {title: "Lonesome Dove", author: "Larry McMurtry", reread: true, top_pick: true}
       - {title: "Dungeon Crawler Carl", author: "Matt Dinniman"}
       - {title: "Mason & Dixon", author: "Thomas Pynchon"}
-      - {title: "Butcher’s Crossing", author: "John Williams"}
+      - {title: "Butcher’s Crossing", author: "John Williams", top_pick: true}
       - {title: "Augustus", author: "John Williams"}
       - {title: "Harlem Shuffle", author: "Colson Whitehead"}
     nonfiction:
