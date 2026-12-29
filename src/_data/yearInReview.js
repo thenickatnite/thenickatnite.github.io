@@ -1,4 +1,4 @@
-// Year in review lists (books, albums, a Letterboxd link) from data/year-in-review.yaml, newest first.
+// Year in review lists (books, albums, movies) from data/year-in-review.yaml, newest first.
 import { checkRecord, failIfProblems, loadYaml } from "../../lib/load-yaml.js";
 
 const FILE = "data/year-in-review.yaml";
@@ -18,12 +18,19 @@ const ALBUM = {
   top_pick: { type: "boolean" },
 };
 
+const MOVIE = {
+  title: { type: "string", required: true },
+  rating: { type: "number", min: 0.5, max: 5 },
+  note: { type: "string" },
+};
+
 const YEAR = {
   year: { type: "string", required: true, pattern: /^\d{4}$/ },
-  movies: { type: "https-url", pattern: /^https:\/\/letterboxd\.com\// },
+  movies_url: { type: "https-url", pattern: /^https:\/\/letterboxd\.com\// },
   fiction: { type: "list", items: BOOK },
   nonfiction: { type: "list", items: BOOK },
   albums: { type: "list", items: ALBUM },
+  movies: { type: "list", items: MOVIE },
 };
 
 export default function () {

@@ -30,7 +30,7 @@ Status as of 2026-12-12: ✅ done, 🔨 in progress, 📝 stub or planned, ❌ d
 6. ✅ **Holiday letters**: the yearly letters (2025, 2026) with an Atom feed at `/letters/feed.xml`.
 7. ❌ **Links / buttons**: dropped on 2026-12-12; `/links/` redirects home. Nick's 88x31 button stays at `/assets/img/nicks-place-88x31.svg` so anyone already linking it keeps working.
 8. ✅ **The boring page**: one short work blurb and the resume PDF, labeled as boring.
-9. 🔨 **Year in review**: books read and favorite new albums at `/year-in-review/2026/`, from `data/year-in-review.yaml`, with a link to the year's Letterboxd list. Still to come: Nick's notes, if he wants them (each entry takes a `note`).
+9. 🔨 **Year in review**: books read, favorite new albums and ranked movies at `/year-in-review/2026/`, from `data/year-in-review.yaml`. The movies are copied from the year's Letterboxd list. Still to come: Nick's notes, if he wants them (each entry takes a `note`).
 
 ## Repo layout
 
@@ -40,7 +40,7 @@ Status as of 2026-12-12: ✅ done, 🔨 in progress, 📝 stub or planned, ❌ d
 │   ├── venues.yaml            # id, name, city, lat, lng: one entry per venue
 │   ├── shows.yaml             # date, venue, bands[], notes, tags[], recording, setlist
 │   ├── playlists.yaml         # one entry per month: tracks, optional Apple Music link
-│   └── year-in-review.yaml    # one entry per year: books, albums, Letterboxd list link
+│   └── year-in-review.yaml    # one entry per year: books, albums, movies
 ├── src/
 │   ├── _data/                 # loaders that read and validate data/, plus letterboxd.js and site.js
 │   ├── _includes/             # base layout and the letter layout

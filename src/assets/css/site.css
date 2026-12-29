@@ -596,3 +596,7 @@ pre.copy {
   margin: 0.125rem 0 0;
   font-size: 0.875rem;
 }
+.review-list.ranked {
+  padding-left: 3rem;
+  list-style: decimal;
+}

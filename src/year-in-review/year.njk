@@ -7,7 +7,7 @@ pagination:
 permalink: "/year-in-review/{{ review.year }}/"
 eleventyComputed:
   title: "{{ review.year }} in Review"
-  description: "The books Nick read and his favorite new albums of {{ review.year }}."
+  description: "The books Nick read, his favorite new albums and the new movies he saw in {{ review.year }}."
 ---
 {%- macro entries(items, by) %}
 <ul class="review-list">
@@ -25,7 +25,21 @@ eleventyComputed:
 </ul>
 {%- endmacro %}
 
-<p>The books I read and my favorite new albums of {{ review.year }}.{% if review.movies %} The movies are <a href="{{ review.movies }}">on Letterboxd</a>.{% endif %}</p>
+<p>The books I read, my favorite new albums and the new movies I saw in {{ review.year }}.</p>
+
+<nav class="year-jump" aria-label="Jump to a list">
+  <ul>
+    {%- if review.bookCount %}
+    <li><a href="#books">Books</a></li>
+    {%- endif %}
+    {%- if review.albums %}
+    <li><a href="#albums">Albums</a></li>
+    {%- endif %}
+    {%- if review.movies %}
+    <li><a href="#movies">Movies</a></li>
+    {%- endif %}
+  </ul>
+</nav>
 
 {%- if review.bookCount %}
 <h2 id="books">Books</h2>
@@ -44,6 +58,25 @@ eleventyComputed:
 <h2 id="albums">Favorite New Albums</h2>
 <p class="show-stats">{{ review.albums.length }} albums</p>
 {{ entries(review.albums, "artist") }}
+{%- endif %}
+
+{%- if review.movies %}
+<h2 id="movies">Movies</h2>
+<p class="show-stats">{{ review.movies.length }} movies, ranked</p>
+<ol class="review-list ranked">
+{%- for movie in review.movies %}
+  <li>
+    <cite>{{ movie.title }}</cite>
+    {%- if movie.rating %} <span class="stars" aria-hidden="true">{{ movie.rating | stars }}</span><span class="visually-hidden">, {{ movie.rating }} out of 5 stars</span>{% endif %}
+    {%- if movie.note %}
+    <p>{{ movie.note }}</p>
+    {%- endif %}
+  </li>
+{%- endfor %}
+</ol>
+{%- if review.movies_url %}
+<p class="small">Also <a href="{{ review.movies_url }}">on Letterboxd</a>.</p>
+{%- endif %}
 {%- endif %}
 
 {%- if yearInReview.length > 1 %}

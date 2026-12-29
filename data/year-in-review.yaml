@@ -1,12 +1,14 @@
 # Year in review lists, one entry per year. Each year gets a page at /year-in-review/<year>/.
 #   year    (required) "YYYY"
-#   movies  (optional) https link to that year's Letterboxd list
+#   movies_url  (optional) https link to that year's Letterboxd list
 #   fiction, nonfiction  books read, each a list of { title, author, note, reread, top_pick }
 #   albums  a list of { title, artist, note, top_pick }
+#   movies  a ranked list of { title, rating, note }, copied from the Letterboxd list, best first.
+#           Ratings are Nick's stars, 0.5 to 5.
 #           `note` (optional) is shown under the entry. `top_pick: true` marks a favorite.
 years:
   - year: "2026"
-    movies: https://letterboxd.com/thenickatnite/list/2026-movies/
+    movies_url: https://letterboxd.com/thenickatnite/list/2026-movies/
     fiction:
       - {title: "When We Cease to Understand the World", author: "Benjamin Labatut", top_pick: true}
       - {title: "Burr", author: "Gore Vidal"}
@@ -80,3 +82,34 @@ years:
       - {title: "Awesome", artist: "Heathers", top_pick: true}
       - {title: "Girls and Boys", artist: "2nd Grade"}
       - {title: "pb band live 25 at power station", artist: "Panda Bear"}
+    movies:
+      - {title: "Nirvanna the Band the Show the Movie", rating: 5}
+      - {title: "You Can See Everything", rating: 4.5}
+      - {title: "The Invite", rating: 3.5}
+      - {title: "The Drama", rating: 4}
+      - {title: "The Debut", rating: 3.5}
+      - {title: "The Odyssey", rating: 3.5}
+      - {title: "Send Help", rating: 3.5}
+      - {title: "Obsession", rating: 3.5}
+      - {title: "I Love Boosters", rating: 3.5}
+      - {title: "Mile End Kicks", rating: 3.5}
+      - {title: "Digger", rating: 3}
+      - {title: "Wild Horse Nine", rating: 3}
+      - {title: "The Further Mis-Adventures of Cliff Booth", rating: 3}
+      - {title: "Tony", rating: 3}
+      - {title: "Teenage Sex and Death at Camp Miasma", rating: 3}
+      - {title: "Project Hail Mary", rating: 3}
+      - {title: "Man on the Run", rating: 3}
+      - {title: "Good Luck, Have Fun, Don’t Die", rating: 3}
+      - {title: "The End of Oak Street", rating: 3}
+      - {title: "Mike & Nick & Nick & Alice", rating: 3.5}
+      - {title: "The Rip", rating: 3}
+      - {title: "Ready or Not 2: Here I Come", rating: 3}
+      - {title: "The Dink", rating: 2.5}
+      - {title: "How to Make a Killing", rating: 2.5}
+      - {title: "I Want Your Sex", rating: 2.5}
+      - {title: "Spider-Man: Brand New Day", rating: 2}
+      - {title: "The Moment", rating: 2.5}
+      - {title: "Wuthering Heights", rating: 2}
+      - {title: "Stop! That! Train!", rating: 2}
+      - {title: "Scream 7", rating: 2}
