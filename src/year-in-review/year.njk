@@ -1,0 +1,92 @@
+---
+pagination:
+  data: yearInReview
+  size: 1
+  alias: review
+  addAllPagesToCollections: true
+permalink: "/year-in-review/{{ review.year }}/"
+eleventyComputed:
+  title: "{{ review.year }} in Review"
+  description: "The books Nick read, his favorite new albums and the new movies he saw in {{ review.year }}."
+---
+{%- macro entries(items, by) %}
+<ul class="review-list">
+{%- for item in items %}
+  <li>
+    <cite>{{ item.title }}</cite>
+    {%- if item.top_pick %} <span class="tag"><span aria-hidden="true">★ </span>Top pick</span>{% endif %}
+    {%- if item.reread %} <span class="tag">Reread</span>{% endif %}
+    <span class="by">{{ item[by] }}</span>
+    {%- if item.note %}
+    <p>{{ item.note }}</p>
+    {%- endif %}
+  </li>
+{%- endfor %}
+</ul>
+{%- endmacro %}
+
+<p>The books I read, my favorite new albums and the new movies I saw in {{ review.year }}.</p>
+
+<nav class="year-jump" aria-label="Jump to a list">
+  <ul>
+    {%- if review.bookCount %}
+    <li><a href="#books">Books</a></li>
+    {%- endif %}
+    {%- if review.albums %}
+    <li><a href="#albums">Albums</a></li>
+    {%- endif %}
+    {%- if review.movies %}
+    <li><a href="#movies">Movies</a></li>
+    {%- endif %}
+  </ul>
+</nav>
+
+{%- if review.bookCount %}
+<h2 id="books">Books</h2>
+<p class="show-stats">{{ review.bookCount }} read</p>
+{%- if review.fiction %}
+<h3>Fiction</h3>
+{{ entries(review.fiction, "author") }}
+{%- endif %}
+{%- if review.nonfiction %}
+<h3>Nonfiction</h3>
+{{ entries(review.nonfiction, "author") }}
+{%- endif %}
+{%- endif %}
+
+{%- if review.albums %}
+<h2 id="albums">Favorite New Albums</h2>
+<p class="show-stats">{{ review.albums.length }} albums</p>
+{{ entries(review.albums, "artist") }}
+{%- endif %}
+
+{%- if review.movies %}
+<h2 id="movies">Movies</h2>
+<p class="show-stats">{{ review.movies.length }} movies, ranked</p>
+<ol class="review-list ranked">
+{%- for movie in review.movies %}
+  <li>
+    <cite>{{ movie.title }}</cite>
+    {%- if movie.rating %} <span class="stars" aria-hidden="true">{{ movie.rating | stars }}</span><span class="visually-hidden">, {{ movie.rating }} out of 5 stars</span>{% endif %}
+    {%- if movie.note %}
+    <p>{{ movie.note }}</p>
+    {%- endif %}
+  </li>
+{%- endfor %}
+</ol>
+{%- if review.movies_url %}
+<p class="small">Also <a href="{{ review.movies_url }}">on Letterboxd</a>.</p>
+{%- endif %}
+{%- endif %}
+
+{%- if yearInReview.length > 1 %}
+<nav class="year-jump" aria-label="Other years">
+  <ul>
+    {%- for other in yearInReview %}
+    {%- if other.year != review.year %}
+    <li><a href="/year-in-review/{{ other.year }}/">{{ other.year }}</a></li>
+    {%- endif %}
+    {%- endfor %}
+  </ul>
+</nav>
+{%- endif %}

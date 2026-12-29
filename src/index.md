@@ -14,6 +14,7 @@ This site is about the things I care about way too much:
 - **A song a day.** Every month gets its own playlist, and they're all on the [Monthly Playlists](/playlists/) page.
 - **Jam bands.** Every [Joe Russo's Almost Dead and jam band show](/jam/) I've seen, with setlists and the tapes to prove it.
 - **Movies.** See what I've been watching in the [Movie Corner](/movies/).
+- **The year in lists.** The books I read, my favorite new albums and my movie rankings are in [2026 in Review](/year-in-review/2026/).
 
 If you're here about my day job, it's on [The Boring Page](/boring/).
 
