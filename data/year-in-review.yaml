@@ -23,6 +23,7 @@ years:
       - {title: "Butcher’s Crossing", author: "John Williams", top_pick: true}
       - {title: "Augustus", author: "John Williams"}
       - {title: "Harlem Shuffle", author: "Colson Whitehead"}
+      - {title: "Brut", author: "Sam Tallent"}
     nonfiction:
       - {title: "Automation and the Future of Work", author: "Aaron Benanav"}
       - {title: "A Philosophy of Software Design", author: "John Ousterhout"}
